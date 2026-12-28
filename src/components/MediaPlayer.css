@@ -1,0 +1,69 @@
+.mp-root {
+  --mp-control:#25282f;
+  width:100%; height:100%; min-width:0; overflow:auto; container-type:inline-size;
+  background:#101216; color:#f5f5f4; font:14px/1.5 "Segoe UI","Microsoft YaHei UI",sans-serif;
+  color-scheme:dark; display:flex; flex-direction:column; text-align:left;
+}
+.mp-root,.mp-root * { box-sizing:border-box }
+.mp-root [hidden] { display:none!important }
+.mp-root.mp-drag { outline:3px solid #98ebcd; outline-offset:-5px }
+.mp-root .mp-bar,.mp-root .mp-controls,.mp-now { display:flex; align-items:center; flex-wrap:wrap; gap:7px }
+.mp-root .mp-bar { padding:16px 22px }
+.mp-bar strong { margin-right:auto; font-size:18px; letter-spacing:.04em }
+.mp-root :is(button,select) {
+  border:0; border-radius:8px; background:var(--mp-control); color:inherit; font:inherit;
+  font-size:13px; cursor:pointer; padding:8px 12px; flex-shrink:0;
+}
+.mp-root button:disabled { opacity:.46; cursor:default }
+.mp-root button:not(:disabled):hover { background:#383e46 }
+.mp-root :focus-visible { outline:2px solid #9ed4c6; outline-offset:2px }
+.mp-root button[aria-pressed=true] { color:#b2f6da; background:#1e3e38 }
+.mp-main { flex:1; display:grid; grid-template-columns:minmax(0,1fr); min-height:260px; min-width:0; gap:16px; padding:0 20px }
+.mp-main.mp-split { grid-template-columns:minmax(0,1fr) minmax(204px,24%) }
+.mp-left { display:flex; flex-direction:column; min-width:0; min-height:0 }
+.mp-stage {
+  flex:1; min-height:135px; min-width:0; border-radius:14px; background:#070809; overflow:hidden;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; position:relative;
+}
+.mp-root .mp-stage video { display:block; position:absolute; inset:0; max-height:100%; width:100%; height:100%; object-fit:contain; border:none; background:#050608 }
+.mp-root .mp-stage video.mp-audio { top:auto; height:60px; background:#14181d }
+.mp-root .mp-sleeve,.mp-root .mp-welcome {
+  background:radial-gradient(ellipse at 50% 20%, #253939 0%,transparent 70%),#14181d;
+  flex:1; width:100%; min-height:0; display:flex; align-items:center; justify-content:center;
+}
+.mp-welcome { flex-direction:column; padding:12px; text-align:center }
+.mp-root .mp-welcome h2 { margin:20px 0 5px; font-size:clamp(19px,3.2cqw,28px); font-weight:500 }
+.mp-root .mp-welcome p { color:#b4bdc0; margin:0 0 20px; font-size:13px }
+.mp-root .mp-primary,.mp-root button.mp-primary:hover { color:#102921; background:#a2ead0; padding:10px 22px; font-weight:600 }
+.mp-sleeve { padding-bottom:60px }
+.mp-disc {
+  flex-shrink:1; min-height:0; aspect-ratio:1; height:42%; max-height:210px;
+  border-radius:50%; box-shadow:0 10px 40px #030e1566; display:grid; place-items:center;
+  background:repeating-radial-gradient(circle,transparent 0 3px,#b7dee51a 4px 5px),
+    conic-gradient(from 36deg,#040b11,#334545,#0e161b,#101a1d,#536168,#060d10,#1c272c,#040b11);
+}
+.mp-disc i { width:37%; aspect-ratio:1; border-radius:50%; background:radial-gradient(circle,#13181c 0 9%,#a2ead0 10% 55%,#85c4ae 56%) }
+.mp-bottom { margin-top:12px }
+.mp-now { margin:0 0 10px; justify-content:space-between }
+.mp-now strong { font-size:16px; overflow-wrap:anywhere }
+.mp-now span { color:#b8c1ca; font-variant-numeric:tabular-nums; font-size:12px }
+.mp-root .mp-subtitle { white-space:pre-wrap; overflow-wrap:anywhere; max-height:86px; overflow:auto; padding-top:8px; color:#d2dedc }
+.mp-subtitle button { float:right; margin-left:5px }
+.mp-root .mp-warning { color:#ffb196; margin:8px 0 }
+.mp-root .mp-queue { min-height:0; overflow:auto; border-radius:13px; background:#191c21; padding:12px }
+.mp-root .mp-queue h3 { font-size:15px; margin:3px 5px 15px }
+.mp-queue >div { display:flex; gap:3px; margin:5px 0 }
+.mp-root .mp-queue button { background:none; text-align:left; padding:9px; min-width:0; display:flex; align-items:center; gap:10px }
+.mp-root .mp-queue button:first-child { flex:1 }
+.mp-queue button span { overflow-wrap:anywhere }
+.mp-root .mp-queue button[aria-pressed=true] { background:#213b37 }
+.mp-root .mp-queue small { color:#9ba9ae }
+.mp-root footer { font-size:12px; color:#a3aab4; padding:14px 22px }
+@container (max-width:680px) {
+  .mp-main.mp-split { display:flex; flex-direction:column; min-height:440px }
+  .mp-left { flex:1; min-height:310px }
+  .mp-root .mp-queue { min-height:100px; max-height:165px }
+  .mp-root .mp-bar,.mp-root footer { padding:12px }
+  .mp-root .mp-main { padding:0 10px; gap:10px }
+  .mp-root :is(button,select) { padding:7px 9px }
+}

@@ -1,0 +1,123 @@
+[data-bean-anchor]{display:inline-flex;align-items:center;flex:none}
+body button.bean-signal[data-bean-help]{
+ all:unset;display:inline-flex;align-items:center;justify-content:center;gap:5px;position:relative;height:37px;box-sizing:border-box;
+ padding:0 13px 0 7px;border:1px solid #c3e7d9;border-radius:15px;cursor:pointer;pointer-events:auto;white-space:nowrap;
+ color:#075d4d;background:linear-gradient(#ffffff,#f2fff8);box-shadow:0 3px 9px #15534212,inset 0 1px 0 white;
+ font:650 13px/1.2 "Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif
+}
+body button.bean-signal[data-bean-help]>span:last-child{max-width:8em;text-overflow:ellipsis;overflow:hidden}
+body button.bean-signal[data-bean-help]:hover{background:#e5faef;border-color:#72bfa7}
+body button.bean-signal[data-bean-help][data-unread=true]::after{content:"";position:absolute;top:-3px;right:-1px;border-radius:50%;border:2px solid white;background:#ff7e40;width:9px;height:9px}
+body button.bean-signal[data-bean-help]:not(:has(.bean-face)){padding-left:13px}
+body button.bean-signal.bean-at-edge[data-bean-help]{position:fixed;z-index:2147483500;bottom:clamp(76px,14vh,154px);right:14px;box-shadow:0 6px 18px #15352722}
+body button.bean-signal:focus-visible,.bean-panel button:focus-visible{outline:3px solid #189477;outline-offset:3px}
+.bean-face{display:block!important;position:relative;width:31px;height:34px;overflow:hidden;flex:none}
+.bean-face .pf-bean-3d{display:block!important;position:absolute!important;width:35px!important;height:44px!important;inset:0!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;pointer-events:none;max-width:none;max-height:none}
+body dialog.bean-panel{margin:auto 22px auto auto;position:fixed;padding:0;border:1px solid #e4ede9;width:min(390px,calc(100vw - 32px));max-width:none;max-height:none;background:#f8fcfa;border-radius:24px;box-shadow:0 24px 90px #143f3340,0 3px 10px #133c3521;color:#133f37;font:14px/1.65 "Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif;overflow:hidden}
+.bean-panel::backdrop{background:rgb(11 51 42 / 11%)}
+.bean-panel *{box-sizing:border-box}
+.bean-panel button{appearance:none;cursor:pointer;border:0;background:none;color:#087763;font:inherit;padding:4px 7px;border-radius:9px}
+.bean-panel button:hover:enabled{background:#daf4ea}
+.bean-card{display:flex;flex-direction:column;height:min(563px,calc(100dvh - 40px))}
+.bean-card header{display:flex;gap:12px;align-items:center;padding:17px 18px;border-bottom:1px solid #deeee6;background:linear-gradient(105deg,#e7fbf0 0%,#f4fcf8 88%);flex:none}
+.bean-card header>.bean-face{width:50px;height:50px;border-radius:50%;background:#fff;box-shadow:0 2px 8px #25493a12}
+.bean-card header .bean-face .pf-bean-3d{width:53px!important;height:66px!important}
+.bean-card header>div{flex:1;min-width:0}
+.bean-card header strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:17px}
+.bean-card small{display:block;font-size:12px;color:#57736e;line-height:1.55}
+.bean-card header button{display:grid;place-items:center;width:34px;height:34px;background:#ffffffbd;color:#496960;border-radius:50%}
+.bean-chat{flex:1;min-height:0;padding:20px 18px 12px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.bean-intro{padding:8px 5px}
+.bean-intro strong{font-size:19px;font-weight:650}
+.bean-intro p{color:#45635d;margin:9px 0 15px;line-height:1.85}
+.bean-intro button,.bean-card .bean-add{font-size:13px;background:#e1f5ed;border-radius:10px;padding:7px 10px}
+.bean-turn{display:block;width:fit-content;margin:0 0 12px;border-radius:15px 15px 15px 4px;background:white;border:1px solid #e0ede7;padding:10px 13px;overflow-wrap:anywhere;white-space:pre-wrap;user-select:text;line-height:1.8}
+.bean-user{margin-left:auto;background:#daf5e9;border-color:#cff1df;border-radius:15px 15px 4px 15px;max-width:91%}
+.bean-note{color:#53756b;font-size:13px;padding:0 4px}
+.bean-panel footer{flex:none;padding:7px 16px 11px}
+.bean-panel form{background:white;margin:0;display:flex;flex-direction:column;gap:6px;border:1px solid #c9e3d8;padding:11px;border-radius:17px}
+.bean-panel form:focus-within{border-color:#64ad99;box-shadow:0 0 0 3px #dff7ee}
+.bean-panel form textarea{display:block;width:100%;resize:none;padding:2px 4px;background:none;border:none;border-radius:0;outline:none;color:#143f37;font:inherit;box-shadow:none}
+.bean-panel form button{align-self:flex-end;color:#fff;background:#097860;border-radius:10px;padding:6px 20px;font-weight:600}
+.bean-panel form button:hover:enabled{background:#056250}
+.bean-panel form button:disabled{background:#dcebe5;color:#4e7166;cursor:default}
+.bean-hints,.bean-clip{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.bean-hints{padding:6px 4px 0;min-height:33px;font-size:12px}
+.bean-clip,.bean-card .bean-add{background:#e1f5ed;padding:4px 10px;margin:0 0 8px;font-size:13px;border-radius:11px;color:#166853}
+.bean-clip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:960px){body button.bean-signal[data-bean-help]{padding:0 9px;height:34px;font-size:12px;gap:1px}body button.bean-signal .bean-face{display:none!important}}
+@media(max-width:440px){body dialog.bean-panel{margin:auto}}
+@media(max-height:510px){.bean-card header{padding:6px 12px}.bean-panel textarea{height:40px}.bean-chat{padding:8px}.bean-panel footer{padding-bottom:3px}}
+/* On canvas pages, the companion can yield space without losing the shortcut. */
+body button.bean-signal.bean-at-edge[data-bean-help]{
+  position:fixed;right:auto;bottom:auto;top:70%;left:calc(100% - 76px);
+  width:58px;height:58px;padding:0;border-radius:50%;border:1px solid #ffffffdf;
+  background:linear-gradient(150deg,#fffffffa,#ecfff5e6);box-shadow:0 7px 26px #113e3730,inset 0 1px #fff,0 1px 3px #29564426;
+  backdrop-filter:blur(12px);touch-action:none;user-select:none;isolation:isolate;
+  transition:background .18s,box-shadow .18s,opacity .18s
+}
+body button.bean-signal.bean-at-edge[data-bean-help][data-compact=true]{width:39px;height:39px;padding:0}
+body button.bean-signal.bean-at-edge[data-bean-help] .bean-face{display:block!important;width:100%;height:100%;border-radius:50%}
+body button.bean-signal.bean-at-edge[data-bean-help] .bean-face .pf-bean-3d{width:92%!important;height:115%!important}
+body button.bean-signal.bean-at-edge[data-bean-help] .bean-tag{
+  position:absolute;right:calc(100% + 8px);padding:8px 12px;max-width:min(14em,calc(100vw - 100px));color:#164f43;
+  border-radius:15px;background:#fcfffbf5;border:1px solid #fff;box-shadow:0 4px 14px #213f3420;
+  transition:opacity .15s;opacity:0;pointer-events:none
+}
+body button.bean-signal.bean-at-edge[data-bean-help][data-left=true] .bean-tag{right:auto;left:calc(100% + 8px)}
+body button.bean-signal.bean-at-edge[data-bean-help]:is(:hover,:focus-visible,[data-drop=true],[data-unread=true]) .bean-tag{opacity:1}
+body button.bean-signal.bean-at-edge[data-bean-help][data-moving=true]{cursor:grabbing;box-shadow:0 10px 30px #0a624e4d}
+body button.bean-signal.bean-at-edge[data-bean-help][data-moving=true] .bean-tag{opacity:0}
+body button.bean-signal[data-bean-help][data-drop=true]{outline:3px solid #13b88a;outline-offset:3px;background:#d6ffec}
+body button.bean-signal[data-bean-help]>*{pointer-events:none}
+body button.bean-signal.bean-at-edge[data-bean-help][data-retreat=true]:not(:focus,:hover,[data-drop=true]){opacity:.48}
+.bean-preview{color:#295646;background:#eff8f4;border-radius:15px;border:1px solid #d4ebe1;padding:12px 14px;overflow-wrap:anywhere}
+.bean-preview p{margin:8px 0;white-space:pre-wrap;max-height:min(135px,18dvh);overflow:auto;user-select:text;overscroll-behavior:contain}
+.bean-preview small{font-size:12px;line-height:1.65}
+@media(max-width:560px),(max-height:460px){
+ body button.bean-signal.bean-at-edge[data-bean-help]{width:46px;height:46px}
+ .bean-card header{padding:10px;gap:6px}
+ .bean-card header>.bean-face{width:40px;height:40px}
+ .bean-panel footer{padding:5px 9px}
+}
+@media(prefers-reduced-motion:reduce){
+ body button.bean-signal.bean-at-edge[data-bean-help],body button.bean-signal.bean-at-edge[data-bean-help] .bean-tag{transition:none}
+}
+
+.bean-compose{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.bean-panel .bean-compose button{display:inline-flex;gap:5px;align-items:center;justify-content:center;min-height:36px}
+.bean-panel .bean-compose button[type=button]{padding:5px 9px;background:#f0f7f2;color:#216254;font-size:13px}
+.bean-panel .bean-compose button[type=button]:hover:enabled{background:#d8f2e8}
+.bean-panel .bean-compose [data-bean-send]{margin-left:auto}
+body dialog.bean-panel[data-world-dialog=true]{width:min(508px,94vw);border-radius:28px;margin:auto auto clamp(26px,8vh,96px);background:#fffef8f7;backdrop-filter:blur(24px)}
+.bean-panel[data-world-dialog=true]::backdrop{background:#102e3733}
+.bean-panel[data-world-dialog=true] .bean-card{height:auto;max-height:91dvh}
+.bean-panel[data-world-dialog=true] .bean-chat{flex:auto;max-height:39dvh;padding:14px 22px 0}
+.bean-panel[data-world-dialog=true] .bean-card header{background:transparent;padding:15px 23px 10px;border:none}
+.bean-panel[data-world-dialog=true] .bean-intro{padding:0}
+.bean-panel[data-world-dialog=true] .bean-intro p{margin:4px 0 7px}
+.bean-panel[data-world-dialog=true] footer{padding:12px 21px}
+.bean-panel[data-world-dialog=true] textarea{font-size:16px}
+@media(max-height:590px),(max-width:430px){
+ body dialog.bean-panel[data-world-dialog=true]{margin:auto}
+ .bean-panel[data-world-dialog=true] .bean-card{overflow:auto}
+ .bean-panel[data-world-dialog=true] .bean-chat{min-height:80px}
+ .bean-panel[data-world-dialog=true] footer{padding:8px}
+ .bean-panel .bean-compose{gap:2px}
+ .bean-panel .bean-compose button[type=button]{padding:4px 6px}
+}
+.bean-panel .bean-card{overscroll-behavior:contain}
+.bean-panel .bean-clip span{min-width:0}
+.bean-panel .bean-clip button,.bean-panel .bean-hints button{flex-shrink:0}
+.bean-panel .bean-hints .bean-add{flex-shrink:1}
+.bean-panel .bean-note[role=alert]{color:#8b391d;overflow-wrap:anywhere}
+.bean-panel [data-bean-date-choice] .bean-compose{margin-top:8px}
+body:has(.hv-haven[data-large=true],.hv-service[data-large=true]) .bean-panel{font-size:16px}
+body:has(.hv-haven[data-large=true],.hv-service[data-large=true]) .bean-panel :is(small,.bean-note,.bean-compose button,.bean-hints){font-size:14px}
+@media(max-height:500px){
+ .bean-panel .bean-card{overflow:auto}
+ .bean-panel .bean-chat{min-height:95px}
+ .bean-panel .bean-card .bean-compose button{min-height:33px;padding:5px 9px}
+ .bean-panel[data-world-dialog=true] .bean-chat{min-height:104px}
+ .bean-panel[data-world-dialog=true] .bean-card header{padding:8px 13px}
+}

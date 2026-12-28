@@ -1,0 +1,207 @@
+/* The island uses one layer of glass for controls. Keep scenery clear of panels. */
+.pf-platform-root.hv-haven,.hv-service {
+  position:fixed;inset:0;width:100%;height:100%;min-width:0;min-height:0;overflow:hidden;
+  font:500 15px/1.6 "Segoe UI Variable Text","Microsoft YaHei UI","PingFang SC",sans-serif;
+  letter-spacing:.018em;color:#183f39;
+}
+.hv-haven{--hv-glass:linear-gradient(138deg,#ffffffef,#fafff3cc);--hv-edge:inset 0 1px 1px white,0 2px 3px #18574614,0 9px 29px -9px #1a5e5933}
+.hv-haven *{box-sizing:border-box}
+.hv-haven.pf-platform-root .hv-stage{display:block;position:absolute;inset:0;overflow:hidden;width:100%;height:100%;padding:0}
+.hv-haven[data-wall=none] .hv-stage.pf-omni-stage{
+  background:radial-gradient(ellipse 55% 68% at 25% 5%,#fffde69e,transparent 86%),linear-gradient(165deg,#8acdea 3%,#acedef 46%,#f7f9dd 100%)
+}
+.hv-haven[data-wall=none] .hv-stage:before{display:none}
+.hv-sky{display:none;inset:0;position:absolute;pointer-events:none;overflow:hidden}
+[data-wall=none] .hv-sky{display:block}
+.hv-sky i{position:absolute;top:22%;left:-5%;width:25vw;height:4vw;min-width:160px;background:linear-gradient(#fff,#fff8);border-radius:60%;opacity:.48;filter:blur(5px)}
+.hv-sky i:after,.hv-sky i:before{position:absolute;content:"";left:17%;bottom:37%;height:165%;width:40%;border-radius:50% 50% 0 60%;background:#fff}
+.hv-sky i:before{left:45%;height:108%;width:35%;border-radius:55% 70% 45% 0}
+.hv-sky i:nth-child(2){left:auto;right:-4%;top:41%;transform:scale(.78);opacity:.38}
+.hv-sky i:nth-child(3){left:58%;top:12%;transform:scale(.45);opacity:.35}
+.hv-stage .hv-world{position:absolute;inset:0;height:100%;touch-action:none}
+.hv-stage .db-hotspots button{font-size:14px;letter-spacing:.04em;font-weight:650;line-height:1.5;border-radius:16px;padding:7px 15px;box-shadow:var(--hv-edge)}
+.hv-stage .db-hotspots button[data-recommended=true]{background:#ffefba;color:#674317}
+.hv-haven :is(.hv-head,.hv-bottom,.hv-sheet,.hv-simple) button,.hv-priority,.hv-direct{
+  cursor:pointer;font:inherit;color:inherit;display:inline-flex;justify-content:center;align-items:center;gap:8px;white-space:nowrap;
+  background:transparent;border:none;border-radius:14px;padding:9px 14px;transition:background .16s,transform .16s,color .16s
+}
+.hv-haven :is(button,.db-wall-trigger):focus-visible,.hv-direct:focus-visible{outline:3px solid #14685b;outline-offset:3px}
+.hv-haven :is(.hv-head,.hv-dock,.hv-sheet) button:hover{background:#e1f6ec;color:#096450}
+.hv-haven button:active{scale:.98}
+.hv-head,.hv-bottom{position:absolute;z-index:5;pointer-events:none;display:flex;align-items:center}
+.hv-head{top:clamp(14px,3vh,30px);left:clamp(16px,2.4vw,40px);right:clamp(16px,2.4vw,40px);justify-content:space-between}
+.hv-head>*,.hv-bottom>*,.hv-priority,.hv-haven .hv-bottom .hv-hint,.hv-simple>div:last-child{
+  pointer-events:auto;background:var(--hv-glass);box-shadow:var(--hv-edge);border:1px solid #fff9;backdrop-filter:blur(18px) saturate(125%);border-radius:24px
+}
+.hv-brand,.hv-bar{display:flex;align-items:center;height:48px}
+.hv-brand{padding:0 19px 0 12px;gap:9px;font-size:16px;letter-spacing:.06em}
+.hv-brand time{margin-left:4px;padding-left:14px;border-left:1px solid #45706035;font:600 14px/19px "Segoe UI Variable Text",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.025em;color:#48665d}
+.hv-bar{padding:4px 6px;gap:3px}
+.hv-haven .hv-head .hv-bar button{position:static;height:38px;min-width:38px;padding:0 9px;font-size:14px;border-radius:20px}
+.hv-haven .hv-head .db-wall-trigger{padding-inline:13px}
+.hv-priority{font-size:14px;padding:8px 14px;color:#125e50}
+.hv-priority:hover,.hv-haven .hv-bottom button.hv-hint:hover{background:#fff}
+.hv-bottom{bottom:clamp(20px,4.5vh,64px);left:50%;transform:translateX(-50%);flex-direction:column;gap:14px}
+.hv-haven .hv-bottom .hv-hint{padding:6px 15px;background:#ffffffe0;box-shadow:0 4px 16px #35665c10;font-size:13px;line-height:1.5;text-align:center;max-width:84vw}
+.hv-dock{padding:8px;display:flex;align-items:center;gap:5px;border-radius:34px;font-weight:600}
+.hv-haven .hv-dock button{border-radius:25px;min-height:48px;padding-inline:22px}
+.hv-haven :is(.hv-dock,.hv-sheet) button.hv-main,.hv-direct,.bean-turn button.hv-direct{
+  background:linear-gradient(145deg,#178d73,#086951);box-shadow:var(--db-cast);color:white
+}
+.hv-haven .hv-dock button.hv-main{padding-inline:30px;min-height:50px;font-size:16px;letter-spacing:.07em}
+.hv-haven button.hv-main:hover,.hv-direct:hover{background:#087462;transform:translateY(-1px);color:white}
+.hv-drag,.hv-loading{position:absolute;display:flex;align-items:center;justify-content:center;gap:14px;inset:0;color:#134c3e;pointer-events:none}
+.hv-drag{z-index:8;background:#e5fffae8;inset:18px;border-radius:25px;border:2px dashed #90bdad;font-size:21px;font-weight:600}
+.hv-simple{position:absolute;inset:12% 3% 20%;display:flex;align-items:center;justify-content:center;gap:3vw;overflow:auto}
+.hv-simple .hv-friend{height:min(37vw,48vh);width:min(37vw,48vh);max-width:390px;max-height:390px}
+.hv-simple>div:last-child{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:14px;border-radius:30px}
+.hv-haven .hv-simple button{flex-direction:column;width:clamp(100px,14vw,170px);min-height:108px;font-size:16px;font-weight:600}
+.hv-simple button svg{width:clamp(64px,9vw,118px);height:clamp(60px,12vh,110px)}
+.hv-simple button:hover{transform:translateY(-3px);background:white}
+.hv-sheet{max-width:min(492px,94vw);width:100%;max-height:90vh;padding:0;border-radius:28px;color:#1e473d;background:#fbfcf6;border:1px solid white;box-shadow:0 20px 95px #032f2a40}
+.hv-sheet::backdrop{background:#10383444;backdrop-filter:blur(12px)}
+.hv-sheet section{padding:24px 27px 28px}
+.hv-sheet header,.hv-kept,.hv-actions,.hv-chips{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.hv-sheet header{justify-content:space-between;margin-bottom:20px}
+.hv-sheet h2{font-size:22px;margin:0;letter-spacing:.04em}
+.hv-sheet h3{font-size:14px;color:#49695f;margin:23px 0 10px}
+.hv-sheet p{font-size:14px;color:#48685f;line-height:1.9;margin:10px 0}
+.hv-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.hv-haven .hv-sheet .hv-options button{background:#edf3eb;justify-content:flex-start;gap:12px;padding:15px 17px}
+.hv-options svg{color:#19775d;flex:none}
+.hv-haven .hv-sheet .hv-options button:hover{background:#d8eee2}
+.hv-haven .hv-chips button,.hv-haven .hv-kept button,.hv-haven .hv-actions button{font-size:14px;border-radius:17px;padding:8px 12px;background:#eaf1eb}
+.hv-haven .hv-chips button[aria-pressed=true]{background:#165e4d;color:white}
+.hv-kept{margin-block:8px}
+.hv-kept span{margin-right:auto}
+.hv-kept small{margin-left:12px;color:#5b726d}
+.hv-actions{border-top:1px solid #16352c1a;margin-top:24px;padding-top:18px;justify-content:flex-end}
+.hv-haven .hv-actions button:first-child{margin-right:auto}
+.hv-direct,.bean-turn button.hv-direct{display:flex;font-size:14px;white-space:normal;margin:12px 0;line-height:1.6}
+.hv-direct svg{flex:none}
+@media(max-width:700px),(max-height:590px){
+  .hv-brand time,.hv-haven .hv-bottom button.hv-hint,.hv-simple .hv-friend{display:none}
+  .hv-bottom{bottom:15px}
+  .hv-haven .hv-dock button,.hv-haven .hv-dock button.hv-main{font-size:14px;padding:8px 13px;min-height:40px;gap:5px}
+  .hv-dock{padding:5px;gap:2px}
+  .hv-head{top:12px;left:12px;right:12px}
+  .hv-bar,.hv-brand{height:42px}
+  .hv-brand{padding-inline:9px;gap:6px;font-size:14px}
+  .hv-brand svg{width:28px}
+  .hv-stage .db-hotspots button{padding:5px 9px;font-size:13px}
+  .hv-sheet section{padding:16px}
+  .hv-haven .hv-sheet .hv-options button{font-size:14px;padding:12px 8px;gap:6px}
+}
+@media(max-width:630px){
+  .hv-bottom{bottom:74px}
+  .hv-haven .hv-dock button{padding:8px 10px}
+  .hv-simple{inset:15% 0 22%}
+  .hv-priority{top:62px;left:13px;padding:6px 10px;font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.hv-haven *{transition:none!important}}
+
+.db-first .db-talk .hv-way{margin:8px 0 24px;color:#416458;font-size:16px;line-height:1.8}
+.db-first .db-talk fieldset button.hv-direct{margin:14px 0;padding:14px 24px;display:flex;align-items:center;justify-content:center;gap:10px;color:#fff;background:linear-gradient(145deg,#178d73,#086951);border-radius:20px;font-size:17px;font-weight:600}
+.db-first .db-talk fieldset button.hv-direct:hover{background:#0b745d;color:white}
+.db-first .db-welcome-top button[data-guide-voice][aria-pressed=true]{background:#0a6e5a;color:#fff}
+@media(max-width:550px){.db-first .db-welcome-top>div:first-child b{display:none}.db-first .db-welcome-top>div:last-child{gap:3px}}
+
+.hv-place{display:grid;justify-items:center;gap:9px;padding:12px 15px;color:#36584c;font-size:13px;white-space:nowrap}
+.hv-place>div{display:flex;gap:5px}
+.hv-haven .hv-place button{padding:6px 10px;gap:3px;border-radius:18px;background:#e3eee8;color:#285348}
+.hv-haven .hv-place button[aria-pressed=true]{background:#176951;color:white}
+@media(max-width:405px){.hv-place{padding:10px 5px;font-size:12px}.hv-haven .hv-place button{padding:6px 5px}}
+
+.hv-stage .aw-shade{z-index:-1}
+.hv-haven .hv-simple button.hv-friend{width:min(37vw,48vh);padding:0;background:transparent}
+.hv-simple>div:last-child:has(>button:only-child){grid-template-columns:1fr}
+.hv-haven .hv-find button[data-haven-forward],.hv-haven .hv-find button[data-haven-backward]{width:44px;padding-inline:0}
+.hv-haven .hv-find [data-haven-pick]{min-width:134px}
+.hv-haven .hv-bottom .hv-hint.hv-prompt{font-size:15px;padding:8px 19px;animation:aw-present .4s ease}
+.hv-haven .hv-sheet [data-haven-repeat]{font-size:14px}
+.hv-haven .hv-sheet .hv-options button[aria-pressed=true]{background:#d3ebdc;color:#175b47}
+.hv-haven[data-large=true] :is(.hv-bottom,.hv-sheet,.hv-head,.hv-priority){zoom:1.12}
+.hv-haven:is([data-wall=moon],[data-wall=city]){--hv-glass:linear-gradient(140deg,#f6fcfff7,#f1f7ffe8);color:#173f54}
+.hv-haven[data-wall=studio]{--hv-glass:linear-gradient(140deg,#fff9edf7,#fff0d9e6);color:#503826}
+.hv-haven[data-still=true] *{transition:none!important;animation:none!important}
+.hv-stage .hv-world[data-ready=true]{animation:aw-show .45s ease}
+.hv-haven .hv-simple{align-items:safe center}
+.hv-haven .hv-place,.hv-haven .hv-dock{max-width:94vw}
+.hv-haven :is(.hv-place>div,.hv-dock){flex-wrap:wrap;justify-content:center}
+.hv-haven .hv-bottom{width:max-content;max-width:96vw}
+body:has([data-bean-help][data-tucked=true]) .hv-haven :is(.aw-friend,.hv-friend){visibility:hidden}
+@media(max-width:750px),(max-height:590px){
+  .hv-head,.hv-haven .hv-bottom,.hv-haven .hv-sheet{zoom:1!important}
+  .hv-haven .hv-simple button.hv-friend,.hv-haven .hv-bottom .hv-hint.hv-prompt{display:none}
+  .hv-haven .hv-bottom .hv-dock{gap:1px}
+  .hv-haven .hv-find [data-haven-pick]{min-width:92px}
+  .hv-haven .hv-find button[data-haven-forward],.hv-haven .hv-find button[data-haven-backward]{width:29px}
+}
+@media(max-width:630px){
+  .hv-haven .hv-bottom{bottom:12px}
+  .hv-haven .hv-dock button{font-size:13px;padding:6px 8px}
+  .hv-haven .hv-dock button svg{width:16px}
+  .hv-haven .hv-bottom .hv-place{white-space:normal}
+  .hv-haven .hv-bottom .hv-place button{padding:4px 8px}
+}
+@media(max-height:485px){.hv-haven .hv-bottom .hv-place>span{display:none}.hv-haven .hv-bottom{gap:5px}.hv-haven .hv-bottom .hv-place{padding:6px}}
+
+/* One current action sits beside the scene. Exploration is opt-in. */
+.hv-next{position:absolute;display:flex;flex-direction:column;align-items:flex-start;gap:8px;z-index:4;top:calc(clamp(14px,3vh,30px) + 59px);left:clamp(16px,2.4vw,40px);pointer-events:none}
+.hv-next .hv-priority,.hv-next .hv-offer{border-radius:22px;pointer-events:auto}
+.hv-offer{display:flex;align-items:center;max-width:94vw;background:var(--hv-glass);box-shadow:var(--hv-edge);backdrop-filter:blur(15px);padding:4px;flex-wrap:wrap}
+.hv-offer button{background:none;display:inline-flex;gap:6px;align-items:center;border:0;font:inherit;color:inherit;cursor:pointer;padding:7px 9px;border-radius:22px;font-size:13px}
+.hv-offer button:first-child{font-size:14px;font-weight:600}
+.hv-offer button:hover{background:white}
+.hv-haven .hv-stage button.aw-friend{touch-action:none;cursor:grab;bottom:max(26%,156px);width:clamp(135px,min(34vh,48vw),390px)}
+.hv-haven .hv-stage button.aw-friend:active{cursor:grabbing}
+.hv-stage .aw-air{z-index:0}
+.hv-haven .hv-bottom .hv-actions-home{display:flex;align-items:center;padding:6px;gap:6px;border-radius:40px}
+.hv-haven .hv-actions-home button:not(.hv-main){width:48px;height:48px;min-height:0;padding:0;border-radius:50%}
+.hv-haven .hv-actions-home .hv-main[data-haven-guide]{height:52px;border-radius:30px;box-shadow:inset 0 1px 1px #fff8,0 2px 0 #0d5144,0 5px 10px #0e482124;margin-bottom:2px}
+.hv-haven .hv-bottom .hv-welcome{font-size:15px;background:var(--hv-glass);padding:9px 19px;font-weight:550}
+.hv-haven[data-wall=studio] .hv-actions-home button.hv-main{background:linear-gradient(145deg,#af5a2b,#7d4127);box-shadow:0 2px 0 #6b2e19}
+.hv-haven:is([data-wall=city],[data-wall=moon]) .hv-actions-home button.hv-main{background:linear-gradient(145deg,#2b7c9e,#224980);box-shadow:0 2px 0 #102f56}
+.hv-haven .hv-break{isolation:isolate}
+.hv-break .hv-twilight{position:absolute;inset:0;background:linear-gradient(155deg,#171b3533,#0c153c8c);pointer-events:none}
+.hv-haven .hv-break [data-haven-resume]{position:absolute;bottom:6%;left:50%;transform:translateX(-50%);border:1px solid #fff7;color:inherit;font:inherit;font-weight:600;background:var(--hv-glass);backdrop-filter:blur(16px);display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:35px;white-space:nowrap;cursor:pointer;box-shadow:var(--hv-edge);transition:opacity .4s}
+.hv-haven .hv-break [data-haven-resume]:hover{background:white}
+.hv-service[hidden]{display:none!important}
+@media(max-width:620px),(max-height:565px){
+ .hv-haven .hv-stage button.aw-friend{bottom:26%;width:clamp(95px,min(32vh,45vw),205px)}
+ .hv-haven .hv-actions-home .hv-main[data-haven-guide]{height:41px;padding-inline:18px}
+ .hv-haven .hv-actions-home button:not(.hv-main){height:40px;width:40px}
+ .hv-haven .hv-bottom .hv-actions-home{padding:4px}
+ .hv-next{top:61px;left:12px}
+ .hv-haven .hv-brand strong{display:none}
+ .hv-haven .hv-head .hv-bar button{min-width:31px;padding-inline:6px}
+}
+@media(max-width:390px){.hv-haven .hv-brand{display:none}.hv-head{justify-content:flex-end}}
+.hv-haven .hv-sheet .hv-options button,.hv-haven .hv-bottom button.hv-hint{white-space:normal;overflow-wrap:anywhere}
+.hv-haven .hv-sheet .hv-options button{text-align:left}
+.hv-haven .hv-sheet{overscroll-behavior:contain}
+.hv-haven .hv-next{max-width:calc(100% - 32px)}
+.hv-next .hv-priority,.hv-offer button:first-child{max-width:100%;white-space:normal;text-align:left}
+.hv-offer button svg,.hv-next .hv-priority svg{flex:none}
+.hv-haven .hv-bottom .hv-actions-home .hv-main{white-space:normal;height:auto;max-width:calc(100vw - 160px);overflow-wrap:anywhere}
+.hv-haven .hv-actions-home .hv-main svg{flex:none}
+@media(max-width:750px),(max-height:590px){
+  .hv-haven[data-large=true] .hv-sheet :is(p,h3,button),.hv-haven[data-large=true] .hv-bottom .hv-dock button,
+  .hv-haven[data-large=true] .hv-offer button,.hv-haven[data-large=true] .hv-stage .db-hotspots button{font-size:16px}
+  .hv-haven .hv-find button[data-haven-forward],.hv-haven .hv-find button[data-haven-backward]{width:38px}
+  .hv-haven .hv-place,.hv-haven .hv-bottom .hv-dock{max-height:35dvh;overflow:auto;overscroll-behavior:contain}
+  .hv-haven .hv-simple{inset:65px 6px 100px}
+  .hv-haven .hv-next+.hv-bottom{gap:6px}
+  .hv-stage:has(.hv-next) .hv-simple{top:140px}
+  .hv-haven .hv-bottom .hv-actions-home .hv-main{padding-inline:14px}
+}
+@media(max-width:750px) and (min-height:540px){
+  .hv-haven[data-empty=true] .hv-bottom button.hv-welcome{display:inline-flex;max-width:92vw;font-size:14px;padding:8px 11px}
+  .hv-haven[data-empty=true][data-large=true] .hv-bottom button.hv-welcome{font-size:16px}
+}
+@media(max-width:370px){.hv-haven .hv-sheet .hv-options{grid-template-columns:1fr}}
+@media(max-height:460px){
+  .hv-stage:has(.hv-next) .hv-simple{top:107px;bottom:72px}
+  .hv-haven .hv-next{flex-direction:row;overflow:auto;max-height:45px;pointer-events:auto}
+  .hv-haven .hv-next :is(.hv-offer,.hv-priority){flex-shrink:0;flex-wrap:nowrap}
+}

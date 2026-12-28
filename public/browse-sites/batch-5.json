@@ -1,0 +1,465 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "latimes",
+      "title": "新京报",
+      "href": "https://www.bjnews.com.cn/"
+    },
+    {
+      "id": "npr",
+      "title": "NPR",
+      "href": "https://www.npr.org/"
+    },
+    {
+      "id": "pbs",
+      "title": "PBS",
+      "href": "https://www.pbs.org/"
+    },
+    {
+      "id": "propublica",
+      "title": "ProPublica",
+      "href": "https://www.propublica.org/"
+    },
+    {
+      "id": "theatlantic",
+      "title": "The Atlantic",
+      "href": "https://www.theatlantic.com/"
+    },
+    {
+      "id": "newyorker",
+      "title": "The New Yorker",
+      "href": "https://www.newyorker.com/"
+    },
+    {
+      "id": "time",
+      "title": "TIME",
+      "href": "https://time.com/"
+    },
+    {
+      "id": "newsweek",
+      "title": "Newsweek",
+      "href": "https://www.newsweek.com/"
+    },
+    {
+      "id": "independent",
+      "title": "The Independent",
+      "href": "https://www.independent.co.uk/"
+    },
+    {
+      "id": "thetimes",
+      "title": "The Times",
+      "href": "https://www.thetimes.co.uk/"
+    },
+    {
+      "id": "sky-news",
+      "title": "Sky News",
+      "href": "https://news.sky.com/"
+    },
+    {
+      "id": "spiegel",
+      "title": "Der Spiegel",
+      "href": "https://www.spiegel.de/"
+    },
+    {
+      "id": "zeit",
+      "title": "DIE ZEIT",
+      "href": "https://www.zeit.de/"
+    },
+    {
+      "id": "sueddeutsche",
+      "title": "Süddeutsche Zeitung",
+      "href": "https://www.sueddeutsche.de/"
+    },
+    {
+      "id": "lemonde",
+      "title": "Le Monde",
+      "href": "https://www.lemonde.fr/"
+    },
+    {
+      "id": "lefigaro",
+      "title": "Le Figaro",
+      "href": "https://www.lefigaro.fr/"
+    },
+    {
+      "id": "liberation",
+      "title": "Libération",
+      "href": "https://www.liberation.fr/"
+    },
+    {
+      "id": "corriere",
+      "title": "Corriere della Sera",
+      "href": "https://www.corriere.it/"
+    },
+    {
+      "id": "repubblica",
+      "title": "la Repubblica",
+      "href": "https://www.repubblica.it/"
+    },
+    {
+      "id": "elpais",
+      "title": "El País",
+      "href": "https://elpais.com/"
+    },
+    {
+      "id": "elmundo",
+      "title": "El Mundo",
+      "href": "https://www.elmundo.es/"
+    },
+    {
+      "id": "asahi",
+      "title": "朝日新闻",
+      "href": "https://www.asahi.com/"
+    },
+    {
+      "id": "mainichi",
+      "title": "每日新闻",
+      "href": "https://mainichi.jp/"
+    },
+    {
+      "id": "nikkei",
+      "title": "日本経済新聞",
+      "href": "https://www.nikkei.com/"
+    },
+    {
+      "id": "scmp",
+      "title": "South China Morning Post",
+      "href": "https://www.scmp.com/"
+    },
+    {
+      "id": "straitstimes",
+      "title": "The Straits Times",
+      "href": "https://www.straitstimes.com/"
+    },
+    {
+      "id": "thehindu",
+      "title": "The Hindu",
+      "href": "https://www.thehindu.com/"
+    },
+    {
+      "id": "timesofindia",
+      "title": "Times of India",
+      "href": "https://timesofindia.indiatimes.com/"
+    },
+    {
+      "id": "hindustantimes",
+      "title": "Hindustan Times",
+      "href": "https://www.hindustantimes.com/"
+    },
+    {
+      "id": "abc-au",
+      "title": "ABC Australia",
+      "href": "https://www.abc.net.au/news"
+    },
+    {
+      "id": "smh",
+      "title": "Sydney Morning Herald",
+      "href": "https://www.smh.com.au/"
+    },
+    {
+      "id": "theage",
+      "title": "The Age",
+      "href": "https://www.theage.com.au/"
+    },
+    {
+      "id": "cbc",
+      "title": "CBC News",
+      "href": "https://www.cbc.ca/news"
+    },
+    {
+      "id": "globalnews",
+      "title": "Global News",
+      "href": "https://globalnews.ca/"
+    },
+    {
+      "id": "mcmaster",
+      "title": "McMaster University",
+      "href": "https://www.mcmaster.ca/"
+    },
+    {
+      "id": "utoronto",
+      "title": "University of Toronto",
+      "href": "https://www.utoronto.ca/"
+    },
+    {
+      "id": "ubc",
+      "title": "UBC",
+      "href": "https://www.ubc.ca/"
+    },
+    {
+      "id": "harvard",
+      "title": "Harvard",
+      "href": "https://www.harvard.edu/"
+    },
+    {
+      "id": "yale",
+      "title": "Yale",
+      "href": "https://www.yale.edu/"
+    },
+    {
+      "id": "princeton",
+      "title": "Princeton",
+      "href": "https://www.princeton.edu/"
+    },
+    {
+      "id": "stanford",
+      "title": "Stanford",
+      "href": "https://www.stanford.edu/"
+    },
+    {
+      "id": "berkeley",
+      "title": "UC Berkeley",
+      "href": "https://www.berkeley.edu/"
+    },
+    {
+      "id": "caltech",
+      "title": "Caltech",
+      "href": "https://www.caltech.edu/"
+    },
+    {
+      "id": "cmu",
+      "title": "CMU",
+      "href": "https://www.cmu.edu/"
+    },
+    {
+      "id": "mit-www",
+      "title": "MIT",
+      "href": "https://www.mit.edu/"
+    },
+    {
+      "id": "oxford",
+      "title": "University of Oxford",
+      "href": "https://www.ox.ac.uk/"
+    },
+    {
+      "id": "cambridge",
+      "title": "University of Cambridge",
+      "href": "https://www.cam.ac.uk/"
+    },
+    {
+      "id": "imperial",
+      "title": "Imperial College London",
+      "href": "https://www.imperial.ac.uk/"
+    },
+    {
+      "id": "ucl",
+      "title": "UCL",
+      "href": "https://www.ucl.ac.uk/"
+    },
+    {
+      "id": "ethz",
+      "title": "ETH Zürich",
+      "href": "https://ethz.ch/en.html"
+    },
+    {
+      "id": "epfl",
+      "title": "EPFL",
+      "href": "https://www.epfl.ch/en/"
+    },
+    {
+      "id": "sorbonne",
+      "title": "Sorbonne Université",
+      "href": "https://www.sorbonne-universite.fr/en"
+    },
+    {
+      "id": "tu-munich",
+      "title": "TUM",
+      "href": "https://www.tum.de/en/"
+    },
+    {
+      "id": "heidelberg",
+      "title": "Heidelberg University",
+      "href": "https://www.uni-heidelberg.de/en"
+    },
+    {
+      "id": "tokyo-u",
+      "title": "東京大学",
+      "href": "https://www.u-tokyo.ac.jp/en/"
+    },
+    {
+      "id": "kyoto-u",
+      "title": "京都大学",
+      "href": "https://www.kyoto-u.ac.jp/en"
+    },
+    {
+      "id": "tsinghua",
+      "title": "清华大学",
+      "href": "https://www.tsinghua.edu.cn/en/"
+    },
+    {
+      "id": "pku",
+      "title": "北京大学",
+      "href": "https://english.pku.edu.cn/"
+    },
+    {
+      "id": "fudan",
+      "title": "复旦大学",
+      "href": "https://www.fudan.edu.cn/en/"
+    },
+    {
+      "id": "sjtu",
+      "title": "上海交通大学",
+      "href": "https://en.sjtu.edu.cn/"
+    },
+    {
+      "id": "zju",
+      "title": "浙江大学",
+      "href": "https://www.zju.edu.cn/english/"
+    },
+    {
+      "id": "ustc",
+      "title": "中国科学技术大学",
+      "href": "https://en.ustc.edu.cn/"
+    },
+    {
+      "id": "nju",
+      "title": "南京大学",
+      "href": "https://www.nju.edu.cn/en/main.htm"
+    },
+    {
+      "id": "hku",
+      "title": "香港大学",
+      "href": "https://www.hku.hk/"
+    },
+    {
+      "id": "cuhk",
+      "title": "香港中文大学",
+      "href": "https://www.cuhk.edu.hk/english/"
+    },
+    {
+      "id": "ntu-sg",
+      "title": "Nanyang Technological University",
+      "href": "https://www.ntu.edu.sg/"
+    },
+    {
+      "id": "nus",
+      "title": "National University of Singapore",
+      "href": "https://nus.edu.sg/"
+    },
+    {
+      "id": "korea-u",
+      "title": "고려대학교",
+      "href": "https://www.korea.ac.kr/sites/en/index.html"
+    },
+    {
+      "id": "snu",
+      "title": "Seoul National University",
+      "href": "https://en.snu.ac.kr/"
+    },
+    {
+      "id": "melbourne",
+      "title": "University of Melbourne",
+      "href": "https://www.unimelb.edu.au/"
+    },
+    {
+      "id": "anu",
+      "title": "Australian National University",
+      "href": "https://www.anu.edu.au/"
+    },
+    {
+      "id": "sciencemuseum",
+      "title": "Science Museum",
+      "href": "https://www.sciencemuseum.org.uk/"
+    },
+    {
+      "id": "naturalhistory",
+      "title": "Natural History Museum",
+      "href": "https://www.nhm.ac.uk/"
+    },
+    {
+      "id": "vam",
+      "title": "V&A Museum",
+      "href": "https://www.vam.ac.uk/"
+    },
+    {
+      "id": "louvre-abu",
+      "title": "Louvre Abu Dhabi",
+      "href": "https://www.louvreabudhabi.ae/en"
+    },
+    {
+      "id": "nationalgallery",
+      "title": "National Gallery",
+      "href": "https://www.nationalgallery.org.uk/"
+    },
+    {
+      "id": "tretyakov",
+      "title": "Tretyakov Gallery",
+      "href": "https://www.tretyakovgallery.ru/en/"
+    },
+    {
+      "id": "statmuse",
+      "title": "StatMuse",
+      "href": "https://www.statmuse.com/"
+    },
+    {
+      "id": "worldometers",
+      "title": "Worldometer",
+      "href": "https://www.worldometers.info/"
+    },
+    {
+      "id": "numbeo",
+      "title": "Numbeo",
+      "href": "https://www.numbeo.com/"
+    },
+    {
+      "id": "tradingeconomics",
+      "title": "Trading Economics",
+      "href": "https://tradingeconomics.com/"
+    },
+    {
+      "id": "fred",
+      "title": "FRED",
+      "href": "https://fred.stlouisfed.org/"
+    },
+    {
+      "id": "bls",
+      "title": "Bureau of Labor Statistics",
+      "href": "https://www.bls.gov/"
+    },
+    {
+      "id": "bea",
+      "title": "Bureau of Economic Analysis",
+      "href": "https://www.bea.gov/"
+    },
+    {
+      "id": "imf",
+      "title": "IMF",
+      "href": "https://www.imf.org/en/Home"
+    },
+    {
+      "id": "bis",
+      "title": "Bank for International Settlements",
+      "href": "https://www.bis.org/"
+    },
+    {
+      "id": "fastapi",
+      "title": "FastAPI",
+      "href": "https://fastapi.tiangolo.com/"
+    },
+    {
+      "id": "symfony",
+      "title": "Symfony",
+      "href": "https://symfony.com/"
+    },
+    {
+      "id": "expressjs",
+      "title": "Express",
+      "href": "https://expressjs.com/"
+    },
+    {
+      "id": "nestjs",
+      "title": "NestJS",
+      "href": "https://nestjs.com/"
+    },
+    {
+      "id": "fastify",
+      "title": "Fastify",
+      "href": "https://fastify.dev/"
+    },
+    {
+      "id": "hono",
+      "title": "Hono",
+      "href": "https://hono.dev/"
+    }
+  ]
+}

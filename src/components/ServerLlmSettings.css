@@ -1,0 +1,130 @@
+.server-llm-sheet {
+  max-width: 560px;
+}
+
+.sls-status {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--muted, #8a8f98);
+  margin: 6px 0 12px;
+}
+
+.sls-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+.sls-dot.on { background: #2ecc71; }
+.sls-dot.off { background: #c0392b; }
+
+.sls-section {
+  border: 1px solid var(--border, rgba(128, 128, 128, 0.25));
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.sls-section-title {
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.sls-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.sls-label {
+  font-size: 12px;
+  color: var(--muted, #8a8f98);
+}
+
+.sls-radio,
+.sls-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.sls-radio input[disabled] {
+  cursor: not-allowed;
+}
+
+.sls-num {
+  width: 64px;
+}
+
+.sls-advanced-toggle {
+  background: none;
+  border: none;
+  color: var(--accent, #4a90d9);
+  font-size: 12px;
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+.sls-advanced {
+  border-top: 1px dashed var(--border, rgba(128, 128, 128, 0.25));
+  margin-top: 6px;
+  padding-top: 6px;
+}
+
+.sls-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.sls-btn {
+  border: 1px solid var(--border, rgba(128, 128, 128, 0.35));
+  background: var(--surface, rgba(128, 128, 128, 0.08));
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.sls-btn:disabled { opacity: 0.55; cursor: default; }
+.sls-btn-primary {
+  background: var(--accent, #4a90d9);
+  color: #fff;
+  border-color: transparent;
+}
+.sls-btn-ghost { background: transparent; }
+
+.sls-flash {
+  font-size: 12px;
+}
+.sls-flash-ok { color: #2ecc71; }
+.sls-flash-err { color: #e74c3c; }
+.sls-flash-info { color: var(--muted, #8a8f98); }
+
+.sls-warn {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #b45309;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.sls-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 6px;
+}

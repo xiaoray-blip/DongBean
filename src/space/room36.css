@@ -1,0 +1,164 @@
+.room36 {
+  --r-ink:var(--ink,#243933);
+  --r-paper:var(--paper,#fbfaf6);
+  --r-accent:var(--accent,#137860);
+  --r-edge:var(--line,#dcded7);
+  --r-soft:color-mix(in srgb,var(--r-accent) 7%,var(--r-paper));
+  --r-muted:var(--muted,#586f65);
+  display:flex;
+  flex-direction:column;
+  min-height:0;
+  min-width:0;
+  height:100%;
+  width:100%;
+  background:var(--r-paper);
+  color:var(--r-ink);
+  font:14px/1.55 "Segoe UI","Microsoft YaHei UI",sans-serif;
+  overflow:hidden;
+  container:room / inline-size;
+  text-align:left;
+}
+.room36 *, .room36 *::before, .room36 *::after { box-sizing:border-box; min-width:0 }
+.room36 button,.room36 input,.room36 textarea,.room36 select {
+  font:inherit;
+  line-height:1.5;
+  margin:0;
+  color:var(--r-ink);
+  max-width:100%;
+  background:transparent;
+  border:1px solid var(--r-edge);
+  border-radius:9px;
+  height:auto;
+  box-shadow:none;
+}
+.room36 button {
+  padding:6px 11px;
+  min-height:33px;
+  background:var(--r-paper);
+  cursor:pointer;
+  white-space:normal;
+  font-size:13px;
+  overflow-wrap:anywhere;
+}
+.room36 button:disabled {cursor:default;opacity:.52}
+.room36 button:hover:enabled,.room36 button[aria-pressed=true] {background:var(--r-soft);color:var(--r-accent);border-color:var(--r-accent)}
+.room36 button.r36primary {background:var(--r-accent);color:white;border-color:transparent;font-weight:550}
+.room36 button.r36primary:hover:enabled {background:color-mix(in srgb,var(--r-accent),black 14%);color:white}
+.room36 :focus-visible {outline:2px solid var(--r-accent);outline-offset:1px}
+.room36 input:not([type=checkbox]),.room36 select,.room36 textarea {
+  padding:8px 10px;
+  width:100%;
+  background:var(--r-paper);
+  min-height:35px;
+  user-select:text;
+}
+.room36 textarea {resize:vertical;display:block;line-height:1.55}
+.room36 input::placeholder,.room36 textarea::placeholder {color:var(--r-muted)}
+.room36 input[type=checkbox] {accent-color:var(--r-accent);width:15px;height:15px;flex-shrink:0}
+.room36 label {display:flex;align-items:center;gap:7px;overflow-wrap:anywhere;cursor:pointer}
+.room36 label select {flex:1}
+.room36 nav {
+  display:flex;
+  flex:none;
+  align-items:center;
+  gap:5px;
+  padding:8px clamp(6px,3cqi,20px);
+  border-bottom:1px solid var(--r-edge);
+  overflow:auto;
+}
+.room36 nav button {
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:5px;
+  flex-shrink:0;
+  border:0;
+  padding:6px 9px;
+  font-weight:500;
+}
+.room36 nav .r36reload {margin-left:auto}
+.room36 nav svg {width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.room36 nav [aria-pressed=true] {font-weight:650}
+.room36 .r36body {
+  min-height:0;
+  overflow:auto;
+  overscroll-behavior:contain;
+  padding:clamp(10px,4cqi,26px);
+  overflow-wrap:anywhere;
+  flex:1;
+  scrollbar-width:thin;
+}
+.room36 .r36body>fieldset,.room36 .r36group,.room36 article,.room36 details[open] {
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:10px;
+}
+.room36 .r36body>fieldset {max-width:740px;padding:0 0 1rem;border:none;margin:0 auto}
+.room36 article {
+  padding:clamp(10px,3cqi,16px);
+  border:1px solid var(--r-edge);
+  background:color-mix(in srgb,var(--r-ink) 2%,var(--r-paper));
+  border-radius:14px;
+}
+.room36 h3 {font-weight:600;font-size:17px;line-height:1.45;letter-spacing:.01em;margin:0}
+.room36 fieldset>*+h3 {margin-top:14px}
+.room36 p,.room36 small {
+  margin:0;
+  color:var(--r-muted);
+  font-size:13px;
+  line-height:1.6;
+  display:block;
+}
+.room36 small {font-size:12px}
+.room36 [role=alert] {background:#ffebe1;color:#8b3d29;padding:8px 10px;border-radius:9px;margin-bottom:10px}
+.room36 summary {cursor:pointer;user-select:none;color:var(--r-accent);font-weight:500;font-size:13px;padding-block:4px}
+.room36 details {border-top:1px solid var(--r-edge);padding-top:6px}
+.room36 .r36group>details:first-child {border:0;padding-top:0}
+.room36 details[open]>*+* {margin-top:8px}
+.room36 .r36line {display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.room36 .r36line>:is(span,strong,h3) {flex:auto}
+.room36 .r36pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-block:8px}
+.room36 .r36pair label {display:grid}
+.room36 .r36items {
+  max-height:216px;
+  overflow:auto;
+  padding:5px 3px;
+  overscroll-behavior:contain;
+  scrollbar-width:thin;
+}
+.room36 .r36items>div+div {border-top:1px solid var(--r-edge)}
+.room36 .r36items>div {padding-block:6px}
+.room36 .r36items>div label {flex:1}
+.room36 .r36items>label {font-size:13px;padding:5px 7px;background:var(--r-soft);border-radius:7px}
+.room36 pre {white-space:pre-wrap;word-break:break-word;user-select:text;overflow:auto;max-height:320px;background:var(--r-soft);color:var(--r-ink);border-radius:8px;padding:10px;font:13px/1.65 ui-monospace,monospace;margin:0}
+@container room (max-width:398px) {
+  .room36 nav button {padding:6px 7px}
+  .room36 nav button[aria-pressed] svg {display:none}
+  .room36 .r36body {padding:12px}
+}
+@container room (max-width:274px) {
+  .room36 nav {gap:0;padding:4px}
+  .room36 nav button {padding:5px}
+  .room36 .r36pair {grid-template-columns:minmax(0,1fr)}
+}
+
+
+.room36 .r36view {position:relative;isolation:isolate;aspect-ratio:640/382;width:100%;border-radius:17px;overflow:hidden;background:#f5dfb6;margin-block:0 8px}
+.room36 .r36drawing {position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.room36 .r36visitor {position:absolute;left:35.7%;width:28.6%;top:17%;overflow:hidden;height:48%;pointer-events:none}
+.room36 .r36visitor svg {width:100%;height:auto}
+.room36 .r36view button.r36place {position:absolute;transform:translate(-50%,-50%);background:#fffbef;color:#483622;font-size:clamp(11px,3.2cqi,14px);border-radius:99px;border:1px solid #fffbef;padding:4px clamp(6px,2.4cqi,13px);min-height:24px;line-height:1.35;box-shadow:0 2px 8px #472c1940;white-space:nowrap;font-weight:600}
+.room36 .r36view button.r36place:enabled:hover,.room36 .r36view button.r36place[aria-pressed=true]{background:#175e50;color:#fffdeb}
+.room36 .r36place:focus-visible{outline:2px solid #193c35;outline-offset:3px}
+.room36 .r36-books{top:36%;left:14%}
+.room36 .r36-works{top:36%;left:84%}
+.room36 .r36-memory{top:87%;left:12%}
+.room36 .r36-bench{top:80%;left:50%}
+.room36 .r36-lab{top:79%;left:86%}
+@container room (max-width:480px){
+  .room36 nav button[aria-pressed] svg {display:none}
+  .room36 nav button {padding-inline:6px}
+  .room36 nav {gap:2px}
+}
+

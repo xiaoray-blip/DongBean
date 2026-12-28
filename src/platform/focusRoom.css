@@ -1,0 +1,200 @@
+.db-focus-room {
+  --fr-ink: #174b3d;
+  --fr-dial: clamp(208px, min(72vw, 47vh), 394px);
+  --fr-gap: clamp(18px, 4vh, 36px);
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  z-index: 820;
+  overflow: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+  color: var(--fr-ink);
+  background:
+    radial-gradient(ellipse 74% 51% at 48% 0%, #fffdf3 8%, transparent 98%),
+    radial-gradient(ellipse 70% 90% at 0 84%, #d3eddf 5%, transparent 88%),
+    radial-gradient(ellipse 56% 81% at 102% 91%, #c1e5d7 7%, transparent 95%),
+    #faf8ec;
+  font: 14px/1.5 "Segoe UI Variable Text", "Microsoft YaHei UI", "PingFang SC", sans-serif;
+  text-align: center;
+  color-scheme: light;
+  -webkit-app-region: no-drag;
+}
+.db-focus-room *, .db-focus-room *::before, .db-focus-room *::after { box-sizing: border-box }
+.db-focus-room::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 41%;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 73% 85% at 96% 136%, #72b29845 99%, transparent 99.5%),
+    radial-gradient(ellipse 76% 70% at 3% 132%, #93b9973b 99%, transparent 99.5%),
+    radial-gradient(ellipse 42% 94% at -4% 130%, #7cb59e2b 99%, transparent 99.5%),
+    radial-gradient(ellipse 49% 85% at 111% 108%, #fffdf442 99%, transparent 99.5%);
+}
+.db-focus-room button, .db-focus-room input {
+  background: transparent;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: none;
+  font: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+.db-focus-room button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  gap: 6px;
+  padding: 0 13px;
+  white-space: nowrap;
+  cursor: pointer;
+  line-height: 1.2;
+  font-weight: 550;
+}
+.db-focus-room button:not(:disabled):hover { background-color: #1853410e }
+.db-focus-room :is(button, input):focus-visible { outline: 3px solid #188262; outline-offset: 3px }
+.db-focus-room header {
+  padding: clamp(12px, 3vh, 30px) clamp(10px, 2.5vw, 40px) 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.db-focus-room h1 {
+  margin: 0;
+  font-size: 17px;
+  padding-left: 19px;
+  line-height: 1.2;
+  border-left: 1px solid #18534140;
+  letter-spacing: .08em;
+}
+.db-focus-room .fr-center {
+  margin: auto;
+  padding: 20px 12px clamp(54px, 10vh, 105px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--fr-gap);
+  width: 100%;
+}
+.db-focus-room .fr-dial {
+  position: relative;
+  width: var(--fr-dial);
+  height: var(--fr-dial);
+  border-radius: 50%;
+  background: radial-gradient(circle, #fffef5 39%, #faf8ec 65%, #eeeedd 71%);
+  box-shadow: 0 28px 54px -16px #28543a4d, 0 9px 0 #c4d7c6, 0 10px 0 #acc5b7,
+    0 16px 10px -7px #19372b31, inset 0 4px 3px white, inset 0 -3px 5px #31523918;
+  font-variant-numeric: tabular-nums;
+}
+.db-focus-room .fr-ring { display: block; width: 100%; height: 100% }
+.db-focus-room [data-focus-timer], .db-focus-room .fr-label {
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  letter-spacing: -.036em;
+  font-size: calc(var(--fr-dial) * .187);
+  font-weight: 600;
+  line-height: 1.1;
+}
+.db-focus-room .fr-label {
+  top: 68%;
+  color: #476d59;
+  letter-spacing: .05em;
+  font-size: clamp(13px, calc(var(--fr-dial) * .044), 16px);
+  font-weight: 500;
+}
+.db-focus-room .fr-options {
+  min-height: 50px;
+  display: grid;
+  place-items: center;
+  color: #466458;
+  font-size: 13px;
+}
+.db-focus-room .fr-minutes {
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  gap: 3px;
+  background: #fffef6c9;
+  border-radius: 17px;
+  border: 1px solid #57846b30;
+  box-shadow: 0 2px 6px #285b4712;
+  font-variant-numeric: tabular-nums;
+}
+.db-focus-room .fr-minutes button {
+  font-size: 16px;
+  width: clamp(36px, 12vw, 52px);
+  color: var(--fr-ink);
+}
+.db-focus-room .fr-minutes button[aria-pressed=true] { background-color: #d5efdf; color: #075940 }
+.db-focus-room .fr-minutes label {
+  margin-left: 4px;
+  padding-inline: 5px 9px;
+  border-left: 1px solid #44785d36;
+}
+.db-focus-room .fr-minutes input {
+  width: 52px;
+  height: 32px;
+  padding-left: 3px;
+  margin-right: 5px;
+  background-color: #d5e6da66;
+  box-shadow: inset 0 -1px 0 #38795f55;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--fr-ink);
+  text-align: center;
+}
+.db-focus-room .fr-minutes input:hover { background-color: #e4f1e6 }
+.db-focus-room .fr-error { margin-top: 9px; color: #963d19 }
+.db-focus-room :is(.fr-actions, .fr-finish) { display: flex; align-items: center; gap: 8px }
+.db-focus-room .fr-actions > button:not(.fr-main) { width: 75px; padding: 0 2px }
+.db-focus-room .fr-actions .fr-main {
+  min-width: 174px;
+  gap: 9px;
+  min-height: 52px;
+  border: 1px solid #0a5f46;
+  border-radius: 28px;
+  background: linear-gradient(#19755c, #106247);
+  color: #fffef5;
+  font-size: 16px;
+  font-weight: 600;
+  box-shadow: 0 3px 0 #0f4e3d, 0 10px 17px -5px #18553b5c, inset 0 1px 0 #ffffff4a;
+}
+.db-focus-room .fr-actions .fr-main:active { transform: translateY(2px) }
+.db-focus-room .fr-main:disabled { opacity: .55; cursor: default }
+.db-focus-room .fr-finish { margin-top: -8px }
+@media (max-width: 660px) {
+  .db-focus-room .fr-center { padding-bottom: 170px }
+  .db-focus-room .fr-actions .fr-main { min-width: 126px }
+  .db-focus-room .fr-actions > button:not(.fr-main) { width: 66px }
+}
+@media (max-width: 355px) {
+  .db-focus-room .fr-minutes button { width: 34px; padding: 0 }
+  .db-focus-room .fr-minutes label { padding-inline: 1px 5px }
+  .db-focus-room .fr-actions { gap: 2px }
+}
+@media (max-height: 590px) {
+  .db-focus-room { --fr-gap: 16px; --fr-dial: 206px }
+  .db-focus-room .fr-center { padding-top: 12px }
+}
+.hv-service[data-large=true] .db-focus-room,
+.hv-service[data-large=true] .db-focus-room :is(.fr-options,.fr-label){font-size:16px}
+.hv-service[data-large=true] .db-focus-room :is(.fr-minutes button,.fr-minutes input,.fr-main){font-size:18px}
+.db-focus-room :is(.fr-actions,.fr-minutes){max-width:100%;flex-wrap:wrap;justify-content:center}
+.db-focus-room .fr-options{min-width:0;max-width:100%}
+@media(max-width:660px){.db-focus-room .fr-center{padding-bottom:72px}}
+@media(max-height:470px) and (min-width:560px){
+  .db-focus-room .fr-center{display:grid;grid-template-columns:1fr 1.3fr;justify-items:center;padding:12px 16px 38px;gap:12px;max-width:750px}
+  .db-focus-room .fr-dial{grid-row:1/4}
+  .db-focus-room .fr-actions{gap:3px}
+  .db-focus-room .fr-actions .fr-main{min-width:122px}
+}

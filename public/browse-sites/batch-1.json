@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "reuters",
+      "title": "新华网",
+      "href": "https://www.xinhuanet.com/"
+    },
+    {
+      "id": "apnews",
+      "title": "中国新闻网",
+      "href": "https://www.chinanews.com.cn/"
+    },
+    {
+      "id": "guardian",
+      "title": "环球网",
+      "href": "https://www.huanqiu.com/"
+    },
+    {
+      "id": "ft",
+      "title": "证券时报",
+      "href": "https://www.stcn.com/"
+    },
+    {
+      "id": "dw",
+      "title": "中国日报",
+      "href": "https://www.chinadaily.com.cn/"
+    },
+    {
+      "id": "nhk",
+      "title": "NHK World",
+      "href": "https://www3.nhk.or.jp/nhkworld/"
+    },
+    {
+      "id": "kotlin",
+      "title": "Kotlin",
+      "href": "https://kotlinlang.org/"
+    },
+    {
+      "id": "swift",
+      "title": "Swift",
+      "href": "https://www.swift.org/"
+    },
+    {
+      "id": "ruby",
+      "title": "Ruby",
+      "href": "https://www.ruby-lang.org/"
+    },
+    {
+      "id": "php",
+      "title": "PHP",
+      "href": "https://www.php.net/"
+    },
+    {
+      "id": "perl",
+      "title": "Perl",
+      "href": "https://www.perl.org/"
+    },
+    {
+      "id": "lua",
+      "title": "Lua",
+      "href": "https://www.lua.org/"
+    },
+    {
+      "id": "haskell",
+      "title": "Haskell",
+      "href": "https://www.haskell.org/"
+    },
+    {
+      "id": "elixir",
+      "title": "Elixir",
+      "href": "https://elixir-lang.org/"
+    },
+    {
+      "id": "clojure",
+      "title": "Clojure",
+      "href": "https://clojure.org/"
+    },
+    {
+      "id": "scala",
+      "title": "Scala",
+      "href": "https://www.scala-lang.org/"
+    },
+    {
+      "id": "nodejs",
+      "title": "Node.js",
+      "href": "https://nodejs.org/"
+    },
+    {
+      "id": "react",
+      "title": "React",
+      "href": "https://react.dev/"
+    },
+    {
+      "id": "vue",
+      "title": "Vue.js",
+      "href": "https://vuejs.org/"
+    },
+    {
+      "id": "svelte",
+      "title": "Svelte",
+      "href": "https://svelte.dev/"
+    },
+    {
+      "id": "angular",
+      "title": "Angular",
+      "href": "https://angular.dev/"
+    },
+    {
+      "id": "nextjs",
+      "title": "Next.js",
+      "href": "https://nextjs.org/"
+    },
+    {
+      "id": "astro",
+      "title": "Astro",
+      "href": "https://astro.build/"
+    },
+    {
+      "id": "tailwind",
+      "title": "Tailwind CSS",
+      "href": "https://tailwindcss.com/"
+    },
+    {
+      "id": "sass",
+      "title": "Sass",
+      "href": "https://sass-lang.com/"
+    },
+    {
+      "id": "webpack",
+      "title": "webpack",
+      "href": "https://webpack.js.org/"
+    },
+    {
+      "id": "vite",
+      "title": "Vite",
+      "href": "https://vitejs.dev/"
+    },
+    {
+      "id": "rollup",
+      "title": "Rollup",
+      "href": "https://rollupjs.org/"
+    },
+    {
+      "id": "esbuild",
+      "title": "esbuild",
+      "href": "https://esbuild.github.io/"
+    },
+    {
+      "id": "babel",
+      "title": "Babel",
+      "href": "https://babeljs.io/"
+    },
+    {
+      "id": "eslint",
+      "title": "ESLint",
+      "href": "https://eslint.org/"
+    },
+    {
+      "id": "prettier",
+      "title": "Prettier",
+      "href": "https://prettier.io/"
+    },
+    {
+      "id": "typescript",
+      "title": "TypeScript",
+      "href": "https://www.typescriptlang.org/"
+    },
+    {
+      "id": "deno",
+      "title": "Deno",
+      "href": "https://deno.com/"
+    },
+    {
+      "id": "bun",
+      "title": "Bun",
+      "href": "https://bun.sh/"
+    },
+    {
+      "id": "cloudflare",
+      "title": "阿里云",
+      "href": "https://www.aliyun.com/"
+    },
+    {
+      "id": "fastly",
+      "title": "腾讯云",
+      "href": "https://cloud.tencent.com/"
+    },
+    {
+      "id": "akamai",
+      "title": "华为云",
+      "href": "https://www.huaweicloud.com/"
+    },
+    {
+      "id": "digitalocean",
+      "title": "青云 QingCloud",
+      "href": "https://www.qingcloud.com/"
+    },
+    {
+      "id": "linode",
+      "title": "UCloud",
+      "href": "https://www.ucloud.cn/"
+    },
+    {
+      "id": "hetzner",
+      "title": "浪潮云",
+      "href": "https://cloud.inspur.com/"
+    },
+    {
+      "id": "vultr",
+      "title": "天翼云",
+      "href": "https://www.ctyun.cn/"
+    },
+    {
+      "id": "render",
+      "title": "火山引擎函数",
+      "href": "https://www.volcengine.com/product/vefaas"
+    },
+    {
+      "id": "railway",
+      "title": "阿里云 Serverless",
+      "href": "https://serverless.aliyun.com/"
+    },
+    {
+      "id": "vercel",
+      "title": "CODING DevOps",
+      "href": "https://coding.net/"
+    },
+    {
+      "id": "netlify",
+      "title": "京东云",
+      "href": "https://www.jdcloud.com/"
+    },
+    {
+      "id": "supabase",
+      "title": "Supabase",
+      "href": "https://supabase.com/"
+    },
+    {
+      "id": "planetscale",
+      "title": "PlanetScale",
+      "href": "https://planetscale.com/"
+    },
+    {
+      "id": "neon",
+      "title": "Neon",
+      "href": "https://neon.tech/"
+    },
+    {
+      "id": "cockroachlabs",
+      "title": "CockroachDB",
+      "href": "https://www.cockroachlabs.com/"
+    },
+    {
+      "id": "mongodb",
+      "title": "MongoDB",
+      "href": "https://www.mongodb.com/"
+    },
+    {
+      "id": "cassandra",
+      "title": "Apache Cassandra",
+      "href": "https://cassandra.apache.org/"
+    },
+    {
+      "id": "kafka",
+      "title": "Apache Kafka",
+      "href": "https://kafka.apache.org/"
+    },
+    {
+      "id": "pulsar",
+      "title": "Apache Pulsar",
+      "href": "https://pulsar.apache.org/"
+    },
+    {
+      "id": "spark",
+      "title": "Apache Spark",
+      "href": "https://spark.apache.org/"
+    },
+    {
+      "id": "hadoop",
+      "title": "Apache Hadoop",
+      "href": "https://hadoop.apache.org/"
+    },
+    {
+      "id": "airflow",
+      "title": "Apache Airflow",
+      "href": "https://airflow.apache.org/"
+    },
+    {
+      "id": "flink",
+      "title": "Apache Flink",
+      "href": "https://flink.apache.org/"
+    },
+    {
+      "id": "beam",
+      "title": "Apache Beam",
+      "href": "https://beam.apache.org/"
+    },
+    {
+      "id": "arrow",
+      "title": "Apache Arrow",
+      "href": "https://arrow.apache.org/"
+    },
+    {
+      "id": "opencv",
+      "title": "OpenCV",
+      "href": "https://opencv.org/"
+    },
+    {
+      "id": "pytorch",
+      "title": "PyTorch",
+      "href": "https://pytorch.org/"
+    },
+    {
+      "id": "tensorflow",
+      "title": "TensorFlow",
+      "href": "https://www.tensorflow.org/"
+    },
+    {
+      "id": "paperswithcode",
+      "title": "Papers With Code",
+      "href": "https://paperswithcode.com/"
+    },
+    {
+      "id": "semanticscholar",
+      "title": "Semantic Scholar",
+      "href": "https://www.semanticscholar.org/"
+    },
+    {
+      "id": "scholar",
+      "title": "百度学术",
+      "href": "https://xueshu.baidu.com/"
+    },
+    {
+      "id": "pubmed",
+      "title": "PubMed",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+      "id": "ncbi",
+      "title": "NCBI",
+      "href": "https://www.ncbi.nlm.nih.gov/"
+    },
+    {
+      "id": "ebi",
+      "title": "EMBL-EBI",
+      "href": "https://www.ebi.ac.uk/"
+    },
+    {
+      "id": "ensembl",
+      "title": "Ensembl",
+      "href": "https://www.ensembl.org/"
+    },
+    {
+      "id": "uniprot",
+      "title": "UniProt",
+      "href": "https://www.uniprot.org/"
+    },
+    {
+      "id": "rcsb",
+      "title": "RCSB PDB",
+      "href": "https://www.rcsb.org/"
+    },
+    {
+      "id": "chemeurope",
+      "title": "Chemistry World",
+      "href": "https://www.chemistryworld.com/"
+    },
+    {
+      "id": "aps",
+      "title": "APS Physics",
+      "href": "https://www.aps.org/"
+    },
+    {
+      "id": "iop",
+      "title": "IOPscience",
+      "href": "https://iopscience.iop.org/"
+    },
+    {
+      "id": "ams",
+      "title": "AMS",
+      "href": "https://www.ams.org/"
+    },
+    {
+      "id": "maa",
+      "title": "MAA",
+      "href": "https://www.maa.org/"
+    },
+    {
+      "id": "siam",
+      "title": "SIAM",
+      "href": "https://www.siam.org/"
+    },
+    {
+      "id": "oeis",
+      "title": "OEIS",
+      "href": "https://oeis.org/"
+    },
+    {
+      "id": "wolfram",
+      "title": "Wolfram",
+      "href": "https://www.wolfram.com/"
+    },
+    {
+      "id": "desmos",
+      "title": "Desmos",
+      "href": "https://www.desmos.com/"
+    },
+    {
+      "id": "geogebra",
+      "title": "GeoGebra",
+      "href": "https://www.geogebra.org/"
+    }
+  ]
+}

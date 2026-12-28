@@ -1,0 +1,202 @@
+{
+  "version": "M6.2-20261218",
+  "selection": "public-web-review",
+  "directories": [
+    {
+      "url": "https://www.qingnian8.com/",
+      "note": "设计资源与工具导航，含站酷、花瓣和 Dribbble。"
+    },
+    {
+      "url": "https://www.amz123.com/",
+      "note": "跨境电商平台和卖家工具入口。"
+    },
+    {
+      "url": "https://www.refseek.com/directory/science.html",
+      "note": "按机构和服务列出科学资源、简介和站外链接。"
+    },
+    {
+      "url": "https://www.toools.design/",
+      "note": "列出设计参考、排版与图标等资源。"
+    },
+    {
+      "url": "https://www.w3.org/membership/list/",
+      "note": "会员名称链接到各自机构的官网。"
+    },
+    {
+      "url": "https://www.odp.org/News/Newspapers/Regional/United_States/California/",
+      "note": "按地区收录报刊官网与简介。"
+    },
+    {
+      "url": "https://www.wheresites.com/well-known-airline-websites.html",
+      "note": "列出航空公司及其官方网站。"
+    },
+    {
+      "url": "https://www.javasoho.com/",
+      "note": "按开发手册和工具分类，链接至 MDN、TypeScript 和 Node.js 等站点。"
+    },
+    {
+      "url": "https://lib.dlut.edu.cn/index/kfkx/OAzydh/OAzydh.htm",
+      "note": "按期刊、预印本和图书分类的开放资源导航。"
+    },
+    {
+      "url": "https://www.europeanvirtualmuseum.it/Links5.htm",
+      "note": "列出欧洲不同博物馆的外部网址。"
+    }
+  ],
+  "products": [
+    {
+      "url": "https://tailwindcss.com/",
+      "note": "预览样式，切换编辑器布局。",
+      "entries": [
+        "https://play.tailwindcss.com/"
+      ]
+    },
+    {
+      "url": "https://sqlite.org/",
+      "note": "在 SQLite Fiddle 输入并执行 SQL。",
+      "entries": [
+        "https://sqlite.org/fiddle/index.html"
+      ]
+    },
+    {
+      "url": "https://pythontutor.com/",
+      "note": "选择语言并逐步查看代码执行。",
+      "entries": [
+        "https://pythontutor.com/visualize.html"
+      ]
+    },
+    {
+      "url": "https://esbuild.github.io/",
+      "note": "选择示例和版本以转换或打包代码。",
+      "entries": [
+        "https://esbuild.github.io/try/"
+      ]
+    },
+    {
+      "url": "https://www.amcharts.com/",
+      "note": "制作图表或地图。",
+      "entries": [
+        "https://live.amcharts.com/",
+        "https://www.amcharts.com/online-tools/svg-map-generator/",
+        "https://pixelmap.amcharts.com/"
+      ]
+    },
+    {
+      "url": "https://plotly.com/",
+      "note": "按分类查找可查看的 Dash 应用示例。",
+      "entries": [
+        "https://plotly.com/examples/"
+      ]
+    },
+    {
+      "url": "https://jupyter.org/",
+      "note": "选择 JupyterLab 等浏览器演示示例。",
+      "entries": [
+        "https://jupyter.org/try"
+      ]
+    },
+    {
+      "url": "https://www.programiz.com/",
+      "note": "进入 Python、JavaScript 或 SQL 代码编辑和运行页面。",
+      "entries": [
+        "https://www.programiz.com/python-programming/online-compiler/",
+        "https://www.programiz.com/javascript/online-compiler/",
+        "https://www.programiz.com/sql/online-compiler"
+      ]
+    },
+    {
+      "url": "https://www.ilovepdf.com/",
+      "note": "打开合并或压缩 PDF 的文件选择界面。",
+      "entries": [
+        "https://www.ilovepdf.com/merge_pdf",
+        "https://www.ilovepdf.com/compress_pdf"
+      ]
+    },
+    {
+      "url": "https://cloudconvert.com/",
+      "note": "打开 PDF、DOCX、HTML 等文档格式转换工具。",
+      "entries": [
+        "https://cloudconvert.com/pdf-to-docx",
+        "https://cloudconvert.com/docx-to-pdf",
+        "https://cloudconvert.com/html-to-txt"
+      ]
+    },
+    {
+      "url": "https://sumo.app/",
+      "note": "在线绘画或试用填色。",
+      "entries": [
+        "https://paint.sumo.app/"
+      ]
+    },
+    {
+      "url": "https://colorkit.co/",
+      "note": "调整配色或进行颜色记忆练习。",
+      "entries": [
+        "https://colorkit.co/color-palette-generator/",
+        "https://colorkit.co/color-memory-game/"
+      ]
+    },
+    {
+      "url": "https://www.colorhexa.com/",
+      "note": "输入色值生成渐变或混色。",
+      "entries": [
+        "https://www.colorhexa.com/color-gradient",
+        "https://www.colorhexa.com/color-blend"
+      ]
+    },
+    {
+      "url": "https://sudoku.com/",
+      "note": "选择简单数独或使用解题器。",
+      "entries": [
+        "https://sudoku.com/easy/",
+        "https://sudoku.com/sudoku-solver"
+      ]
+    },
+    {
+      "url": "https://www.timeanddate.com/",
+      "note": "按起止日期计算天数差。",
+      "entries": [
+        "https://www.timeanddate.com/date/duration.html"
+      ]
+    },
+    {
+      "url": "https://www.calculator.net/",
+      "note": "使用科学、分数或百分比计算器。",
+      "entries": [
+        "https://www.calculator.net/scientific-calculator.html",
+        "https://www.calculator.net/fraction-calculator.html",
+        "https://www.calculator.net/percent-calculator.html"
+      ]
+    },
+    {
+      "url": "https://www.random.org/",
+      "note": "模拟投掷骰子或随机打乱列表。",
+      "entries": [
+        "https://www.random.org/dice/",
+        "https://www.random.org/lists/"
+      ]
+    },
+    {
+      "url": "https://www.rapidtables.com/",
+      "note": "在记事本中调整字号、查找和替换。",
+      "entries": [
+        "https://www.rapidtables.com/tools/notepad.html"
+      ]
+    },
+    {
+      "url": "https://www.musicca.com/",
+      "note": "使用在线钢琴或节拍器。",
+      "entries": [
+        "https://www.musicca.com/piano",
+        "https://www.musicca.com/metronome"
+      ]
+    },
+    {
+      "url": "https://www.online-timers.com/",
+      "note": "用按钮或空格控制在线秒表。",
+      "entries": [
+        "https://stopwatch.online-timers.com/online-stopwatch"
+      ]
+    }
+  ]
+}

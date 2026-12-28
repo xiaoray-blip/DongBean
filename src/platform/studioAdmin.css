@@ -1,0 +1,116 @@
+.pf-studio-admin {
+  --sa-ink:#153c34; --sa-text:#526b63; --sa-stroke:#dce6dc; --sa-active:#126e60;
+  position:fixed; inset:0; z-index:820; overflow:auto; overscroll-behavior:contain;
+  color-scheme:light; color:var(--sa-ink); background:radial-gradient(ellipse 48% 38% at 14% 12%,#e3f1e5 5%,transparent 100%),#f7f7ef;
+  font:14px/1.65 "Inter","Microsoft YaHei UI","PingFang SC",sans-serif; text-align:left; -webkit-app-region:no-drag;
+}
+.pf-studio-admin * {box-sizing:border-box}
+.pf-studio-admin :is(.sa-bar,.sa-frame,.sa-confirm) :is(h1,h2,h3,p) {color:inherit; font-family:inherit; margin:0; line-height:1.55}
+.pf-studio-admin :is(.sa-frame,.sa-confirm) h1 {font-size:clamp(25px,2.25vw,32px); font-weight:700; letter-spacing:-.025em}
+.pf-studio-admin :is(.sa-frame,.sa-confirm) h2 {font-size:18px; font-weight:660}
+.pf-studio-admin .sa-frame h3 {font-size:15px; font-weight:650}
+.pf-studio-admin :is(.sa-frame,.sa-confirm) p {font-size:14px; line-height:1.8; color:var(--sa-text); overflow-wrap:anywhere}
+.pf-studio-admin :is(.sa-frame,.sa-confirm) small {font-size:12px; color:var(--sa-text)}
+.pf-studio-admin :is(.sa-bar,.sa-frame,.sa-confirm) :is(button,select,textarea) {
+  width:auto; max-width:100%; min-width:0; height:auto; margin:0; padding:8px 14px; color:var(--sa-ink);
+  font:inherit; font-size:13px; line-height:1.5; border:1px solid var(--sa-stroke); border-radius:12px; background:#fffefa; box-shadow:none;
+}
+.pf-studio-admin :is(.sa-bar,.sa-frame,.sa-confirm) :is(button,select,label,summary) {cursor:pointer}
+.pf-studio-admin :is(.sa-bar,.sa-frame,.sa-confirm) button {
+  min-height:36px; display:inline-flex; align-items:center; justify-content:center; gap:7px; font-weight:550;
+  transition:color .15s,background-color .15s,border-color .15s;
+}
+.pf-studio-admin :is(.sa-bar,.sa-frame,.sa-confirm) button:enabled:is(:hover,[aria-pressed=true]) {color:#086356; background:#e7f6ec; border-color:#abd7c8}
+.pf-studio-admin :is(.sa-frame,.sa-confirm) button.sa-main {
+  background:linear-gradient(135deg,#198574,#0b655b); color:white; border-color:#106c60; padding:10px 18px;
+  box-shadow:0 3px 9px #0751441b,inset 0 1px #ffffff25;
+}
+.pf-studio-admin :is(.sa-frame,.sa-confirm) button.sa-main:enabled:hover {background:#0b574c; color:white; border-color:#0b574c}
+.pf-studio-admin :is(.sa-bar,.sa-frame) button.sa-danger {background:#fff9f1; color:#804531; border-color:#eedfd0}
+.pf-studio-admin :is(.sa-bar,.sa-frame) button.sa-danger:enabled:hover {background:#fff2e8; color:#873f2f; border-color:#dab8a6}
+.pf-studio-admin :is(.sa-bar,.sa-frame) button.sa-text {border-color:transparent; background:transparent; color:var(--sa-active); padding-inline:5px}
+.pf-studio-admin :is(.sa-frame,.sa-bar,.sa-confirm) :is(button,select,input,textarea):disabled {opacity:.5; cursor:default}
+.pf-studio-admin :is(.sa-frame,.sa-bar,.sa-confirm) :focus-visible {outline:3px solid #42a18f88; outline-offset:3px}
+.pf-studio-admin :is(.sa-frame,.sa-bar,.sa-confirm) svg {flex:none; vertical-align:middle}
+.pf-studio-admin :is(.sa-bar,.sa-row,.sa-heading,.sa-line,.sa-banner,.sa-brand) {display:flex; align-items:center; gap:10px}
+.pf-studio-admin :is(.sa-heading,.sa-line,.sa-row) {flex-wrap:wrap}
+.pf-studio-admin :is(.sa-bar,.sa-heading,.sa-line) {justify-content:space-between}
+.pf-studio-admin .sa-bar {
+  position:sticky; top:0; z-index:3; min-height:68px; padding:12px clamp(16px,4.5vw,78px);
+  border-bottom:1px solid #233e350f; background:#fffef8e8; backdrop-filter:blur(18px);
+}
+.pf-studio-admin .sa-bar b {border-left:1px solid #d0ded6; padding-left:15px; line-height:1.4}
+.pf-studio-admin .sa-frame {
+  display:grid; grid-template-columns:clamp(192px,20vw,245px) minmax(0,1fr); gap:clamp(26px,4vw,62px);
+  width:min(1080px,91%); margin:auto; padding:clamp(32px,6vh,60px) 0 72px; align-items:start;
+}
+.pf-studio-admin .sa-frame nav {display:flex; flex-direction:column; gap:6px; position:sticky; top:96px}
+.pf-studio-admin .sa-brand {gap:13px; margin-bottom:24px; font-size:20px; font-weight:700}
+.pf-studio-admin .sa-brand span {
+  display:grid; place-items:center; width:46px; height:46px; color:#115e50; border-radius:16px;
+  background:linear-gradient(145deg,#d1f4d7,#a5dfc9); box-shadow:inset 0 2px 2px #fff9,0 7px 22px #40785919;
+}
+.pf-studio-admin .sa-brand svg {width:23px; height:23px}
+.pf-studio-admin .sa-frame nav button {
+  justify-content:flex-start; gap:14px; color:var(--sa-text); font-size:14px; font-weight:550;
+  border-radius:15px; padding:13px 18px; background:transparent; border:1px solid transparent;
+}
+.pf-studio-admin .sa-frame nav button[aria-current] {background:#fffeffde; border-color:#dbe7de; color:#0a6958; box-shadow:0 5px 14px -7px #385d4724}
+.pf-studio-admin .sa-frame nav button[aria-current]::after {content:""; width:6px; height:6px; border-radius:50%; margin-left:auto; background:#42a68a}
+.pf-studio-admin :is(.sa-body,.sa-content,.sa-card,.sa-code,.sa-report,.sa-list) {
+  display:flex; flex-direction:column; align-items:stretch; min-width:0; gap:18px; width:100%;
+}
+.pf-studio-admin .sa-content {padding:0; margin:0; border:0}
+.pf-studio-admin .sa-intro {padding-bottom:6px}
+.pf-studio-admin .sa-intro p {margin-top:4px}
+.pf-studio-admin .sa-card {
+  padding:clamp(20px,2.5vw,32px); background:#fffffcf5; border:1px solid #dee7dc; border-radius:24px;
+  box-shadow:inset 0 1px 0 white,0 2px 3px #24443a05,0 14px 38px -24px #354d4230; overflow-wrap:anywhere;
+}
+.pf-studio-admin .sa-frame hr {width:100%; border:0; height:1px; background:#e7eee6; margin:0}
+.pf-studio-admin .sa-chip {display:inline-flex; align-items:center; border-radius:99px; font-size:12px; padding:4px 11px; background:#e8f5ec; color:var(--sa-active)}
+.pf-studio-admin .sa-frame .sa-label {display:flex; flex-direction:column; align-items:stretch; gap:7px}
+.pf-studio-admin .sa-frame label {display:inline-flex; align-items:center; gap:7px; color:var(--sa-text); font-size:13px}
+.pf-studio-admin .sa-frame input[type=checkbox] {accent-color:var(--sa-active); width:16px; height:16px; margin:0}
+.pf-studio-admin .sa-frame select {width:100%; font-size:14px; padding:11px 13px; text-overflow:ellipsis; background:#fafbf7}
+.pf-studio-admin .sa-frame :is(pre,textarea) {
+  width:100%; font:13px/1.7 Consolas,"Microsoft YaHei UI",monospace; background:#f5f8f3; padding:14px 16px;
+  border-radius:13px; user-select:text; resize:vertical; overflow:auto; white-space:pre-wrap; overflow-wrap:anywhere; border:1px solid #e0e8dd;
+}
+.pf-studio-admin .sa-frame pre {margin:10px 0 0; color:#214e41; background:#fffffc; max-height:330px; resize:none}
+.pf-studio-admin .sa-frame details {border-radius:13px; padding:13px 15px; color:var(--sa-active); background:#f1f7f0; font-size:13px}
+.pf-studio-admin .sa-frame details p {margin-top:6px}
+.pf-studio-admin .sa-code,.pf-studio-admin .sa-list,.pf-studio-admin .sa-report {gap:10px}
+.pf-studio-admin .sa-report+.sa-report,.pf-studio-admin .sa-line {border-top:1px solid #e3ebe1; padding-top:16px}
+.pf-studio-admin .sa-frame .sa-list button {gap:13px; justify-content:flex-start; padding:14px 16px; font-size:14px}
+.pf-studio-admin .sa-list button svg:nth-last-child(1):not(:first-child) {margin-left:auto}
+.pf-studio-admin .sa-counts {display:grid; grid-template-columns:repeat(3,1fr); gap:12px; padding:21px; border-radius:17px; background:linear-gradient(130deg,#e3f4e9,#f2f7ee)}
+.pf-studio-admin .sa-counts div {display:flex; flex-direction:column; align-items:center}
+.pf-studio-admin .sa-counts div+div {border-left:1px solid #d4e8dc}
+.pf-studio-admin .sa-counts b {font-size:28px; font-weight:650; line-height:1.25; color:#175d51; font-variant-numeric:tabular-nums}
+.pf-studio-admin .sa-map {display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:6px}
+.pf-studio-admin .sa-map span {padding:13px 7px; min-width:0; font-size:12px; text-align:center; background:#e5f3e9; color:#21695a; border-radius:10px}
+.pf-studio-admin .sa-banner {position:sticky; top:78px; z-index:2; background:#e3f2e8; border:1px solid #d0e7db; border-radius:15px; padding:8px 15px; color:#156758; overflow-wrap:anywhere}
+.pf-studio-admin .sa-banner.sa-error {color:#90452c; border-color:#efdecb; background:#fff6e9}
+.pf-studio-admin .sa-banner button {margin-left:auto; flex:none}
+.pf-studio-admin .sa-confirm {color:var(--sa-ink); background:#fffef9; border:1px solid #dce5db; border-radius:23px; padding:26px; max-width:min(430px,91vw); box-shadow:0 26px 80px #112d2540}
+.pf-studio-admin .sa-confirm::backdrop {background:#16372f60; backdrop-filter:blur(3px)}
+.pf-studio-admin .sa-confirm .sa-heading {justify-content:flex-start}
+.pf-studio-admin .sa-confirm .sa-heading svg {color:#9c562e; width:22px; height:22px}
+.pf-studio-admin .sa-confirm p {padding:14px 0 23px}
+.pf-studio-admin .sa-confirm .sa-row {justify-content:flex-end}
+@media(max-width:780px) {
+  .pf-studio-admin .sa-frame {width:93%; padding:18px 0 55px; grid-template-columns:minmax(0,1fr); gap:18px}
+  .pf-studio-admin .sa-frame nav {position:static; flex-direction:row; flex-wrap:wrap; gap:3px}
+  .pf-studio-admin .sa-frame nav button {padding:9px 11px; gap:7px; font-size:13px}
+  .pf-studio-admin .sa-brand,.pf-studio-admin .sa-frame nav button[aria-current]::after {display:none}
+}
+@media(max-width:530px) {
+  .pf-studio-admin .sa-bar {padding:9px; min-height:56px}
+  .pf-studio-admin .sa-bar b {display:none}
+  .pf-studio-admin .sa-card {padding:17px; border-radius:19px; gap:14px}
+  .pf-studio-admin .sa-frame nav button {padding:7px 9px}
+  .pf-studio-admin .sa-row {gap:7px}
+  .pf-studio-admin .sa-counts {padding:16px 8px; gap:5px}
+}
+@media(prefers-reduced-motion:reduce) {.pf-studio-admin :is(.sa-frame,.sa-bar,.sa-confirm) button {transition:none}}

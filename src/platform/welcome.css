@@ -1,0 +1,73 @@
+/* A conversation stays at the center. The canvas stays neutral until the user chooses art. */
+.db-first .pf-platform-root.db-welcome {height:100%;width:100%;position:relative;display:block;padding:0;background:#f7fbfa;font:15px/1.62 var(--db-font);color:#173e3e;letter-spacing:.01em}
+.db-welcome .pf-omni-stage.db-welcome-stage{height:100%;width:100%;isolation:isolate;display:grid;grid-template-rows:auto minmax(0,1fr) auto;justify-items:stretch;align-items:stretch;overflow:hidden}
+.db-welcome-top,.db-guide-foot{display:flex;align-items:center;justify-content:space-between;padding:0 clamp(22px,3.3vw,54px);height:clamp(65px,10vh,92px);position:relative;z-index:1}
+.db-welcome-top>div,.db-welcome button,.db-guide-foot span,.db-guide-foot>div,.db-answers,.db-welcome fieldset footer,.db-chosen-board,.db-talk form{display:flex;align-items:center;gap:8px}
+.db-welcome-top b{font-size:22px;line-height:1.2;font-weight:780;letter-spacing:.035em;color:#105c4c;max-width:40vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.db-welcome-top>div>svg{width:37px;height:37px}
+.db-welcome button{justify-content:center;background:none;border:1px solid transparent;border-radius:13px;padding:9px 15px;font:500 14px/1.5 var(--db-font);color:#42635e;cursor:pointer;transition:box-shadow .2s,background-color .2s,transform .18s}
+.db-welcome .db-welcome-top button{gap:2px;padding:8px 11px;color:#466a64;font-size:14px}
+.db-welcome button:enabled:hover{color:#07594e;background-color:#ffffffd9;box-shadow:0 2px 10px #2348450e}
+.db-welcome button:enabled:active{transform:scale(.98)}
+.db-welcome button:disabled,.db-welcome button:disabled:hover{cursor:default;opacity:.65}
+.db-welcome button:focus-visible,.db-welcome select:focus-visible,.db-welcome summary:focus-visible{outline:3px solid #36ac94;outline-offset:3px}
+.db-welcome-scroll{overflow:auto;overscroll-behavior:contain;align-self:stretch;display:flex;flex-direction:column;scrollbar-width:thin;padding:8px 0 20px}
+.db-welcome-inner{width:min(94%,720px);display:flex;align-items:center;flex-direction:column;margin:auto;position:relative}
+.db-host{height:clamp(128px,23vh,208px);aspect-ratio:1.57;display:grid;position:relative;place-items:center;margin-bottom:clamp(12px,2.6vh,29px)}
+.db-host svg{position:absolute;inset:0;height:100%;width:100%}
+.db-host canvas.pf-bean-3d{position:absolute;top:0;left:50%;height:100%;width:auto;transform:translateX(-50%);filter:drop-shadow(0 8px 9px #17493013);pointer-events:none}
+.db-host:before{content:"";position:absolute;left:26%;right:26%;bottom:-2%;height:11%;background:radial-gradient(ellipse,#2966482d,transparent 68%);filter:blur(3px)}
+.db-talk{text-align:center;width:100%;min-width:0;animation:dbArrive .3s ease-out both}
+.db-talk h1{font:710 clamp(25px,3.15vw,43px)/1.45 var(--db-font);color:#143b39;letter-spacing:.015em;white-space:normal;text-wrap:balance;overflow-wrap:anywhere;margin:0 auto;text-align:center}
+.db-talk>p,.db-intro-error{font-size:clamp(14px,1.3vw,16px);line-height:1.8;font-weight:430;color:#536e68;margin:12px auto 0;letter-spacing:.015em;text-wrap:balance}
+.db-talk>fieldset{border:0;margin:0 auto;padding:0;width:100%;min-width:0}
+.db-talk form,.db-chosen-board{max-width:645px;padding:11px 12px 11px 23px;margin:clamp(24px,4.4vh,46px) auto 0;min-height:76px;border:1px solid #cdf0e4;border-radius:24px;background:#fff;box-shadow:0 14px 39px -18px #246c5d4a,0 4px 11px #154c3c09,0 0 0 5px #ffffff80;transition:border-color .2s,box-shadow .24s;gap:12px}
+.db-talk form:focus-within{border-color:#76c6b3;box-shadow:0 15px 36px -19px #1867574f,0 4px 12px #1c524408,0 0 0 5px #ccefe85e}
+.db-talk form textarea{max-height:7.1em;field-sizing:content;min-height:1.7em;min-width:0;flex:1;outline:none;resize:none;display:block;overflow-y:auto;background:transparent;box-shadow:none;color:#133e39;caret-color:#0c795f;border:0;font:430 17px/1.7 var(--db-font);padding:0;letter-spacing:.01em}
+.db-talk form textarea::placeholder{color:#768c89}
+.db-welcome .db-positive{flex:none;min-height:48px;color:white;border:0;border-radius:16px;background:var(--db-emerald);box-shadow:var(--db-cast);font-size:15px;font-weight:620;padding:10px 17px 10px 22px}
+.db-welcome .db-positive:disabled{opacity:1;filter:saturate(.55) brightness(1.09);box-shadow:0 1px 2px #02463418}
+.db-welcome .db-positive:enabled:hover{color:white;box-shadow:var(--db-cast);filter:brightness(1.07);transform:translateY(-1px)}
+.db-answers,.db-talk fieldset footer{justify-content:center;flex-wrap:wrap;gap:10px;margin:24px auto 0}
+.db-talk .db-answers button{color:#2c6055;font-weight:490;background:#ffffffb5;border:1px solid #0e503d1a;box-shadow:0 2px 5px #193f3606;border-radius:18px;padding:8px 18px}
+.db-talk .db-answers button:hover{border-color:#9ad2c3;background:white;transform:translateY(-2px)}
+.db-talk fieldset footer{margin-top:13px}
+.db-talk fieldset footer button{font-size:14px;gap:4px;color:#166a58}
+.db-welcome:not([data-step=first]) .db-host{height:clamp(92px,16vh,158px);margin-bottom:10px}
+.db-welcome:not([data-step=first]) .db-talk h1{font-size:clamp(23px,2.45vw,34px)}
+.db-welcome:is([data-step=preview],[data-step=talk]) .db-talk form{margin-top:23px}
+.db-welcome[data-step=preview] .db-host{height:94px}
+.db-welcome .db-plan-review{background:#ffffffef;border:1px solid #d8eae2;padding:18px 24px;text-align:left;border-radius:20px;box-shadow:0 10px 30px #1539360c;max-width:645px;margin:16px auto;color:#13403a}
+.db-plan-review article+article{border-top:1px solid #e2efed;padding-top:12px;margin-top:12px}
+.db-plan-review b,.db-chosen-board b{font-size:17px;font-weight:650;overflow-wrap:anywhere}
+.db-plan-review span{font-size:13px;margin-left:12px;color:#516c68}
+.db-plan-review p{font-size:15px;margin:6px 0;line-height:1.7}
+.db-plan-review details{margin-top:10px;font-size:14px;color:#50726a}
+.db-plan-review summary{cursor:pointer}
+.db-plan-review .db-positive{margin:14px 0 0;width:100%}
+.db-welcome .db-chosen-board{justify-content:space-between;text-align:left;max-width:550px;color:#143e39}
+.db-chosen-board select{font:550 16px var(--db-font);color:inherit;min-width:0;flex:1;border:0;background:transparent;padding:8px}
+.db-welcome .db-intro-error{color:#983b12;background:#fff6e9;padding:8px 18px;border-radius:14px;display:flex;align-items:center}
+.db-guide-foot{justify-content:center;height:clamp(52px,8.3vh,88px)}
+.db-guide-foot span{color:#5d7971;font-size:13px;gap:6px;font-weight:440}
+.db-guide-foot .db-wall-trigger{position:static;color:#166c5b;padding:9px 16px;background:#ffffffbf;border:1px solid #dcece5;font-weight:560}
+.db-guide-foot .db-wall-trigger::before{content:"自选"}
+.db-guide-foot .db-wall-trigger::after{content:"（可选）";font-weight:400;color:#54716e;font-size:13px}
+.db-welcome:not([data-wall=none])[data-wall] .db-welcome-top>div,.db-welcome:not([data-wall=none])[data-wall] .db-welcome-top button,.db-welcome:not([data-wall=none])[data-wall] .db-guide-foot>span{background:#fffffff0;border-radius:16px;padding:6px 14px;backdrop-filter:blur(12px)}
+.db-welcome:not([data-wall=none])[data-wall] .db-talk :is(h1),.db-welcome:not([data-wall=none])[data-wall] .db-talk>p{text-shadow:0 1px 5px white,0 0 18px #fffe}
+.db-welcome:is([data-wall=moon],[data-wall=dusk],[data-wall=custom],[data-wall=ink]) .db-talk h1,.db-welcome:is([data-wall=moon],[data-wall=dusk],[data-wall=custom],[data-wall=ink]) .db-talk>p{color:white;text-shadow:0 1px 4px #072331a8,0 3px 24px #082337ed}
+.db-welcome:not([data-wall=none])[data-wall] :is(.db-answers,.db-talk fieldset footer) button{background:#fffffff0}
+.db-welcome .db-talk .db-answers button,.db-welcome .db-talk fieldset footer button{max-width:100%;white-space:normal}
+@media(max-width:630px){
+ .db-welcome-inner{width:90%}.db-welcome-top{padding-inline:15px}.db-talk>p{margin-inline:10px}
+ .db-talk form,.db-chosen-board{border-radius:19px;padding:9px 9px 9px 15px;min-height:62px;gap:6px}
+ .db-talk form textarea{font-size:15px}.db-welcome .db-positive{font-size:14px;padding:7px 12px;border-radius:12px;min-height:41px;gap:4px}
+ .db-welcome .db-host{height:132px}.db-talk h1{font-size:clamp(23px,5.45vw,31px)}
+ .db-talk .db-answers button{padding:7px 13px}.db-welcome .db-plan-review{padding:14px 16px}
+}
+@media(max-height:620px){
+ .db-welcome .db-host{height:92px;margin-bottom:7px}.db-talk form,.db-chosen-board,.db-answers{margin-top:15px}
+ .db-welcome-top{height:54px}.db-guide-foot{height:46px}.db-talk h1{font-size:26px}.db-talk>p{margin-top:4px}
+}
+@media(prefers-reduced-motion:reduce){.db-talk{animation:none}.db-welcome button{transition:none}}
+

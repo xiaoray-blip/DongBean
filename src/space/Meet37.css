@@ -1,0 +1,74 @@
+.meet37{--size:1;--edge:clamp(20px,4vw,68px);--float:clamp(28px,8vh,84px)}
+.meet37>.d36-lake{height:62%;transform:scaleX(-1)}
+.meet37-top,.meet37-bottom,.meet37-top>div,.meet37-top strong,.meet37-identity,.meet37-links,.meet37-answers{display:flex;align-items:center;gap:8px}
+.meet37-top{justify-content:space-between;padding:18px var(--edge);flex:none}
+.meet37-top strong{font-size:15px;font-weight:550;letter-spacing:.04em}
+.meet37-top strong svg{width:25px;height:25px}
+.meet37-top button{font-size:13px;min-height:32px;color:var(--muted)}
+.meet37-viewport{min-height:0;flex:auto;overflow:auto;display:flex;padding:12px var(--edge) var(--float)}
+.meet37-rail{margin:auto 0 0 auto;min-width:0;width:min(100%,524px);padding-right:122px}
+.meet37-chat{position:relative;min-width:0;width:100%;padding:13px 18px 16px;background:color-mix(in srgb,var(--paper) 97%,transparent);border:1px solid var(--line);border-radius:23px;box-shadow:0 12px 42px #113f3520,0 2px 4px #16392d09}
+.meet37-identity{gap:5px;min-height:30px}
+.meet37-identity strong{font-size:14px;line-height:1.6;font-weight:550;color:var(--accent);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.meet37-identity small,.meet37-log-toggle,.meet37-fold{display:inline-flex;align-items:center;gap:4px;color:var(--muted);font-size:12px}
+.meet37-identity small{white-space:nowrap}
+.meet37-log-toggle,.meet37-fold{min-height:30px;padding:3px 7px}
+.meet37-fold{margin-right:-6px;border-radius:50%}
+.meet37 .meet37-avatar,.meet37 .meet37-resume{padding:0;border:0;flex:none;background:transparent;border-radius:50%}
+.meet37-avatar svg,.meet37-resume svg{width:100%;height:100%;border-radius:48%}
+.meet37 .meet37-avatar:not(:disabled):hover,.meet37 .meet37-resume:hover{background:transparent;filter:brightness(1.05)}
+.meet37-viewport:not(.proposed) .meet37-avatar,.meet37-resume{
+ position:absolute;width:112px;height:112px;right:-120px;bottom:2px;filter:drop-shadow(0 5px 9px #103c3838)
+}
+.meet37 .meet37-resume{right:var(--edge);bottom:var(--float);width:90px;height:90px}
+.meet37-viewport:not(.proposed) .meet37-chat:after{content:"";position:absolute;right:-8px;bottom:49px;width:17px;height:17px;transform:rotate(45deg);border-radius:0 4px 0 0;background:var(--paper);pointer-events:none}
+.meet37 #meet37-question{font:inherit;font-size:15px;line-height:1.72;overflow-wrap:anywhere;margin:8px 0 12px;text-wrap:pretty}
+.meet37-answers{flex-wrap:wrap;gap:6px}
+.meet37-answers button{background:var(--wash);color:var(--accent);border-radius:17px;padding:5px 11px;font-size:13px;min-height:30px;white-space:normal;text-wrap:pretty;overflow-wrap:anywhere}
+.meet37-answers button:hover{background:var(--soft);border-color:var(--line)}
+.meet37-composer{display:flex;gap:9px;align-items:flex-end;position:relative;background:var(--paper);border:1px solid var(--line);padding:6px 7px 6px 12px;margin:13px 0 0;border-radius:16px}
+.meet37-composer:focus-within{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.meet37-composer textarea{outline:none!important;resize:none;border:0;padding:4px 0;line-height:1.6;font-size:14px;flex:1;min-width:0;max-height:108px;field-sizing:content;min-height:31px;background:transparent}
+.meet37-composer .d36-go{border-radius:50%;height:31px;width:31px;flex:none;padding:0}
+.meet37-composer .d36-go:disabled{opacity:1;color:var(--muted);background:var(--wash)}
+.meet37-composer .d36-go svg{height:18px;width:18px}
+.meet37-links{color:var(--muted);font-size:12px;flex-wrap:wrap;gap:1px}
+.meet37-links:not(:empty){margin:7px -6px -6px}
+.meet37-links button{padding:5px 6px}
+.meet37-links .meet37-plan{margin-left:auto;font-weight:520;color:var(--accent)}
+.meet37-history{max-height:min(21vh,168px);overflow:auto;display:flex;flex-direction:column;gap:12px;width:100%;font-size:13px;color:var(--muted);overflow-wrap:anywhere;line-height:1.6}
+.meet37-history[data-expanded=true]{padding:12px 5px 12px 0;border-bottom:1px solid var(--line)}
+.meet37-history>div{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.meet37-history p{margin:0;max-width:92%}
+.meet37-history span{color:var(--ink);background:var(--soft);padding:6px 12px;border-radius:14px 14px 4px 14px;margin-left:auto;max-width:90%;white-space:pre-wrap}
+.meet37-history[data-expanded=false]>div:not(:last-child),.meet37-history[data-expanded=false] p{display:none}
+.meet37-history[data-expanded=false] span{white-space:nowrap;text-overflow:ellipsis;overflow:hidden;display:block;max-width:95%;margin:5px 0 2px auto}
+.meet37 .proposed{padding-bottom:8px}
+.proposed .meet37-rail{margin:auto;flex:none;width:min(1130px,100%);padding:0;display:grid;gap:clamp(15px,2.5vw,34px);grid-template-columns:minmax(320px,.74fr) minmax(0,1.26fr);align-items:center}
+.proposed .meet37-chat{padding:15px 19px 18px}
+.proposed .meet37-avatar{height:45px;width:45px;margin:-6px 4px 0 -4px}
+.meet37-right{padding:clamp(14px,1.65vw,22px);background:var(--paper);border:1px solid var(--line);border-radius:21px;box-shadow:var(--lift);overflow:auto;max-height:calc(100dvh - 183px)}
+.meet37-summary,.meet37-status{font-size:13px;margin:0;color:var(--muted)}
+.meet37-summary small{display:block;font-size:12px;margin-top:5px}
+.meet37-status{margin:8px auto}
+.meet37-look{padding:14px 25px;overflow:auto}
+.meet37 .d36-modal footer{justify-content:flex-end}
+.meet37-bottom{align-self:center;flex:none;width:min(560px,93%);background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:7px 12px;margin:6px auto 18px;box-shadow:var(--lift);font-size:13px}
+.meet37-bottom .d36-go{padding:8px 14px}
+@media(max-height:710px){
+ .meet37{--float:24px}.meet37-top{padding-block:10px}.meet37 .meet37-history{max-height:95px}
+ .meet37-bottom{margin:4px auto 8px}.meet37-right{max-height:calc(100dvh - 144px)}
+}
+@media(max-width:910px){
+ .proposed .meet37-rail{display:flex;flex-direction:column-reverse;width:min(600px,100%);gap:15px}
+ .meet37-right{max-height:none;width:100%;overflow:visible}.proposed .meet37-chat{width:100%}
+}
+@media(max-width:560px){
+ .meet37{--edge:12px;--float:18px}
+ .meet37-top{padding:9px 11px}.meet37-top>div{gap:0}
+ .meet37-top button,.meet37-bottom button,.meet37-bottom .d36-go{padding:7px 8px;font-size:13px}
+ .meet37-bottom{gap:3px;padding-inline:7px}
+ .meet37-rail{padding-right:0;width:min(100%,408px)}
+ .meet37-viewport:not(.proposed) .meet37-avatar{position:static;width:52px;height:52px;filter:none;margin:-7px 4px 0 -4px}
+ .meet37-viewport:not(.proposed) .meet37-chat:after{display:none}
+}

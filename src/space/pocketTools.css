@@ -1,0 +1,93 @@
+/* The station supplies its own title bar. Keep the editor and keypad self-contained. */
+.db-pocket {
+  --pt-text:var(--ink,#153c38);
+  --pt-secondary:var(--muted,#59736e);
+  --pt-surface:var(--paper,#fff);
+  --pt-border:var(--line,#dae6e0);
+  --pt-green:var(--accent,#087b65);
+  --pt-wash:color-mix(in srgb,var(--pt-green) 5%,var(--pt-surface));
+  display:flex;flex:1 1 auto;flex-direction:column;gap:12px;
+  min-width:0;min-height:0;height:100%;width:100%;overflow:auto;overscroll-behavior:contain;
+  padding:clamp(10px,2.5%,24px);container-type:inline-size;
+  background:var(--pt-wash);color:var(--pt-text);font:14px/1.6 var(--db-font,sans-serif);
+}
+.db-pocket,.db-pocket *{box-sizing:border-box}
+.db-pocket [hidden]{display:none!important}
+.db-pocket .db-pocket-controls,.db-pocket .db-pocket-info {
+  display:flex;flex:none;align-items:center;gap:7px;flex-wrap:wrap;min-width:0;
+}
+.db-pocket .db-pocket-controls input:not([type=file]),
+.db-pocket .db-pocket-machine input,.db-pocket.db-pocket-editor>textarea,
+.db-pocket.db-pocket-editor>.db-pocket-preview,.db-pocket[data-pocket] button {
+  appearance:none;margin:0;font:inherit;color:var(--pt-text);border:1px solid var(--pt-border);
+  border-radius:11px;background:var(--pt-surface);box-shadow:0 1px 3px #17463806;
+}
+.db-pocket .db-pocket-controls input:not([type=file]){
+  padding:7px 12px;min-width:96px;max-width:100%;width:12em;flex:1 1 160px;font-weight:550;
+}
+.db-pocket[data-pocket] button{
+  display:inline-flex;align-items:center;justify-content:center;padding:7px 12px;min-height:36px;
+  cursor:pointer;white-space:nowrap;font-weight:550;line-height:1.45;
+}
+.db-pocket[data-pocket] button:disabled{opacity:.55;cursor:default}
+.db-pocket[data-pocket] button:is(:enabled:hover,[aria-pressed=true]){
+  color:var(--pt-green);border-color:color-mix(in srgb,var(--pt-green) 32%,var(--pt-border));
+  background:color-mix(in srgb,var(--pt-green) 10%,var(--pt-surface))
+}
+.db-pocket[data-pocket] button.db-pocket-main{color:#fff;background:#087b65;border-color:#087b65}
+.db-pocket[data-pocket] button.db-pocket-main:hover{color:#fff;background:#096854}
+.db-pocket[data-pocket] :is(button,textarea,input,summary,[tabindex]):focus-visible{
+  outline:2px solid var(--pt-green);outline-offset:2px
+}
+.db-pocket .db-pocket-confirm{border:1px solid var(--pt-border);border-radius:14px;background:var(--pt-surface);padding:10px 14px}
+.db-pocket .db-pocket-confirm span{flex:1 1 140px;overflow-wrap:anywhere}
+.db-pocket.db-pocket-editor>textarea,.db-pocket.db-pocket-editor>.db-pocket-preview {
+  width:100%;flex:1 0 120px;min-height:120px;resize:none;padding:clamp(14px,3cqw,26px);
+  line-height:1.85;font-size:16px;overflow:auto;tab-size:4;cursor:text;border-radius:16px;
+}
+.db-pocket.db-pocket-editor[data-pocket=code]>textarea,.db-pocket .db-pocket-preview pre{
+  font:15px/1.7 ui-monospace,Consolas,"Cascadia Mono",monospace;font-variant-ligatures:none
+}
+.db-pocket.db-pocket-editor>textarea[wrap=off]{white-space:pre;overflow-wrap:normal}
+.db-pocket .db-pocket-preview{white-space:pre-wrap;overflow-wrap:anywhere}
+.db-pocket .db-pocket-preview :is(pre,p){margin:0}
+.db-pocket .db-pocket-preview h3{margin:.7em 0 .35em;font-size:1.25em;line-height:1.4}
+.db-pocket .db-pocket-preview :first-child{margin-top:0}
+.db-pocket .db-pocket-preview blockquote,.db-pocket .db-pocket-preview pre{
+  background:var(--pt-wash);margin:8px 0;border-radius:9px;padding:10px 14px;overflow:auto
+}
+.db-pocket .db-pocket-preview blockquote{border-left:3px solid var(--pt-green)}
+.db-pocket .db-pocket-info{color:var(--pt-secondary);font-size:12px;gap:12px}
+.db-pocket .db-pocket-info span{margin-right:auto;overflow-wrap:anywhere}
+.db-pocket .db-pocket-info small{font-size:inherit;font-variant-numeric:tabular-nums}
+.db-pocket .db-pocket-info button{border-color:transparent;background:transparent;box-shadow:none;min-height:28px;padding:3px 6px;color:var(--pt-secondary)}
+.db-pocket .db-pocket-machine{margin:auto;width:min(100%,405px);flex:none;min-width:0}
+.db-pocket .db-pocket-machine input{
+  width:100%;padding:13px 16px;text-align:right;font-size:clamp(20px,7cqw,28px);line-height:1.35;
+  font-variant-numeric:tabular-nums;letter-spacing:.02em;border-radius:16px;
+}
+.db-pocket .db-pocket-machine output{
+  display:block;text-align:right;overflow-wrap:anywhere;padding:8px 4px 12px;
+  font-weight:600;color:var(--pt-green);font-size:19px;line-height:1.5;min-height:49px
+}
+.db-pocket .db-pocket-machine input:placeholder-shown+output,
+.db-pocket .db-pocket-machine output[data-error=true]{font-size:14px;font-weight:400;color:var(--pt-secondary)}
+.db-pocket .db-pocket-machine output[data-error=true]{color:#b2572b}
+.db-pocket .db-pocket-keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.db-pocket .db-pocket-keys button{padding:7px 4px;font-size:19px;font-weight:550;min-height:clamp(40px,7vh,60px);border-radius:14px}
+.db-pocket .db-pocket-keys button.db-pocket-op{color:var(--pt-green);background:color-mix(in srgb,var(--pt-green) 10%,var(--pt-surface));border-color:transparent}
+.db-pocket .db-pocket-keys button.db-pocket-op:hover{background:color-mix(in srgb,var(--pt-green) 16%,var(--pt-surface))}
+.db-pocket .db-pocket-keys button:is(:first-child,:nth-child(4)){font-size:14px}
+.db-pocket .db-pocket-history{margin-top:14px;color:var(--pt-secondary);font-size:13px}
+.db-pocket .db-pocket-history summary{cursor:pointer}
+.db-pocket .db-pocket-history button{margin-top:6px;width:100%;white-space:normal;justify-content:space-between;gap:12px;text-align:left;overflow-wrap:anywhere}
+.db-pocket .db-pocket-history strong{flex-shrink:0;max-width:65%;color:var(--pt-green)}
+@container (max-width:520px){
+  .db-pocket .db-pocket-controls input:not([type=file]){flex-basis:100%;width:100%}
+  .db-pocket .db-pocket-controls button{padding:6px 9px;font-size:13px}
+  .db-pocket .db-pocket-info{gap:6px}
+}
+@container (max-width:300px){
+  .db-pocket .db-pocket-controls button{padding-inline:6px;flex:1 0 auto}
+  .db-pocket .db-pocket-keys{gap:5px}
+}

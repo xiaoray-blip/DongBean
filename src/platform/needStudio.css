@@ -1,0 +1,90 @@
+.ns-root {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  overflow: auto;
+  background: radial-gradient(ellipse at 92% 0, #e2f1e7, transparent 49%), #f8f6ee;
+  color: #153f38;
+  font: 15px/1.7 "Segoe UI", "Microsoft YaHei", sans-serif;
+  color-scheme: light;
+}
+.ns-shell {
+  --ns-green: #126e5e;
+  --ns-muted: #526f66;
+  --ns-line: #d9e5db;
+  width: min(1130px, 92vw);
+  margin: auto;
+  padding: 24px 0 60px;
+  overflow-wrap: anywhere;
+}
+.ns-shell * { box-sizing: border-box; }
+.ns-shell header { padding-bottom: 18px; border-bottom: 1px solid #cfdfd4; }
+.ns-shell header strong { margin: 0 18px 0 4px; font-size: 17px; }
+.ns-shell h1 { font-size: clamp(25px, 3vw, 36px); font-weight: 600; margin: 32px 0 22px; }
+.ns-shell h2 { font-size: 21px; font-weight: 600; line-height: 1.55; margin: 0 0 18px; }
+.ns-shell h3 { font-size: 16px; font-weight: 600; margin: 6px 0 8px; }
+.ns-shell p { margin: 9px 0; font-size: 14px; color: var(--ns-muted); }
+.ns-shell small { font-size: 13px; color: var(--ns-green); }
+.ns-shell .ns-row { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
+.ns-card .ns-row { margin: 12px 0; }
+.ns-shell .ns-grid, .ns-shell .ns-side, .ns-shell .ns-fields { display: grid; align-items: start; gap: 18px; min-width: 0; }
+.ns-shell .ns-grid { border: 0; padding: 0; margin: 0; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+.ns-shell .ns-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.ns-card {
+  min-width: 0;
+  background: #fffefa;
+  padding: clamp(17px, 2.1vw, 28px);
+  border: 1px solid #e6e9dd;
+  border-radius: 21px;
+  box-shadow: 0 12px 36px -22px #294e3455, 0 2px 5px #355d4305;
+}
+.ns-item { padding: 15px 0; border-top: 1px solid var(--ns-line); }
+.ns-item:last-child { padding-bottom: 0; }
+.ns-section { margin-top: 22px; }
+.ns-shell label { display: block; min-width: 0; font-size: 14px; font-weight: 500; margin: 10px 0; }
+.ns-shell :is(button, input, select, textarea) {
+  min-width: 0;
+  max-width: 100%;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  color: inherit;
+  border-radius: 10px;
+  padding: 9px 12px;
+  border: 1px solid #c8d9cf;
+  background: #fff;
+}
+.ns-shell :is(textarea, label > input:not([type="checkbox"]), label > select) {
+  display: block;
+  width: 100%;
+  margin: 7px 0;
+}
+.ns-shell textarea { resize: vertical; line-height: 1.75; padding: 14px; min-height: 88px; }
+.ns-shell input[type="checkbox"] { accent-color: var(--ns-green); margin-right: 9px; }
+.ns-shell button { font-weight: 500; cursor: pointer; background: #ffffffa8; }
+.ns-shell button:enabled:hover, .ns-shell button[aria-pressed="true"] {
+  color: #0f5a4b;
+  background: #dff3e9;
+  border-color: #8bcbb3;
+}
+.ns-shell .ns-action { background: var(--ns-green); border-color: var(--ns-green); color: white; }
+.ns-shell .ns-action:enabled:hover { background: #0c5146; color: white; }
+.ns-shell .ns-stop { color: #904536; }
+.ns-shell :is(button,input,select,textarea):disabled { cursor: default; opacity: .58; }
+.ns-shell :focus-visible { outline: 3px solid #409b8b; outline-offset: 2px; }
+.ns-shell summary { color: var(--ns-green); font-size: 14px; cursor: pointer; }
+.ns-material { border-top: 1px solid var(--ns-line); margin-top: 22px; padding-top: 15px; }
+.ns-table { overflow: auto; max-height: 44vh; }
+.ns-table table { width: 100%; text-align: left; border-collapse: collapse; font-size: 14px; }
+.ns-table :is(td,th) { padding: 9px; border-bottom: 1px solid var(--ns-line); }
+.ns-table th { position: sticky; top: 0; background: #e7f4eb; }
+.ns-message { position: sticky; top: 8px; z-index: 2; margin: 0 0 16px; padding: 12px 18px; border-radius: 12px; background: #d9efe4; }
+.ns-error { color: #823e2a; background: #ffeddf; }
+@media (max-width: 800px) {
+  .ns-shell .ns-grid { grid-template-columns: minmax(0,1fr); }
+  .ns-shell header strong { display: none; }
+  .ns-shell h1 { margin-top: 20px; }
+}
+@media (max-width: 460px) {
+  .ns-shell .ns-fields { grid-template-columns: minmax(0,1fr); gap: 0; }
+}

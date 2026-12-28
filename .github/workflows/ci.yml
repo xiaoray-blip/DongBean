@@ -1,0 +1,53 @@
+name: Source checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ELECTRON_SKIP_BINARY_DOWNLOAD: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm run check:git
+      - run: npm ci --no-audit --no-fund
+      - name: Check permissions, crawler boundaries, discovery and web builds
+        run: npm run check:web
+  desktop:
+    runs-on: windows-2022
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Use the isolated CI interpreter
+        shell: pwsh
+        run: |
+          $python = (Get-Command python.exe).Source
+          "DONGBEAN_PYTHON=$python" >> $env:GITHUB_ENV
+          "DONGBEAN_DOC_PYTHON=$python" >> $env:GITHUB_ENV
+      - run: npm run check:git
+      - run: npm ci --no-audit --no-fund
+      - name: Verify dynamic work modules, desktop tasks, ongoing assistance, local learning, adaptive execution, detail consent and workspace settings
+        run: npm run check:desktop
+

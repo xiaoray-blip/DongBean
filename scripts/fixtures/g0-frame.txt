@@ -1,0 +1,31 @@
+// Frozen source fragments for testing telemetry injection. No browser or network.
+(async () => {
+  const idx = 1, seq = 4, slot = {}, st = { loading: true }, curSt = st;
+  const frontSlotRef = {}, preloadKeyByTargetRef = { current: new Map() };
+  const matchedSlot = 1, wv = { executeJavaScript: true }, isUnusable = false;
+  function timer() {
+    if (idx === frontSlotRef.current || !st.loading || st.ready) return;
+  }
+  function replace() { const oldKey = preloadKeyByTargetRef.current.get(st.target); }
+  function discard() { const oldKey = preloadKeyByTargetRef.current.get(st.target); }
+  function promote() { frontSlotRef.current = idx; }
+  function fail() { const failedTarget = st.target; }
+  function abandon() { clearSlotTimer(matchedSlot); }
+  function cancel() { clearSlotTimer(matchedSlot); }
+  function navigate(cur) { if (isChromiumErrorPageUrl(cur)) { return; } }
+  async function probeWebviewHealth(wv) {
+    let pageTitle = "", bodyFill = 1, bodySnippet = "";
+    if (!wv?.executeJavaScript) return { pageTitle, bodyFill, bodySnippet, textLen: 0 };
+    const res = { title: "test", g0Blocked: mode === "blocked" };
+    if (typeof res?.title === "string") pageTitle = res.title;
+    return { pageTitle, bodyFill, bodySnippet, textLen: 1, visualPending: res.g0Blocked };
+  }
+  const elapsed = slot.startedAt ? Date.now() - slot.startedAt : 0;
+  slot.awaitingDocument = false;
+  if (mode === "timer") return timer();
+  if (mode === "replace") return replace();
+  const { pageTitle, bodyFill, bodySnippet, textLen, hasMedia, visualPending, parsing } = await probeWebviewHealth(wv);
+  let content = "ready";
+  if (content === "ready" && visualPending) content = "empty";
+  curSt.loading = false;
+})();

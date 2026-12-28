@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "wiki-ja",
+      "title": "沪江小D（日）",
+      "href": "https://dict.hjenglish.com/jp/"
+    },
+    {
+      "id": "wiki-de",
+      "title": "德语助手",
+      "href": "https://www.godic.net/"
+    },
+    {
+      "id": "wiki-fr",
+      "title": "法语助手",
+      "href": "https://www.frdic.com/"
+    },
+    {
+      "id": "wiki-es",
+      "title": "西语助手",
+      "href": "https://es.dict.cn/"
+    },
+    {
+      "id": "wiki-ru",
+      "title": "俄语助手",
+      "href": "https://ru.dict.cn/"
+    },
+    {
+      "id": "wiki-pt",
+      "title": "葡语助手",
+      "href": "https://pt.dict.cn/"
+    },
+    {
+      "id": "wikiquote-en",
+      "title": "Wikiquote",
+      "href": "https://en.wikiquote.org/wiki/Main_Page"
+    },
+    {
+      "id": "wikibooks-en",
+      "title": "Wikibooks",
+      "href": "https://en.wikibooks.org/wiki/Main_Page"
+    },
+    {
+      "id": "wikinews-en",
+      "title": "Wikinews",
+      "href": "https://en.wikinews.org/wiki/Main_Page"
+    },
+    {
+      "id": "wikisource-en",
+      "title": "Wikisource",
+      "href": "https://en.wikisource.org/wiki/Main_Page"
+    },
+    {
+      "id": "sspai",
+      "title": "少数派",
+      "href": "https://sspai.com/"
+    },
+    {
+      "id": "hostloc",
+      "title": "HostLoc",
+      "href": "https://hostloc.com/"
+    },
+    {
+      "id": "ruanyifeng",
+      "title": "阮一峰的网络日志",
+      "href": "https://www.ruanyifeng.com/blog/"
+    },
+    {
+      "id": "css-tricks",
+      "title": "CSS-Tricks",
+      "href": "https://css-tricks.com/"
+    },
+    {
+      "id": "smashing",
+      "title": "Smashing Magazine",
+      "href": "https://www.smashingmagazine.com/"
+    },
+    {
+      "id": "alistapart",
+      "title": "A List Apart",
+      "href": "https://alistapart.com/"
+    },
+    {
+      "id": "sitepoint",
+      "title": "SitePoint",
+      "href": "https://www.sitepoint.com/"
+    },
+    {
+      "id": "realpython",
+      "title": "Real Python",
+      "href": "https://realpython.com/"
+    },
+    {
+      "id": "python-docs",
+      "title": "Python 文档",
+      "href": "https://docs.python.org/3/"
+    },
+    {
+      "id": "astro-docs",
+      "title": "Astro 文档",
+      "href": "https://docs.astro.build/"
+    },
+    {
+      "id": "jestjs",
+      "title": "Jest",
+      "href": "https://jestjs.io/"
+    },
+    {
+      "id": "vitest",
+      "title": "Vitest",
+      "href": "https://vitest.dev/"
+    },
+    {
+      "id": "playwright",
+      "title": "Playwright",
+      "href": "https://playwright.dev/"
+    },
+    {
+      "id": "cypress",
+      "title": "Cypress",
+      "href": "https://www.cypress.io/"
+    },
+    {
+      "id": "storybook",
+      "title": "Storybook",
+      "href": "https://storybook.js.org/"
+    },
+    {
+      "id": "figma-community",
+      "title": "即时设计",
+      "href": "https://js.design/"
+    },
+    {
+      "id": "awwwards",
+      "title": "Awwwards",
+      "href": "https://www.awwwards.com/"
+    },
+    {
+      "id": "jsfiddle",
+      "title": "JSFiddle",
+      "href": "https://jsfiddle.net/"
+    },
+    {
+      "id": "codesandbox",
+      "title": "CodeSandbox",
+      "href": "https://codesandbox.io/"
+    },
+    {
+      "id": "stackblitz",
+      "title": "StackBlitz",
+      "href": "https://stackblitz.com/"
+    },
+    {
+      "id": "replit",
+      "title": "Replit",
+      "href": "https://replit.com/"
+    },
+    {
+      "id": "glitch",
+      "title": "Glitch",
+      "href": "https://glitch.com/"
+    },
+    {
+      "id": "hashicorp",
+      "title": "HashiCorp",
+      "href": "https://www.hashicorp.com/"
+    },
+    {
+      "id": "consul",
+      "title": "Consul",
+      "href": "https://www.consul.io/"
+    },
+    {
+      "id": "vault",
+      "title": "Vault",
+      "href": "https://www.vaultproject.io/"
+    },
+    {
+      "id": "nomad",
+      "title": "Nomad",
+      "href": "https://www.nomadproject.io/"
+    },
+    {
+      "id": "pulumi",
+      "title": "Pulumi",
+      "href": "https://www.pulumi.com/"
+    },
+    {
+      "id": "crossplane",
+      "title": "Crossplane",
+      "href": "https://www.crossplane.io/"
+    },
+    {
+      "id": "helm",
+      "title": "Helm",
+      "href": "https://helm.sh/"
+    },
+    {
+      "id": "istio",
+      "title": "Istio",
+      "href": "https://istio.io/"
+    },
+    {
+      "id": "linkerd",
+      "title": "Linkerd",
+      "href": "https://linkerd.io/"
+    },
+    {
+      "id": "envoy",
+      "title": "Envoy",
+      "href": "https://www.envoyproxy.io/"
+    },
+    {
+      "id": "traefik",
+      "title": "Traefik",
+      "href": "https://traefik.io/"
+    },
+    {
+      "id": "caddy",
+      "title": "Caddy",
+      "href": "https://caddyserver.com/"
+    },
+    {
+      "id": "mysql",
+      "title": "MySQL",
+      "href": "https://www.mysql.com/"
+    },
+    {
+      "id": "mariadb",
+      "title": "MariaDB",
+      "href": "https://mariadb.org/"
+    },
+    {
+      "id": "couchdb",
+      "title": "Apache CouchDB",
+      "href": "https://couchdb.apache.org/"
+    },
+    {
+      "id": "influxdata",
+      "title": "InfluxData",
+      "href": "https://www.influxdata.com/"
+    },
+    {
+      "id": "timescale",
+      "title": "Timescale",
+      "href": "https://www.timescale.com/"
+    },
+    {
+      "id": "clickhouse",
+      "title": "ClickHouse",
+      "href": "https://clickhouse.com/"
+    },
+    {
+      "id": "duckdb",
+      "title": "DuckDB",
+      "href": "https://duckdb.org/"
+    },
+    {
+      "id": "sqlitebrowser",
+      "title": "DB Browser for SQLite",
+      "href": "https://sqlitebrowser.org/"
+    },
+    {
+      "id": "tailscale",
+      "title": "Tailscale",
+      "href": "https://tailscale.com/"
+    },
+    {
+      "id": "wireguard",
+      "title": "WireGuard",
+      "href": "https://www.wireguard.com/"
+    },
+    {
+      "id": "proton",
+      "title": "Proton",
+      "href": "https://proton.me/"
+    },
+    {
+      "id": "bitwarden",
+      "title": "Bitwarden",
+      "href": "https://bitwarden.com/"
+    },
+    {
+      "id": "keepass",
+      "title": "KeePass",
+      "href": "https://keepass.info/"
+    },
+    {
+      "id": "matrix",
+      "title": "Matrix",
+      "href": "https://matrix.org/"
+    },
+    {
+      "id": "element",
+      "title": "Element",
+      "href": "https://element.io/"
+    },
+    {
+      "id": "jitsi",
+      "title": "Jitsi",
+      "href": "https://jitsi.org/"
+    },
+    {
+      "id": "signal",
+      "title": "Signal",
+      "href": "https://signal.org/"
+    },
+    {
+      "id": "lobsters",
+      "title": "Lobsters",
+      "href": "https://lobste.rs/"
+    },
+    {
+      "id": "devto",
+      "title": "DEV Community",
+      "href": "https://dev.to/"
+    },
+    {
+      "id": "medium",
+      "title": "简书",
+      "href": "https://www.jianshu.com/"
+    },
+    {
+      "id": "substack",
+      "title": "知乎专栏",
+      "href": "https://zhuanlan.zhihu.com/"
+    },
+    {
+      "id": "obsidian",
+      "title": "Obsidian",
+      "href": "https://obsidian.md/"
+    },
+    {
+      "id": "logseq",
+      "title": "Logseq",
+      "href": "https://logseq.com/"
+    },
+    {
+      "id": "joplin",
+      "title": "Joplin",
+      "href": "https://joplinapp.org/"
+    },
+    {
+      "id": "standardnotes",
+      "title": "Standard Notes",
+      "href": "https://standardnotes.com/"
+    },
+    {
+      "id": "overleaf",
+      "title": "Overleaf",
+      "href": "https://www.overleaf.com/"
+    },
+    {
+      "id": "linguee",
+      "title": "Linguee",
+      "href": "https://www.linguee.com/"
+    },
+    {
+      "id": "etymonline",
+      "title": "Etymonline",
+      "href": "https://www.etymonline.com/"
+    },
+    {
+      "id": "laravel",
+      "title": "Laravel",
+      "href": "https://laravel.com/"
+    },
+    {
+      "id": "django",
+      "title": "Django",
+      "href": "https://www.djangoproject.com/"
+    },
+    {
+      "id": "flask",
+      "title": "Flask",
+      "href": "https://flask.palletsprojects.com/"
+    },
+    {
+      "id": "rails",
+      "title": "Ruby on Rails",
+      "href": "https://rubyonrails.org/"
+    },
+    {
+      "id": "spring",
+      "title": "Spring",
+      "href": "https://spring.io/"
+    },
+    {
+      "id": "quarkus",
+      "title": "Quarkus",
+      "href": "https://quarkus.io/"
+    },
+    {
+      "id": "micronaut",
+      "title": "Micronaut",
+      "href": "https://micronaut.io/"
+    },
+    {
+      "id": "dotnet",
+      "title": ".NET",
+      "href": "https://dotnet.microsoft.com/"
+    },
+    {
+      "id": "crystal",
+      "title": "Crystal",
+      "href": "https://crystal-lang.org/"
+    },
+    {
+      "id": "nim",
+      "title": "Nim",
+      "href": "https://nim-lang.org/"
+    },
+    {
+      "id": "zig",
+      "title": "Zig",
+      "href": "https://ziglang.org/"
+    },
+    {
+      "id": "vlang",
+      "title": "V",
+      "href": "https://vlang.io/"
+    },
+    {
+      "id": "ocaml",
+      "title": "OCaml",
+      "href": "https://ocaml.org/"
+    },
+    {
+      "id": "erlang",
+      "title": "Erlang",
+      "href": "https://www.erlang.org/"
+    },
+    {
+      "id": "phoenix",
+      "title": "Phoenix Framework",
+      "href": "https://www.phoenixframework.org/"
+    }
+  ]
+}

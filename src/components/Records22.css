@@ -1,0 +1,57 @@
+.r22{
+  container-type:inline-size;display:flex;flex-direction:column;gap:10px;min-width:0;
+  color:#193e3b;background:#fffefa;overflow-wrap:anywhere;text-align:left;
+  color-scheme:light;font:13px/1.55 "Segoe UI","Microsoft YaHei UI",sans-serif
+}
+.r22,.r22 *{box-sizing:border-box}
+.r22 .r22-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px;min-width:0}
+.r22 .r22-row>*{min-width:0;max-width:100%}
+.r22 .r22-space{flex:1}
+.r22 strong{font-size:16px;font-weight:650}
+.r22 b{font-weight:600}
+.r22 small{font-size:12px;color:#58726e}
+.r22 :is(button,select,input,textarea){
+  min-width:0;min-height:0;max-width:100%;display:inline-block;
+  border:1px solid #ccded6;border-radius:7px;background:white;padding:6px 8px;
+  font:inherit;line-height:1.45;color:inherit;box-shadow:none
+}
+.r22 button,.r22 select{font-size:12px;cursor:pointer}
+.r22 .r22-row select{max-width:52%;text-overflow:ellipsis}
+.r22 button{color:#14675a;background:#eef5f2;border-color:transparent;font-weight:500}
+.r22 button:hover:enabled{background:#dcefe7;border-color:#accec2}
+.r22 button:disabled{opacity:.5;cursor:default}
+.r22 button.r22-main{background:#14695d;color:white;padding:6px 13px}
+.r22 button.r22-main:enabled:hover{background:#0d534b}
+.r22 :focus-visible{outline:2px solid #307d71;outline-offset:1px}
+.r22 input,.r22 textarea{user-select:text;resize:vertical}
+.r22 .r22-search{flex:1;min-width:100px}
+.r22 .r22-form{display:grid;gap:9px;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:10px}
+.r22 label{display:block;min-width:0}
+.r22 label input,.r22 label textarea{display:block;width:100%;margin-top:4px;max-height:370px}
+.r22 .r22-wide{grid-column:1/-1}
+.r22 fieldset{border:0;padding:0;margin:0;min-width:0}
+.r22 .r22-field{margin:7px 0;gap:4px}
+.r22 .r22-field input{flex:1;min-width:68px}
+.r22 .r22-field button{padding-inline:7px}
+.r22 .r22-error{display:block;color:#934635;padding:5px 0}
+.r22 .r22-summary{
+  max-height:140px;overflow:auto;overscroll-behavior:contain;padding:8px 11px;
+  border-radius:9px;background:#eaf4ef;color:#1a5248
+}
+.r22 .r22-summary .r22-row+.r22-row{border-top:1px solid #cfe4da;padding-top:6px;margin-top:6px}
+.r22 .r22-summary span{margin-right:6px;color:#41645e}
+.r22 .r22-summary span b{font-variant-numeric:tabular-nums;color:#0f594d}
+.r22 .r22-scroll{max-width:100%;overflow:auto;overscroll-behavior:contain;max-height:325px;border:1px solid #dae6e0;border-radius:9px}
+.r22 table{border-collapse:separate;border-spacing:0;width:100%;text-align:left;font:inherit}
+.r22 :is(td,th){max-width:200px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:8px 10px;text-align:left;font-size:12px}
+.r22 td{border-top:1px solid #edf2ef;font-variant-numeric:tabular-nums}
+.r22 th{position:sticky;top:0;background:#f1f5f0;z-index:1;color:#345f54;font-weight:600}
+.r22 tbody tr:hover{background:#f1f8f4}
+.r22 td button{font-size:11px;padding:3px 5px;margin-right:3px}
+.r22 .r22-empty{color:#506b64;padding:7px 3px;font-size:12px}
+.r22.r22-compact{gap:8px}
+@container(max-width:320px){
+  .r22 .r22-form{grid-template-columns:minmax(0,1fr)}
+  .r22 :is(button,select,input){padding-inline:5px}
+  .r22 .r22-row{gap:4px}
+}

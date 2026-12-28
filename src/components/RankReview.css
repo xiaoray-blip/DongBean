@@ -1,0 +1,38 @@
+.rank-review summary {
+  color: var(--sm-text);
+  font-weight: 600;
+}
+
+.rank-review__body > .learning-settings__actions { margin-top: 12px; }
+
+.rank-review .rank-review__metrics {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--sm-hover);
+}
+
+.rank-review .rank-review__metrics > div {
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+}
+
+.rank-review__metrics dt { color: var(--sm-muted); }
+.rank-review__metrics dd {
+  margin-inline-start: auto;
+  color: var(--sm-text);
+  text-align: end;
+}
+
+.rank-review__metrics > div:last-child {
+  padding-top: 7px;
+  border-top: 1px solid var(--sm-row-div);
+}
+
+.rank-review .rank-review__result {
+  color: var(--sm-text);
+  padding-inline-start: 9px;
+  border-inline-start: 3px solid var(--db-accent, #14b8a6);
+}

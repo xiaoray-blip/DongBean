@@ -1,0 +1,75 @@
+.lb-bench {
+  --lb-ink: #123f35;
+  --lb-green: #176853;
+  --lb-clay: #b95523;
+  --lb-sub: #536a5f;
+  --lb-rule: #dcded0;
+  width: min(100%, 430px);
+  min-width: 0;
+  margin-inline: auto;
+  padding: 13px;
+  color: var(--lb-ink);
+  background: #faf7ed;
+  border-radius: 17px;
+  border: 1px solid var(--lb-rule);
+  line-height: 1.5;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color-scheme: light;
+}
+.lb-bench, .lb-bench * { box-sizing: border-box; }
+.lb-bench section[hidden] { display: none; }
+.lb-bench button { cursor: pointer; font: inherit; border: none; }
+.lb-bench :is(input, textarea, button):focus-visible { outline: 2px solid var(--lb-green); outline-offset: 2px; }
+.lb-bench input { accent-color: var(--lb-green); min-width: 0; margin: 0; }
+.lb-toggle, .lb-stats { display: grid; gap: 3px; text-align: center; }
+.lb-toggle { grid-template-columns: repeat(2, 1fr); border-radius: 11px; padding: 3px; background: #e7eadd; margin-bottom: 10px; }
+.lb-toggle button { background: transparent; padding: 6px; border-radius: 9px; color: var(--lb-sub); font-weight: 600; }
+.lb-toggle button[aria-pressed="true"] { background: #fffef9; color: var(--lb-ink); box-shadow: 0 1px 3px #203d2515; }
+.lb-row, .lb-key, .lb-bench .lb-record { display: flex; justify-content: space-between; align-items: center; gap: 5px; flex-wrap: wrap; }
+.lb-key { margin: 9px 0 2px; color: var(--lb-sub); font-size: 12px; }
+.lb-compare { color: var(--lb-clay); }
+.lb-chart { display: block; width: 100%; background: #fffdf7; border-radius: 10px; }
+.lb-chart text { font: 10.5px "Segoe UI", sans-serif; fill: var(--lb-sub); }
+.lb-grid { stroke: var(--lb-rule); stroke-width: 1; fill: none; }
+.lb-previous { stroke: var(--lb-clay); stroke-dasharray: 4 3; stroke-width: 1.5; fill: none; }
+.lb-fill { fill: #1984570f; }
+.lb-track { stroke: var(--lb-green); stroke-width: 2; stroke-linejoin: round; fill: none; }
+.lb-point { fill: var(--lb-green); stroke: #fffdf7; }
+.lb-ball { fill: #d77338; stroke: #fff8ed; stroke-width: 1.5; }
+.lb-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  color: var(--lb-sub);
+  padding: 9px 0;
+  border-bottom: 1px solid var(--lb-rule);
+  margin-bottom: 7px;
+}
+.lb-stats span + span { border-left: 1px solid var(--lb-rule); }
+.lb-stats b { display: block; font-size: 14px; color: var(--lb-ink); }
+.lb-param { display: grid; align-items: center; grid-template-columns: 62px minmax(0, 1fr) 84px; gap: 5px; min-height: 32px; }
+.lb-param input { width: 100%; cursor: pointer; }
+.lb-param output { text-align: right; font-size: 12px; font-weight: 600; }
+.lb-check { display: inline-flex; align-items: center; gap: 5px; min-height: 30px; cursor: pointer; }
+.lb-bench .lb-link { padding: 3px 1px; min-height: 30px; font-size: 12px; color: var(--lb-green); background: transparent; }
+.lb-bench .lb-link:hover { text-decoration: underline; }
+.lb-bench .lb-note, .lb-bench .lb-error { display: block; margin: 5px 0 3px; color: var(--lb-sub); font-size: 12px; }
+.lb-bench .lb-error { color: #9c3723; }
+.lb-bench .lb-main { display: block; width: 100%; padding: 9px 6px; margin-top: 9px; color: #fffdf5; font-weight: 600; border-radius: 10px; background: var(--lb-green); }
+.lb-bench .lb-main:hover { background: var(--lb-ink); }
+.lb-log { margin-top: 10px; }
+.lb-bench .lb-record { width: 100%; color: var(--lb-ink); font-size: 12px; background: transparent; border-top: 1px solid var(--lb-rule); padding: 7px 3px; }
+.lb-bench .lb-record:hover { background: #ecefe4; }
+.lb-bench .lb-samples, .lb-forecast input {
+  padding: 6px 9px;
+  font: 13px/1.45 Consolas, monospace;
+  color: var(--lb-ink);
+  background: #fffdf7;
+  border: 1px solid #cdd5c5;
+  border-radius: 8px;
+}
+.lb-bench .lb-samples { display: block; resize: vertical; margin: 5px 0; min-height: 68px; width: 100%; }
+.lb-formula { color: var(--lb-ink); font-size: 15px; font-weight: 600; margin-top: 9px; text-align: center; overflow-wrap: anywhere; }
+.lb-forecast input { width: 76px; }
+.lb-forecast output { color: var(--lb-clay); font-weight: 600; }

@@ -1,0 +1,113 @@
+.gm-shell {
+  --gm-ink: #223e36;
+  --gm-quiet: #506960;
+  --gm-leaf: #156453;
+  --gm-line: #d3e0d9;
+  width: min(1100px, 96vw);
+  max-width: 100vw;
+  height: min(860px, 94dvh);
+  max-height: 100dvh;
+  background: #f5f8f2;
+  border: 1px solid var(--gm-line);
+  color: var(--gm-ink);
+  border-radius: 24px;
+  font: inherit;
+  overflow: hidden;
+  margin: auto;
+  padding: 0;
+  box-shadow: 0 18px 100px #0d2d2429;
+}
+.gm-shell::backdrop {background: rgb(20 42 35 / 34%); backdrop-filter: blur(4px)}
+.gm-frame:not([hidden]) {height: 100%; display: flex; flex-direction: column; text-align: left}
+.gm-frame [hidden] {display: none !important}
+.gm-frame * {box-sizing: border-box; min-width: 0}
+.gm-frame :is(h2,h3,p,dd,dl,pre) {margin: 0}
+.gm-frame h2 {font-size: 1.5em; line-height: 1.4; letter-spacing: .01em}
+.gm-frame h3 {font-size: 1.06em}
+.gm-frame :is(p,small) {color: var(--gm-quiet); line-height: 1.65}
+.gm-frame :is(button,input,select,textarea):not([type=checkbox]) {
+  border: 1px solid var(--gm-line);
+  border-radius: .74em;
+  min-height: 2.51em;
+  max-width: 100%;
+  color: inherit;
+  background: #fff;
+  padding: .52em .8em;
+  font: inherit;
+  line-height: 1.45;
+}
+.gm-frame :is(button,summary,select) {cursor: pointer}
+.gm-frame button:hover:enabled {background: #e5f3e6; border-color: #79a993}
+.gm-frame button[aria-pressed=true], .gm-frame button.gm-primary:enabled {color: white; background: var(--gm-leaf); border-color: var(--gm-leaf)}
+.gm-frame button.gm-primary:hover:enabled {background: #114c40}
+.gm-frame :disabled:not(fieldset) {cursor: default; opacity: .6}
+.gm-frame :focus-visible {outline: 3px solid #138977; outline-offset: 1px}
+.gm-frame input[type=checkbox] {accent-color: var(--gm-leaf); width: 1.1em; height: 1.1em; margin-inline: 0 .55em; vertical-align: middle}
+.gm-frame textarea {resize: vertical; width: 100%; min-height: 6em}
+.gm-frame summary {color: var(--gm-leaf); font-weight: 600; padding-block: .48em}
+.gm-bar,.gm-actions,.gm-heading,.gm-confirm,.gm-revise,.gm-coach {
+  display: flex; gap: .56em; align-items: center; flex-wrap: wrap;
+}
+.gm-bar {background: #fff; padding: .72em 1.08em; border-bottom: 1px solid var(--gm-line); flex-shrink: 0}
+.gm-bar nav {display: flex; flex: 1; gap: .32em; overflow-x: auto; padding: 3px}
+.gm-bar nav button {flex: none; max-width: 18em !important; overflow: hidden; white-space: nowrap; text-overflow: ellipsis}
+.gm-bar [data-bean-anchor] {display: flex; align-items: center}
+.gm-confirm,.gm-coach {background: #fbefd7; padding: .9em 1.4em}
+.gm-coach {border-radius: .85em; background: #e5efdf}
+.gm-coach span {flex: 1 1 16em}
+.gm-body {
+  min-height: 0; overflow: auto; overscroll-behavior: contain; padding: clamp(14px,3vw,34px);
+  flex: 1; line-height: 1.55; overflow-wrap: anywhere; user-select: text;
+}
+.gm-body fieldset {border: 0; margin: 0; padding: 0; min-inline-size: 0}
+.gm-body fieldset,.gm-body [data-generated-module],.gm-card,.gm-results,.gm-fields,.gm-start,.gm-grid,.gm-step {display: grid; gap: 1em; align-content: start}
+.gm-start {max-width: 42em; margin: 2.2em auto}
+.gm-grid,.gm-fields {grid-template-columns: repeat(auto-fit,minmax(min(100%,13em),1fr))}
+.gm-fields label:has(textarea) {grid-column: 1 / -1}
+.gm-fields :is(input:not([type=checkbox]),select),.gm-start select {display: block; width: 100%; margin-top: .38em}
+.gm-heading {justify-content: space-between}
+.gm-card {padding: clamp(12px,2.2vw,22px); background: #fff; border: 1px solid var(--gm-line); border-radius: 1.15em}
+.gm-step {padding: .65em 0; border-block-start: 1px solid var(--gm-line)}
+.gm-run {display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); gap: 1em; align-items: start}
+.gm-body [data-generated-module]:has(.gm-pair-choice) {container: gm-workspace / inline-size}
+.gm-applied {display: grid; gap: .4em}
+.gm-pair-choice {display: none}
+@media (min-height: 560px) {
+  @container gm-workspace (min-width: 991px) {
+    .gm-pair-choice {display: flex; align-items: center; gap: .55em}
+    .gm-applied:has([data-module-study-layout]:checked) + .gm-run {
+      grid-template-columns: minmax(280px, 4fr) minmax(650px, 8fr);
+      gap: 16px;
+    }
+  }
+}
+.gm-preview {border-left: 3px solid #93b9a7; align-self: center; padding: 1em 1.5em}
+.gm-preview span {display: inline-block; margin: .55em 1em 0 0; color: var(--gm-quiet)}
+.gm-revise input {flex: 1 1 13em}
+.gm-metrics {display: flex; gap: .6em; flex-wrap: wrap}
+.gm-metrics div {flex: 1 1 7em; padding: .8em; background: #edf5ee; border-radius: .7em}
+.gm-metrics dd {font-size: 1.35em; font-weight: 700; color: var(--gm-leaf)}
+.gm-check,.gm-frame pre,.gm-table {overflow: auto; max-height: min(45dvh,27em); overscroll-behavior: contain}
+.gm-check label {display: block; padding: .35em 0}
+.gm-check label:has(:checked) {text-decoration: line-through; color: var(--gm-quiet)}
+.gm-frame pre {font: inherit; white-space: pre-wrap; word-break: break-word}
+.gm-frame table {border-collapse: collapse; width: 100%}
+.gm-frame :is(td,th) {padding: .44em; border-bottom: 1px solid var(--gm-line); min-width: 5em}
+.gm-frame th {position: sticky; top: 0; background: #f3f7ef}
+.gm-frame svg[data-module-chart] {display: block; width: 100%; fill: var(--gm-ink)}
+.gm-summary {display: grid; gap: .2em}
+.gm-model {font-size: .92em; color: var(--gm-quiet)}
+.gm-notice,.gm-issue { background: #e6f2e7; border-radius: .74em; padding: .72em 1em}
+.gm-notice:empty {display: none}
+.gm-issue {background: #fae9d7; color: #844121}
+.gm-authority {height: 100%; background: white; position: relative; isolation: isolate}
+.gm-shell:has(.gm-authority) {width: 100vw; height: 100dvh; border-radius: 0}
+@media (max-width: 760px) {
+  .gm-shell {width: 100vw; height: 100dvh; border-radius: 0}
+  .gm-run {grid-template-columns: minmax(0,1fr)}
+  .gm-bar {padding: .5em; gap: .3em; max-height: 35dvh; overflow: auto}
+  .gm-bar nav {order: 5; flex-basis: 100%}
+  .gm-bar nav:empty {display: none}
+  .gm-bar button:not([type=checkbox]) {padding-inline: .45em}
+  .gm-start {margin-block: .7em}
+}

@@ -1,0 +1,308 @@
+/* Shared finishes for the six studio pages. Native confirmation dialogs keep their own styles. */
+[data-studio]:is(.lb-root,.ns-root,.pf-journey,.pf-studio-admin,.db-monitor,.desk36.connect-studio) {
+  --st-ink:#153c38; --st-sub:#59736e; --st-active:#087b65; --st-rule:#e1ebe8;
+  --st-wash:#e7f5ef; --st-field:#f6f9f8; --st-width:min(1120px,92%);
+  --st-pad:clamp(21px,2.45vw,31px); --st-gap:clamp(16px,1.8vw,23px);
+  --st-depth:0 1px 2px #123e3505, 0 5px 11px -6px #163e3510, 0 18px 42px -25px #143e3326, inset 0 1px #fff;
+  --st-press:inset 0 1px #ffffff2e,0 1px 2px #07594926,0 5px 11px -4px #087b653b;
+  --st-bright:linear-gradient(160deg,#108873,#087b65 62%,#08705f);
+  --hj-ink:var(--st-ink); --hj-teal:var(--st-active); --hj-muted:var(--st-sub); --hj-edge:var(--st-rule);
+  --sa-ink:var(--st-ink); --sa-text:var(--st-sub); --sa-active:var(--st-active); --sa-stroke:var(--st-rule);
+  --ink:var(--st-ink); --muted:var(--st-sub); --accent:var(--st-active); --line:var(--st-rule);
+  background:radial-gradient(ellipse at 8% 0%,#e6f3ee94 0%,transparent 42%),radial-gradient(ellipse at 96% 7%,#e5f0f885,transparent 34%),#f5f8f7;
+  color:var(--st-ink); font:14px/1.7 var(--db-font,sans-serif);
+  font-variant-numeric:tabular-nums; text-align:left; color-scheme:light; overscroll-behavior:contain;
+  scrollbar-color:#c7d9d3 transparent; scrollbar-width:thin; scroll-padding:88px 0 24px;
+}
+[data-studio] :is(.ns-shell,.lb-shell,.cs-shell,.sa-frame,.hj-page) {
+  --ns-green:var(--st-active); --ns-muted:var(--st-sub); --ns-line:var(--st-rule);
+  --lb-pine:var(--st-active); --lb-secondary:var(--st-sub); --lb-edge:var(--st-rule);
+  width:var(--st-width); padding-bottom:46px; margin-inline:auto;
+}
+[data-studio] :is(.ns-shell,.cs-shell) {padding-top:0}
+[data-studio].pf-journey .hj-page,[data-studio].pf-studio-admin .sa-frame {padding-top:clamp(26px,4.8vh,48px)}
+[data-studio] :is(.ns-shell,.lb-shell,.cs-shell,.sa-frame,.hj-page) h1 {
+  color:var(--st-ink); font-size:clamp(24px,2.5vw,31px); letter-spacing:-.018em; font-weight:650; line-height:1.42;
+}
+[data-studio] :is(.ns-shell,.lb-shell,.cs-shell,.sa-frame,.hj-page) h2,[data-studio].db-monitor .db-insights h2 {
+  color:var(--st-ink); font-size:18px; font-weight:620; line-height:1.5;
+}
+[data-studio] :is(.ns-shell,.lb-shell,.cs-shell,.sa-frame,.hj-page,.db-insights) :is(p,small) {text-wrap:pretty}
+[data-studio] :is(.hj-bar,.sa-bar),[data-studio] :is(.ns-shell header,.cs-shell .cs-head),[data-studio].db-monitor>header {
+  box-sizing:border-box; display:flex; align-items:center; gap:10px; padding-block:12px; min-height:64px;
+  border-bottom:1px solid #163d3911; background:#ffffffdf; box-shadow:0 2px 10px #173c3503; backdrop-filter:blur(20px);
+}
+[data-studio] :is(.hj-bar,.sa-bar) {padding-inline:max(4%,calc((100% - 1120px)/2))}
+[data-studio] :is(.ns-shell header,.cs-shell .cs-head),[data-studio].db-monitor>header {
+  position:relative; background:transparent; box-shadow:none; border-bottom:1px solid #dce8e3;
+}
+[data-studio] :is(.sa-bar,.hj-bar,.cs-head,.ns-shell header) :is(b,strong) {font-size:15px; font-weight:650}
+[data-studio] .ns-shell h1,[data-studio] .cs-shell .cs-title,[data-studio] .hj-heading,[data-studio] .st-lab-title {
+  display:flex; align-items:center; gap:15px;
+}
+[data-studio] .ns-shell h1,[data-studio] .cs-shell .cs-title {margin:clamp(24px,4vh,39px) 0 24px}
+[data-studio] :is(.st-symbol,.hj-symbol,.cs-shell .cs-title>span,.sa-brand span) {
+  width:52px; height:52px; border-radius:17px; flex:0 0 52px; display:grid; place-items:center;
+  background:linear-gradient(140deg,#f4fffa,#d0f0e5 65%,#c4e6db); color:#08745e;
+  box-shadow:inset 0 1px 2px #fff, inset 0 -1px #2a644617,0 6px 12px -7px #075e4a40;
+  border:1px solid #cae6dd;
+}
+[data-studio] .hj-symbol .hj-icon {width:26px; height:26px}
+[data-studio] :is(.sa-card,.hj-card,.lb-panel,.ns-card,.cs-shell section,.db-insights section) {
+  padding:var(--st-pad); border:1px solid #1b55400e; border-radius:21px;
+  background:#fff; box-shadow:var(--st-depth); min-width:0;
+}
+[data-studio] :is(.hj-side .hj-card,.ns-side .ns-card,.cs-shell .cs-session) {padding:clamp(18px,2vw,24px); border-radius:19px}
+[data-studio] :is(.ns-side,.hj-side,.sa-content,.hj-columns,.ns-shell .ns-grid,.cs-shell .cs-content,.cs-shell .cs-layout,.db-insights) {gap:var(--st-gap)}
+[data-studio] :is(.ns-side,.hj-side) h2 {font-size:16px}
+[data-studio] :is(.sa-bar,.sa-frame,.sa-confirm,.hj-bar,.hj-page,.lb-shell,.ns-shell,.cs-shell,.db-insights,header) button:not(.lb-game button) {
+  min-height:37px; color:var(--st-ink); border:1px solid #dce8e4; background-color:#fff;
+  border-radius:11px; padding:8px 14px; font-size:13.5px; font-weight:520; line-height:1.5; cursor:pointer;
+  box-shadow:0 2px 3px #244b4010; transition:background-color .16s,border-color .16s,box-shadow .16s,transform .16s;
+}
+[data-studio] :is(.sa-bar,.sa-frame,.sa-confirm,.hj-bar,.hj-page,.lb-shell,.ns-shell,.cs-shell,.db-insights,header) button:enabled:hover:not(.lb-game button) {
+  background:#edf8f3; border-color:#a2d2c5; color:#096552; box-shadow:0 3px 7px #0e614516;
+}
+[data-studio] :is(.sa-bar,.hj-bar,.sa-frame,.hj-page,.cs-shell,.ns-shell,.lb-shell,.db-insights,header) button:enabled:active {transform:translateY(1px)}
+[data-studio] :is(.sa-bar,.sa-frame,.sa-confirm,.hj-bar,.hj-page,.lb-shell,.ns-shell,.cs-shell,.db-insights,header) button:disabled:not(.lb-game button) {opacity:.53; cursor:default; box-shadow:none}
+[data-studio] :is(.sa-bar,.hj-bar,.sa-frame,.hj-page,.cs-shell,.ns-shell,.lb-shell,.db-insights,header) :is(input,textarea,select,button,summary,a):focus-visible {
+  outline:3px solid #158d754f; outline-offset:3px;
+}
+[data-studio] :is(.sa-frame,.hj-page,.cs-shell,.ns-shell,.lb-shell,.db-insights) :is(select,textarea,input:not([type=checkbox],[type=range],[type=color])) {
+  background:var(--st-field); border:1px solid #dce6e2; color:var(--st-ink); border-radius:12px;
+  box-shadow:0 1px 2px #173e3605 inset; transition:background-color .16s,box-shadow .16s,border-color .16s; min-width:0;
+}
+[data-studio] :is(.sa-frame,.hj-page,.cs-shell,.ns-shell,.lb-shell,.db-insights) :is(textarea,select,input:not([type=checkbox],[type=range],[type=color])):focus {
+  background:#fff; outline:none; border-color:#3d9c85; box-shadow:0 0 0 3px #087b6516;
+}
+[data-studio] :is(.sa-frame,.hj-page,.cs-shell,.ns-shell,.lb-shell,.db-insights) :is(input,textarea)::placeholder {color:#738984}
+[data-studio] :is(.sa-frame,.hj-page,.cs-shell,.ns-shell,.lb-shell) button[aria-pressed=true]:not(:disabled) {background:#e1f4ed; border-color:#bde3d6; color:#086957}
+[data-studio] :is(.sa-frame,.sa-confirm,.hj-page,.cs-shell,.ns-shell,.lb-shell,.db-insights) button:is(.sa-main,.hj-primary,.ns-action,.lb-main,.cs-primary,.db-insights section>div button:first-child) {
+  min-height:40px; color:#fff; padding:9px 19px; background:var(--st-bright); border-color:#0c7562; box-shadow:var(--st-press);
+}
+[data-studio] :is(.sa-frame,.sa-confirm,.hj-page,.cs-shell,.ns-shell,.lb-shell,.db-insights) button:is(.sa-main,.hj-primary,.ns-action,.lb-main,.cs-primary,.db-insights section>div button:first-child):enabled:hover {
+  background:#086955; border-color:#076450; color:#fff; box-shadow:0 4px 12px #13745b30;
+}
+[data-studio] :is(.hj-bar,.sa-bar,.ns-shell header,.cs-head,.db-monitor>header,.lb-head) button {display:inline-flex; justify-content:center; align-items:center; gap:7px}
+[data-studio] :is(.hj-bar,.hj-page,.sa-bar,.sa-frame,.cs-shell,.ns-shell,header) button:is(.hj-link,.sa-text,.cs-link,.ns-shell header button:first-child,.cs-head button:first-child,.db-monitor header button:first-child) {
+  background:transparent; border-color:transparent; color:#116e5d; box-shadow:none; padding-inline:6px;
+}
+[data-studio] :is(.hj-bar,.sa-bar,.sa-frame,.cs-shell,.ns-shell,.db-monitor header,.lb-head) button:is(.sa-danger,.hj-stop,.cs-stop,.ns-stop,.db-monitor header button:last-child,.lb-head button:not(:last-child)) {
+  color:#904b30; background:#fff7ed; border-color:#f5e6d4; box-shadow:none;
+}
+[data-studio] :is(.hj-bar,.sa-bar,.sa-frame,.cs-shell,.ns-shell,.db-monitor header,.lb-head) button:is(.sa-danger,.hj-stop,.cs-stop,.ns-stop,.db-monitor header button:last-child,.lb-head button:not(:last-child)):enabled:hover {
+  background:#ffefde; border-color:#f3d3b7; color:#873b23;
+}
+
+/* Bench and project library */
+[data-studio].lb-root .lb-shell {padding-top:clamp(23px,4.2vh,43px)}
+[data-studio].lb-root .lb-head {margin-bottom:25px}
+[data-studio].lb-root .lb-head small {font-size:12px; letter-spacing:.06em; font-weight:550; margin:0}
+[data-studio].lb-root .lb-layout {grid-template-columns:clamp(218px,23vw,257px) minmax(0,1fr); gap:clamp(20px,3vw,36px)}
+[data-studio].lb-root .lb-shell nav {gap:4px; padding:0; align-content:start}
+[data-studio].lb-root .lb-shell nav button[data-tool] {
+  border:1px solid transparent; background:transparent; padding:11px 13px; border-radius:15px;
+  box-shadow:none; color:#426058; font-weight:450; gap:13px; font-size:14px;
+}
+[data-studio].lb-root .lb-shell nav b {font-weight:620}
+[data-studio].lb-root .lb-shell nav small {font-size:12px; margin-top:3px; font-weight:400}
+[data-studio].lb-root .lb-shell nav button[data-tool]:enabled:hover {background:#ffffff9e; border-color:transparent; box-shadow:none}
+[data-studio].lb-root .lb-shell nav button[data-tool][aria-pressed=true] {
+  background:#fff; box-shadow:var(--st-depth); border-color:#dbe9e4; color:var(--st-active);
+}
+[data-studio].lb-root .lb-shell nav button[aria-pressed=true]::after {
+  content:""; width:6px; height:6px; margin-left:auto; background:#25a087; border-radius:100%;
+}
+[data-studio].lb-root .lb-number {width:35px; height:35px; flex-basis:35px; background:#e7efec; color:#4d7267; border-radius:11px}
+[data-studio].lb-root nav [aria-pressed=true] .lb-number {background:var(--st-bright); box-shadow:var(--st-press)}
+[data-studio] .st-index {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+[data-studio].lb-root .lb-shell .lb-row {justify-content:flex-start; gap:9px}
+[data-studio].lb-root .lb-panel h2 {font-size:20px; margin-bottom:22px}
+[data-studio].lb-root .lb-panel fieldset {gap:20px}
+[data-studio].lb-root .lb-panel fieldset>.lb-row:has(>button[aria-pressed]) {
+  justify-self:start; padding:4px; gap:3px; background:#edf3f1; border-radius:13px; max-width:100%;
+}
+[data-studio].lb-root .lb-panel fieldset .lb-row button[aria-pressed] {
+  border:0; background:transparent; color:#59736e; box-shadow:none; padding:7px 16px; border-radius:10px; min-height:34px;
+}
+[data-studio].lb-root .lb-panel fieldset .lb-row button[aria-pressed=true] {
+  background:white; color:#07705c; box-shadow:0 1px 4px #17372e17,0 1px 1px #17372e0a;
+}
+[data-studio].lb-root .lb-panel fieldset .lb-row button[aria-pressed=false]:hover {background:#e3ede9}
+[data-studio].lb-root .lb-shell label {font-size:13px; gap:8px; font-weight:600}
+[data-studio].lb-root .lb-shell input:invalid {border-color:#cc8a4d}
+[data-studio] .st-bound {display:flex; align-items:center; justify-content:space-between; gap:6px; flex-wrap:wrap}
+[data-studio] .st-bound small {font-size:12px; font-weight:420}
+[data-studio] .lb-result {padding:18px; background:#edf7f3}
+[data-studio] :is(.lb-scroll,.ns-table,.hj-table) th {background:#edf4f2; color:#2e5c51; padding:10px}
+[data-studio] :is(.lb-scroll,.ns-table,.hj-table) tr:hover td {background:#f1f9f6}
+
+/* Guidance and consent */
+[data-studio].ns-root .ns-shell .ns-grid {grid-template-columns:minmax(0,1.55fr) minmax(296px,1fr)}
+[data-studio].ns-root .ns-grid>.ns-card h2 {margin-bottom:15px}
+[data-studio].ns-root .ns-grid>.ns-card form>textarea {padding:15px; font-size:15px; min-height:121px}
+[data-studio].ns-root .ns-shell .ns-grid form+.ns-row button:not(:hover) {
+  background:#eff6f3; color:#265f53; border-color:transparent; box-shadow:none; min-height:33px; padding:6px 12px;
+}
+[data-studio].ns-root .ns-material {padding:13px 16px; border:none; background:var(--st-field); border-radius:12px}
+[data-studio] :is(.ns-side .ns-card:last-child,.cs-shell .cs-session) {
+  background:linear-gradient(138deg,#edf7f4,#fcfffd 85%); box-shadow:inset 0 1px #fff,0 5px 18px -14px #1e534337;
+}
+[data-studio].ns-root .ns-side .ns-card:last-child h3 {margin-top:0; font-size:15px}
+[data-studio].ns-root .ns-side .ns-card:last-child p,[data-studio].pf-journey .hj-side p {font-size:13px; line-height:1.8}
+[data-studio].pf-journey .hj-columns {grid-template-columns:minmax(0,1fr) minmax(290px,32%)}
+[data-studio].pf-journey .hj-side .hj-card:nth-child(2) {background:linear-gradient(135deg,#eff6fa,#fff 90%)}
+[data-studio].pf-journey .hj-page .hj-side button.hj-tools {
+  display:flex; border-radius:14px; background:#e1f2eb; border-color:transparent; color:#096654; padding:14px 17px; box-shadow:none;
+}
+[data-studio].pf-journey .hj-page .hj-heading p {font-size:14px}
+[data-studio].pf-journey .hj-page .hj-goal {font-size:16px; padding:17px; border-radius:15px}
+[data-studio].pf-journey .hj-page :is(.hj-guide,.hj-schedule,.hj-detail) {background:#edf7f3}
+[data-studio] :is(.hj-note,.cs-shell .cs-toast:not(.cs-error),.ns-message:not(.ns-error)) {background:#e1f3ed; color:#116755}
+[data-studio].connect-studio .cs-shell .cs-row {justify-content:flex-start}
+[data-studio].connect-studio .cs-shell :is(.cs-options,.cs-tiles) {gap:9px}
+[data-studio].connect-studio .cs-shell .cs-options label {background:#f3f7f6; min-height:39px}
+[data-studio].connect-studio .cs-shell .cs-options label:has(:checked) {background:#dbf2ea; color:#086653}
+[data-studio].connect-studio .cs-shell .cs-session h2 {font-size:16px}
+[data-studio].connect-studio .cs-shell .cs-result section {background:#f3fcf8; border-color:#d8eee5}
+[data-studio].connect-studio .cs-shell pre {background:#eaf3f0}
+[data-studio].connect-studio .cs-shell section h2 svg {color:var(--st-active)}
+
+/* Tool manager and runtime */
+[data-studio].pf-studio-admin .sa-frame {gap:clamp(20px,3vw,36px)}
+[data-studio].pf-studio-admin .sa-frame nav button {background:transparent; border-color:transparent; box-shadow:none; padding:13px 16px; border-radius:14px; color:#45635e}
+[data-studio].pf-studio-admin .sa-frame nav button[aria-current=page] {background:white; border-color:#dbe9e4; color:#087b65; box-shadow:var(--st-depth)}
+[data-studio].pf-studio-admin .sa-brand {font-size:19px; margin-bottom:20px}
+[data-studio].pf-studio-admin .sa-brand span {width:42px; height:42px; flex:0 0 42px; border-radius:14px}
+[data-studio].pf-studio-admin .sa-frame .sa-card {gap:15px}
+[data-studio].pf-studio-admin .sa-frame .sa-row:has(>button:nth-child(6)) button:not(:hover) {border-color:transparent; background:#edf5f2; box-shadow:none; color:#246254}
+[data-studio].pf-studio-admin .sa-frame :is(.sa-chip,.sa-map span) {background:#e6f6ef; color:#106957}
+[data-studio].pf-studio-admin .sa-confirm {background:white}
+[data-studio].db-monitor {padding:0 max(4%,calc((100% - 1120px)/2)) 46px}
+[data-studio].db-monitor .db-insights {margin:28px 0 0; align-items:start}
+[data-studio].db-monitor .db-insights section {align-self:stretch; overflow-wrap:anywhere}
+[data-studio].db-monitor .db-insights section>h2 {gap:11px; margin-bottom:17px}
+[data-studio].db-monitor .db-insights h2 .db-mark {
+  color:#087b65; background:#e6f6f0; border-radius:11px; padding:8px; width:35px; height:35px;
+}
+[data-studio].db-monitor .db-insights section:nth-child(2) h2 .db-mark {background:#eaf3fc; color:#477496}
+[data-studio].db-monitor .db-insights section:nth-child(4) h2 .db-mark {background:#fff1df; color:#9a6124}
+[data-studio].db-monitor .db-insights p {flex-wrap:nowrap; gap:14px; padding:8px 0; border-color:#eff4f2}
+[data-studio].db-monitor .db-insights p span {color:#57736d; flex:none}
+[data-studio].db-monitor .db-insights p b {font-weight:610; text-align:right; min-width:0}
+[data-studio].db-monitor .db-insights section[data-online=true]>p:first-of-type b {
+  color:#08735e; background:#e5f7ef; padding:3px 10px; border-radius:16px; font-size:12px;
+}
+[data-studio].db-monitor .db-insights section[data-online=true]>p:first-of-type b::before {
+  content:""; display:inline-block; width:6px; height:6px; border-radius:100%; background:#10a782; vertical-align:2px; margin-right:7px;
+}
+[data-studio].db-monitor .db-insights textarea {display:block; min-height:145px; width:100%; box-sizing:border-box; font-size:14px; line-height:1.75}
+[data-studio].db-monitor .db-insights section:nth-child(2) textarea {min-height:clamp(150px,24vh,205px)}
+[data-studio].db-monitor .db-insights small {color:var(--st-sub); line-height:1.75}
+[data-studio].db-monitor .db-insights output {background:#eff8f5; color:#21493f; line-height:1.8; user-select:text; max-height:50vh; overflow:auto}
+
+/* Secondary controls stay available from their task, with an explicit name. */
+[data-studio] :is(.lb-shell,.sa-frame,.hj-page,.ns-shell,.db-insights,.cs-shell) :is(button,input,textarea,select,summary,label,h1,h2,h3,p,small) {
+  font-family:var(--db-font,sans-serif);
+  font-variant-numeric:tabular-nums;
+}
+[data-studio] :is(.sa-frame,.hj-page,.ns-shell,.lb-shell,.cs-shell,.db-insights) :is(p,small,label) {letter-spacing:.01em}
+[data-studio] :is(.sa-frame,.hj-page,.ns-shell,.lb-shell,.cs-shell,.db-insights) :is(pre,code),
+[data-studio] .lb-panel:is([data-active-tool=experiment],[data-active-tool=table]) textarea {
+  font-family:Consolas,var(--db-font,sans-serif); font-size:13.5px; line-height:1.75;
+}
+[data-studio] :is(.sa-frame,.hj-page,.ns-shell,.lb-shell,.cs-shell,.db-insights) details.st-more {
+  display:block; width:100%; min-width:0; margin:0; padding:0; border:0; background:none; color:var(--st-ink); font-size:14px;
+}
+[data-studio] :is(.sa-frame,.hj-page,.ns-shell,.lb-shell,.cs-shell,.db-insights) details.st-more>summary {
+  display:flex; align-items:center; flex-wrap:wrap; gap:7px; width:fit-content; max-width:100%;
+  min-height:32px; padding:4px 0; margin:0; cursor:pointer; color:var(--st-active); border-radius:6px;
+  font-size:13.5px; font-weight:520; line-height:1.55; list-style:none; user-select:none;
+}
+[data-studio] details.st-more>summary::-webkit-details-marker {display:none}
+[data-studio] details.st-more>summary::before {
+  content:""; width:6px; height:6px; flex:none; margin:0 6px 0 3px; border-right:1.6px solid currentColor;
+  border-bottom:1.6px solid currentColor; transform:rotate(-45deg); transition:transform .14s;
+}
+[data-studio] details.st-more[open]>summary::before {transform:translateY(-2px) rotate(45deg)}
+[data-studio] details.st-more>summary:hover {color:#045442; text-decoration:underline; text-underline-offset:4px}
+[data-studio] details.st-more>summary small {margin:0; font-size:12px; font-weight:430; color:var(--st-sub)}
+[data-studio] :is(.sa-frame,.hj-page,.ns-shell,.lb-shell,.cs-shell,.db-insights) details.st-more[open]>*+* {margin-block:10px 0}
+[data-studio] :is(.sa-frame,.hj-page,.ns-shell,.lb-shell,.cs-shell,.db-insights) details.st-more.st-card {
+  padding:13px var(--st-pad); background:#ffffffd9; box-shadow:var(--st-depth); border-radius:18px;
+}
+[data-studio] :is(.sa-frame,.cs-shell) details.st-card[open] {padding-block:19px 23px}
+[data-studio] :is(.sa-frame,.cs-shell) details.st-card>summary {width:100%; font-size:15px; font-weight:570}
+[data-studio] .cs-shell details.st-card>section {padding:0; box-shadow:none; background:transparent; border:none; border-radius:0}
+[data-studio] :is(.ns-shell,.hj-page) details.st-inline {display:inline-block; width:auto; vertical-align:middle; margin-left:12px}
+[data-studio] .hj-guide details.st-inline>summary {font-size:12px}
+[data-studio] .hj-guide details.st-inline[open] {display:block; margin-left:0}
+[data-studio] .hj-page .hj-options {padding-top:0; border:none}
+[data-studio].pf-journey .hj-columns[data-single=true] {grid-template-columns:minmax(0,1fr)}
+[data-studio].pf-journey .hj-page:has(.hj-columns[data-single=true]) {max-width:790px}
+[data-studio].pf-journey .hj-page .st-pick {width:auto; max-width:100%; padding-block:7px}
+[data-studio].pf-journey .hj-page .hj-card {gap:16px}
+[data-studio].pf-journey .hj-page .hj-guide {padding:13px 17px}
+[data-studio].pf-journey .hj-page .hj-guide>.hj-steps {margin-top:4px}
+[data-studio].pf-journey .hj-page .hj-steps {font-size:14px; font-weight:540}
+[data-studio].pf-journey .hj-page .hj-block>.hj-detail[open] {background:#f4f8f7}
+[data-studio].pf-journey .hj-page .hj-feedback {padding-top:13px; gap:12px}
+[data-studio].ns-root .ns-shell .st-aims {gap:6px; margin:15px 0 20px}
+[data-studio].ns-root .ns-shell .st-aims button {display:flex; justify-content:center; align-items:center; flex:1 1 90px; padding:10px 8px}
+[data-studio].ns-root .ns-shell .st-duration {gap:8px}
+[data-studio].ns-root .ns-shell .st-duration label {display:flex; flex-direction:row-reverse; align-items:center; gap:8px; margin:0 9px 0 0}
+[data-studio].ns-root .ns-shell .st-duration input {width:85px; margin:0; height:40px}
+[data-studio].ns-root .ns-shell .st-duration button:not(:hover) {box-shadow:none; font-size:13px; min-height:34px; padding:6px 11px}
+[data-studio].ns-root .ns-shell .ns-side>.ns-card:first-child:last-child {background:white}
+[data-studio].pf-studio-admin .sa-frame .st-presets {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px}
+[data-studio].pf-studio-admin .sa-frame .st-presets button {justify-content:flex-start; padding:14px; gap:9px; border-color:#dce9e4; box-shadow:none}
+[data-studio].pf-studio-admin .sa-frame .st-presets button::before {
+  content:""; display:inline-block; flex:none; width:13px; height:13px; border-radius:50%; background:white; border:1.5px solid #9ab4ac;
+}
+[data-studio].pf-studio-admin .sa-frame .st-presets button[aria-pressed=true]::before {border-color:var(--st-active); background:var(--st-active); box-shadow:inset 0 0 0 2.5px white}
+[data-studio].db-monitor .db-insights .st-more {margin-top:12px; padding:0}
+[data-studio].db-monitor .db-insights .st-actions {display:flex; align-items:center; gap:9px; flex-wrap:wrap}
+[data-studio].db-monitor .db-insights section>div small {margin:0; color:var(--st-sub); font-size:12.5px}
+[data-studio].db-monitor .db-insights section:nth-child(2) textarea {margin-top:0}
+[data-studio].db-monitor .db-insights section>div:not([data-machine]) {margin-top:14px}
+[data-studio].lb-root .lb-shell .st-more {padding:8px 15px; border-radius:12px; background:#f3f8f6}
+[data-studio].lb-root .lb-shell .st-more summary {width:100%}
+[data-studio].lb-root .lb-shell .st-more summary small {margin-left:auto}
+[data-studio].lb-root .lb-shell .st-more[open] {padding-bottom:16px}
+[data-studio].lb-root .lb-shell .st-more[open] input {background:#fff}
+[data-studio] :is(.hj-page,.sa-frame,.ns-shell,.cs-shell,.lb-shell,.db-insights) :is(button,summary,a) {touch-action:manipulation}
+@media(max-width:940px){
+  [data-studio].pf-studio-admin .sa-frame .st-presets {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media(max-width:850px) {
+  [data-studio].pf-journey .hj-columns,[data-studio].ns-root .ns-shell .ns-grid,[data-studio].connect-studio .cs-shell .cs-layout,
+  [data-studio].lb-root .lb-layout {grid-template-columns:minmax(0,1fr)}
+  [data-studio].lb-root .lb-shell nav {display:flex; gap:6px; padding:5px 3px 10px; overflow:auto; scroll-snap-type:x proximity}
+  [data-studio].lb-root .lb-shell nav button[data-tool] {flex:none; gap:8px; padding:7px 10px; scroll-snap-align:start; font-size:13px}
+  [data-studio].lb-root .lb-shell nav button[data-tool] small,[data-studio].lb-root .lb-shell nav button[aria-pressed=true]::after {display:none}
+  [data-studio].lb-root .lb-number {width:29px; height:29px; flex-basis:29px; border-radius:9px}
+  [data-studio].db-monitor .db-insights section:nth-child(2) textarea {min-height:125px}
+}
+@media(max-width:780px) {
+  [data-studio].pf-studio-admin .sa-frame nav button {padding:10px; font-size:13px}
+  [data-studio].pf-studio-admin .sa-frame {padding-top:18px}
+}
+@media(max-width:600px) {
+  [data-studio]:is(.lb-root,.ns-root,.pf-journey,.pf-studio-admin,.db-monitor,.desk36.connect-studio) {--st-width:93%; --st-pad:17px; --st-gap:14px}
+  [data-studio] :is(.ns-shell,.lb-shell,.cs-shell,.sa-frame,.hj-page) h1 {font-size:22px}
+  [data-studio] :is(.st-symbol,.hj-symbol,.cs-shell .cs-title>span) {height:41px; width:41px; flex-basis:41px; border-radius:14px}
+  [data-studio] :is(.sa-bar,.hj-bar,.ns-shell header,.cs-shell .cs-head),[data-studio].db-monitor>header {padding-block:9px; min-height:54px; flex-wrap:wrap; gap:6px}
+  [data-studio] :is(.sa-bar,.hj-bar,.ns-shell header,.cs-shell .cs-head,.lb-head,.db-monitor header) button:not(.lb-game button) {padding:7px 9px; font-size:12px; gap:5px}
+  [data-studio].db-monitor h1 {font-size:17px; margin-left:0}
+  [data-studio].db-monitor .db-insights {grid-template-columns:minmax(0,1fr); margin-top:18px}
+  [data-studio].ns-root .ns-shell header button[aria-pressed] {order:1; flex:1 1 42%}
+  [data-studio] :is(.hj-heading,.ns-shell h1,.st-lab-title,.cs-shell .cs-title) {gap:11px}
+  [data-studio].lb-root .lb-layout {gap:10px}
+  [data-studio].lb-root .lb-shell .lb-panel fieldset {gap:15px}
+  [data-studio].lb-root .lb-shell .lb-panel fieldset .lb-row button[aria-pressed] {padding-inline:10px; font-size:12px}
+  [data-studio] :is(.hj-side .hj-card,.ns-side .ns-card,.cs-shell .cs-session) {padding:17px}
+}
+@media(prefers-reduced-motion:reduce) {
+  [data-studio] :is(.sa-frame,.sa-bar,.sa-confirm,.hj-page,.hj-bar,.lb-shell,.ns-shell,.cs-shell,.db-insights,header) :is(button,select,textarea,input) {transition:none!important; transform:none!important}
+}

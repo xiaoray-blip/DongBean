@@ -1,0 +1,115 @@
+# 依赖与构建
+tools/companion/model/
+__pycache__/
+*.safetensors
+*.gguf
+node_modules
+dist
+release
+*.local
+
+# 日志与缓存
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# 编辑器与系统
+.DS_Store
+Thumbs.db
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# 环境变量（勿提交密钥）
+.env
+.env.*.local
+
+# 动态站点池服务数据
+server/data/
+
+# TypeScript / Vite
+*.tsbuildinfo
+
+# 编辑器与调试
+.cursor/
+.claude/
+*.log
+dev-electron.log
+
+# 密钥与部署（勿提交）
+.deploy-apikey.txt
+ecosystem.config.cjs
+
+# 打包产物与临时目录
+*.tar.gz
+*.zip
+audit-report.txt
+deploy-browse/
+
+# 本地截图（README 资源请放 docs/）
+_screenshot.png
+_win.png
+
+# Local environments, profiles and generated artifacts
+.venv/
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite*
+*.db
+*.db-*
+*.jsonl
+*.bin
+*.pt
+*.onnx
+*.ckpt
+*.npy
+*.npz
+*.exe
+*.dll
+*.msi
+*.dmp
+*.har
+*.bak
+*.tgz
+*.7z
+*.enc
+profiles/
+userdata/
+userData/
+*.code-workspace
+coverage/
+.cache/
+*.log
+llm-config.json
+model-routes.json
+model-routes.json.*.tmp
+model-vault.key
+personal-model/
+
+# Optional desktop resources
+tools/companion/whisper-base/
+tools/companion/audio-runtime/
+*.safetensors.index.json
+*.onnx_data
+*.pth
+*.pkl
+*.sqlite3
+*.csv
+*.ndjson
+*.webarchive
+*.db3
+*.db3-*
+*.tar
+*.pyc
+training-data/
+training-runs/
+checkpoints/
+adapters/
+datasets/
+sessions/

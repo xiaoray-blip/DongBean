@@ -1,0 +1,35 @@
+.db-task-split{display:flex;flex:1;min-height:0;min-width:0;isolation:isolate;position:relative;container-type:inline-size}
+.db-task-split>.d36-body{min-width:0}
+.db-web-actions{display:flex;align-items:center;gap:2px}
+.db-task-web{position:relative;display:flex;flex-direction:column;flex:1;min-height:0;min-width:0;background:var(--paper)}
+.db-task-web .db-web-actions{padding:5px 10px;gap:7px;border-bottom:1px solid var(--line)}
+.db-task-web .db-web-actions small{text-align:center}
+.db-task-web>p{position:absolute;top:42%;left:10%;width:80%;text-align:center;overflow-wrap:anywhere}
+.db-task-web webview{display:flex;flex:1;width:100%;min-height:0;background:white}
+.db-inside-dialog {
+ --paper:#fff;--muted:#516965;--accent:#086f5b;--ink:#122e29;--line:#d8e5df;
+ width:calc(100vw - 56px);height:calc(100dvh - 54px);max-width:1540px;max-height:100dvh;
+ margin:auto;border:none;border-radius:20px;background:var(--paper);color:var(--ink);padding:0;
+ box-shadow:0 25px 95px #112e3150;overflow:hidden;font:inherit;
+}
+.db-inside-dialog[open]{display:flex}
+.db-inside-dialog::backdrop{background:#0b262c75;backdrop-filter:blur(5px)}
+.db-inside-dialog .db-web-actions{min-height:49px;color:var(--muted);padding:6px 14px}
+.db-inside-dialog .db-web-actions>button{display:flex;align-items:center;gap:4px;background:#ecf5f0;color:var(--accent);border:0;border-radius:12px;cursor:pointer;padding:9px;font:inherit;font-size:14px}
+.db-inside-dialog .db-web-actions small{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.db-site-info{padding:6px 14px;font-size:12px;color:var(--muted);line-height:1.6;background:color-mix(in srgb,var(--accent) 5%,var(--paper))}
+.db-link-error{position:fixed;bottom:5vh;left:50%;transform:translateX(-50%);background:#1b3838;color:white;z-index:999999;padding:14px 22px;border-radius:12px}
+.db-task-app [data-native-pane],.db-task-app .db-vms{display:flex;align-items:center;justify-content:center;flex:1;flex-direction:column;gap:12px;color:var(--muted);background:color-mix(in srgb,var(--accent) 4%,var(--paper));font-size:14px;text-align:center}
+.db-task-app .db-vms{padding:20px;overflow:auto}
+.db-task-app .db-vms>div{display:flex;gap:6px;width:min(100%,460px)}
+.db-task-app .db-vms input{flex:1;min-width:0;border:1px solid var(--line);border-radius:10px;padding:10px}
+.db-task-app .db-vms button{background:var(--accent);border-radius:10px;font-size:14px;border:none;color:white;padding:9px 16px;cursor:pointer}
+.db-task-app .db-vms button:disabled{opacity:.6;cursor:default}
+.db-task-app>.db-task-web .db-web-actions small{padding-right:0}
+.db-task-app .db-pocket p{position:static;inset:auto;width:auto;text-align:initial}
+
+
+.db-task-app [data-native-pane]{display:block;overflow:auto;min-height:0;min-width:0;overscroll-behavior:contain;scrollbar-gutter:stable;scrollbar-width:auto}
+.db-task-app [data-native-pane]:is([data-native-pane=loading],[data-native-pane=failed]){display:flex}
+.db-task-app [data-native-pane]::-webkit-scrollbar{width:16px;height:16px}
+.db-task-app [data-native-pane]::-webkit-scrollbar-thumb{border-radius:10px;background:#83a79d;border:3px solid #edf5f2}

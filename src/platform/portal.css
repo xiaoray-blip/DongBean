@@ -1,0 +1,58 @@
+.db-mark {display:block;flex:none}
+.pf-platform-root{font-family:"Segoe UI Variable Text","Microsoft YaHei UI","Microsoft YaHei",sans-serif;letter-spacing:.01em;-webkit-font-smoothing:antialiased}
+.pf-platform-root.tone-porcelain{--pf-bg:#e9f1eb;--pf-surface:#fffffc;--pf-surface-subtle:#f0f6f1;--pf-text:#163c36;--pf-text-secondary:#41645f;--pf-text-muted:#55746d;--pf-accent:#0c715c;--pf-border:#214e3c1a;--pf-border-strong:#31514432}
+.pf-platform-root.tone-paper{--pf-bg:#ecebe2;--pf-surface:#fffef9;--pf-surface-subtle:#f5f4ec;--pf-text:#25342f;--pf-text-secondary:#485d54;--pf-text-muted:#626e61;--pf-accent:#126854;--pf-border:#24392918;--pf-border-strong:#33452c34}
+.db-home-bar,.db-home-bar>div,.db-home-bar button,.db-status,.db-work,.db-shortcuts,.db-shortcuts button,.db-catalog>header,.db-bare,.db-find,.db-catalog nav,.db-catalog section button,.db-load,.pf-platform-root .pf-horizon-btn{display:flex;align-items:center;gap:8px}
+.db-home-bar{position:fixed;inset:0 0 auto;z-index:30;justify-content:space-between;padding:clamp(13px,2.7vh,27px) clamp(15px,3vw,48px);pointer-events:none;color:#194f43}
+.db-home-bar>div{gap:20px}
+.db-home-bar button,.db-shortcuts button,.db-catalog button,.db-catalog input,.db-load button{font:inherit;border:0;background:none;color:inherit;cursor:pointer;pointer-events:auto}
+.db-home-bar .pf-whisper-corner{position:static;opacity:1;letter-spacing:0;padding:0;border-radius:0}
+.db-home-bar .pf-whisper-corner:hover{background:none}
+.db-home-bar b{font-size:21px;letter-spacing:.06em;font-weight:750}
+.db-home-bar .pf-whisper-corner span{padding-left:16px;margin-left:8px;border-left:1px solid #32705b3b;font-size:13px}
+.db-home-bar kbd{font:11px/1.5 "Segoe UI",sans-serif;border:1px solid #347e672d;box-shadow:0 1px 0 #347e6721;padding:1px 6px;border-radius:5px;background:#ffffff5e}
+.db-home-bar .db-status,.db-status,.db-shortcuts{font-size:12px}
+.db-status::before{content:"";width:7px;height:7px;border-radius:50%;background:#a36a32;box-shadow:0 0 0 4px #b6864321}
+.db-status[data-state=ready]::before{background:#1a9468;box-shadow:0 0 0 4px #46bf8a23}
+.db-valley{position:absolute;inset:0;z-index:-1;width:100%;height:100%;pointer-events:none}
+.tone-obsidian .db-valley{filter:hue-rotate(35deg) brightness(.32) saturate(.84)}
+.pf-omni-form button{display:grid;place-items:center;border:0;background:none;cursor:pointer;color:#4c746b;border-radius:12px;width:35px;height:36px;flex:none}
+.pf-omni-form button:is(:hover,[aria-pressed=true]){background:#ddf3e9;color:#077459}
+.pf-omni-center .pf-omni-whisper button{color:#183e34;text-shadow:0 1px 4px #fff;flex:1 1 20%;display:flex;align-items:center;flex-direction:column;gap:10px;font-size:13px;font-weight:500;white-space:nowrap;padding:3px 0;line-height:1.5}
+.pf-omni-center .pf-omni-whisper button:hover{background:none;filter:none}
+.pf-omni-whisper i,.db-catalog section i{display:grid;place-items:center;flex:none;background:linear-gradient(145deg,var(--tint,#c9f3d9),#ffffffbf);color:var(--shade,#127456);box-shadow:inset 0 0 0 1px #ffffffc9,0 5px 9px #2458440b,0 1px 2px #2558441c;width:48px;height:48px;border-radius:16px;transition:transform .2s ease}
+.pf-omni-whisper button:nth-child(2),.db-catalog section button:nth-child(3n+2){--tint:#c6e9ff;--shade:#366d9d}
+.pf-omni-whisper button:nth-child(3),.db-catalog section button:nth-child(3n){--tint:#ffd4be;--shade:#b75b38}
+.pf-omni-whisper button:nth-child(4){--tint:#e0d7ff;--shade:#765aa2}
+.pf-omni-whisper button:nth-child(5){--tint:#ffe6a8;--shade:#996923}
+.pf-horizon-bar{box-shadow:0 2px 12px #283b2908}
+.pf-platform-root .pf-horizon-btn{gap:6px}
+.pf-platform-root .pf-horizon-btn:hover{background:var(--pf-accent-soft)}
+.pf-platform-root .pf-pane-header{min-height:42px;padding:6px 12px;background:var(--pf-surface)}
+.pf-platform-root .pf-sovereignty-drawer{padding:23px 25px 10px;box-shadow:18px 0 60px #0d3c281c}
+.pf-platform-root .pf-drawer-backdrop{backdrop-filter:blur(5px);background:#082b2445}
+.pf-platform-root .pf-drawer-sec{padding-block:18px}
+.pf-platform-root .pf-drawer-sec h4{font-size:14px;font-weight:650;color:var(--pf-text)}
+.pf-platform-root .pf-env-item{border-radius:14px;padding:12px 15px;line-height:1.6}
+.pf-platform-root .pf-env-item strong{font-size:14px}
+.pf-platform-root .pf-companion-panel{border-radius:23px;padding:16px;box-shadow:0 16px 42px #133d3221,0 2px 4px #12342c0c}
+.pf-platform-root :is(.pf-free-card,.pf-trial-bar,.pf-sel-popover){box-shadow:0 10px 30px -16px #11392842}
+.pf-platform-root button{font-family:inherit}
+.pf-platform-root .pf-toast {max-width:min(80vw,600px);max-height:32vh;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.pf-platform-root :is(.pf-formula-block,.pf-preset-card){border-radius:12px}
+.pf-platform-root :is(.pf-paper-body,.pf-paper-content){font-size:15px;line-height:1.85}
+.pf-platform-root .pf-btn-primary{font-weight:550;box-shadow:inset 0 1px 1px #ffffff32,0 2px 4px #17362514}
+.pf-platform-root .pf-btn-subtle,.pf-platform-root .pf-btn-primary{padding:6px 10px;border-radius:9px}
+.pf-platform-root *,.db-portal *,.db-catalog *{scrollbar-width:thin;scrollbar-color:#658c7d55 transparent}
+.db-portal,.db-catalog,.db-load{position:fixed;inset:0;background:linear-gradient(145deg,#e2f4ed,#fafbf6 56%,#f7f5e9);color:#183c35;font:14px/1.58 "Segoe UI","Microsoft YaHei UI",sans-serif;--ink:#193f37;--muted:#5a766b;--accent:#126c55;--line:#dce5df;--wash:#eff6f1;--soft:#e0f0e5;--paper:#fffefa;--glow:#fff9e9;--lift:0 12px 42px #16392d15}
+.db-load{justify-content:center}
+.db-load button,.db-lost button{background:white;border-radius:12px;padding:8px 14px;border:1px solid #19826c34;color:#115645;cursor:pointer}
+.db-catalog .db-lost{padding:12px 17px;background:#fff3d9;border-radius:16px;margin-top:20px}
+.db-catalog .db-lost button{margin-left:15px}
+.db-model-note{font-size:12px;color:#527065}
+.db-portal .d36-modal{font:14px/1.6 "Segoe UI","Microsoft YaHei UI",sans-serif}
+.db-portal .d36-modal button{font:inherit;color:inherit;background:var(--wash);border:1px solid var(--line);border-radius:10px;cursor:pointer;padding:7px 12px}
+.db-portal .d36-modal .d36-go{background:var(--accent);color:var(--paper)}
+.db-portal .d36-modal .d36-modal-head button{padding:2px}
+.db-portal .cm-live{display:block;position:relative;width:100%;height:100%}
+.db-portal .cm-live canvas{height:100%;width:100%;object-fit:contain}

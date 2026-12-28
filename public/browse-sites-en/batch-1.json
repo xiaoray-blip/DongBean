@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "wikipedia-en",
+      "title": "Wikipedia",
+      "href": "https://en.wikipedia.org/wiki/Main_Page",
+      "theme": "encyclopedia",
+      "blurb": "Free encyclopedia."
+    },
+    {
+      "id": "arxiv-en",
+      "title": "arXiv",
+      "href": "https://arxiv.org/",
+      "theme": "science",
+      "blurb": "Open research preprints."
+    },
+    {
+      "id": "nasa-en",
+      "title": "NASA",
+      "href": "https://www.nasa.gov/",
+      "theme": "science",
+      "blurb": "Space and Earth science."
+    },
+    {
+      "id": "mit-ocw",
+      "title": "MIT OpenCourseWare",
+      "href": "https://ocw.mit.edu/",
+      "theme": "learn",
+      "blurb": "Free university course materials."
+    },
+    {
+      "id": "devdocs-en",
+      "title": "DevDocs",
+      "href": "https://devdocs.io/",
+      "theme": "dev",
+      "blurb": "Combined API documentation."
+    },
+    {
+      "id": "rust-en",
+      "title": "Rust",
+      "href": "https://www.rust-lang.org/",
+      "theme": "dev",
+      "blurb": "Rust programming language."
+    },
+    {
+      "id": "go-en",
+      "title": "Go",
+      "href": "https://go.dev/",
+      "theme": "dev",
+      "blurb": "Go language and ecosystem."
+    },
+    {
+      "id": "ourworldindata-en",
+      "title": "Our World in Data",
+      "href": "https://ourworldindata.org/",
+      "theme": "science",
+      "blurb": "Research-driven global trends."
+    },
+    {
+      "id": "openstreetmap-en",
+      "title": "OpenStreetMap",
+      "href": "https://www.openstreetmap.org/",
+      "theme": "map",
+      "blurb": "Open map data."
+    },
+    {
+      "id": "gutenberg-en",
+      "title": "Project Gutenberg",
+      "href": "https://www.gutenberg.org/",
+      "theme": "literature",
+      "blurb": "Free ebooks."
+    },
+    {
+      "id": "who-en",
+      "title": "WHO",
+      "href": "https://www.who.int/",
+      "theme": "health",
+      "blurb": "World Health Organization."
+    },
+    {
+      "id": "itch-en",
+      "title": "itch.io",
+      "href": "https://itch.io/",
+      "theme": "game",
+      "blurb": "Indie games."
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+/* The home window is composed above either local art, an imported photo, or a video. */
+.pf-platform-root {
+  --db-glass: linear-gradient(160deg, #fffffff2, #f8fffae0);
+  --db-glass-edge: inset 0 1px 0 #ffffffde, 0 1px 2px #1d40351a, 0 6px 20px -7px #18443039;
+  --db-ink: #133e40;
+  --db-emerald: linear-gradient(150deg,#26ae88 0%,#0d876f 55%,#08715e);
+  --db-cast: inset 0 1px 1px #ffffff4a, inset 0 -1px 1px #00332a2e,0 2px 3px #094a3e1f,0 7px 16px -5px #0e5a4b47;
+}
+.db-painted{position:absolute;inset:0;z-index:-1;pointer-events:none;background:#cceffc}
+.db-painted i{position:absolute;inset:0}
+[data-scene=windmill] i{background:#cceffc url("./windmill.png") center 54%/cover no-repeat}
+[data-scene=moon] i{background:#09264d url("./moon.png") center 54%/cover no-repeat}
+.db-painted[data-scene=windmill]::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 48% 50% at 50% 35%,#fffef749,transparent 100%)}
+.db-painted[data-scene=moon]::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 45% 32% at 50% 42%,#001c4429,transparent)}
+.pf-platform-root .db-home-bar{--db-top:clamp(17px,3vh,36px);padding:var(--db-top) clamp(20px,2.6vw,50px);gap:12px;color:#143b38}
+.db-home-bar .db-brand-bar,.db-home-bar .db-status,.db-home-bar .db-work,.db-shortcuts {
+  border:1px solid #ffffffe3;box-shadow:var(--db-glass-edge);background:var(--db-glass);
+  backdrop-filter: blur(20px) saturate(120%);border-radius:18px;color:var(--db-ink);height:46px
+}
+.db-home-bar .db-brand-bar{gap:0;padding:2px 5px 2px 7px}
+.db-home-bar .pf-whisper-corner{height:38px;gap:7px;padding:0 6px 0 3px;border-radius:12px}
+.db-home-bar .pf-whisper-corner b{font-size:20px;letter-spacing:.025em;color:#0a5849}
+.db-home-bar .pf-whisper-corner span{display:flex;align-items:center;gap:6px;font-weight:500;border-left:1px solid #1a554a29}
+.db-home-bar kbd{color:#536d66;background:#e7efebad;border-color:#205a461a;font-size:10px;padding:1px 5px}
+.db-home-bar .db-wall-slot{display:flex;align-items:center;margin-left:1px}
+.db-home-bar .db-wall-trigger{position:static;display:flex;align-items:center;gap:6px;height:36px;padding:0 11px;font-size:13px;font-weight:500;border-radius:12px}
+.db-home-bar>div:last-child{gap:11px}
+.db-home-bar .db-status{height:37px;gap:10px;letter-spacing:.02em;font-weight:500;padding:0 16px 0 18px;border-radius:14px}
+.db-status::before{background:#d6803d}
+.db-status[data-state=ready]::before{background:#11a470;box-shadow:0 0 0 4px #09ae7622, inset 0 1px 1px #ffffff77}
+.db-home-bar .db-work{height:45px;font-size:14px;font-weight:600;border-radius:16px;padding:0 19px}
+.db-home-bar .db-work .db-mark{color:#156e5d}
+.db-home-bar :is(.pf-whisper-corner,.db-wall-trigger,.db-work,.db-status):hover,.db-shortcuts button:hover{background:white;color:#00705a}
+.pf-platform-root:is([data-wall=moon],[data-wall=ink],[data-wall=dusk]){--db-glass:linear-gradient(155deg,#173456e6,#0f2848de);--db-ink:#fbfdff;--db-glass-edge:inset 0 1px 0 #ffffff15,0 4px 18px #020f2726}
+.pf-platform-root:is([data-wall=moon],[data-wall=ink],[data-wall=dusk]) :is(.db-brand-bar,.db-status,.db-work,.db-shortcuts){border-color:#ffffff45}
+.pf-platform-root:is([data-wall=moon],[data-wall=ink],[data-wall=dusk]) :is(.db-home-bar button,.pf-whisper-corner b,.db-work .db-mark,.db-home-bar kbd,.db-shortcuts button){color:#faffff}
+.pf-platform-root:is([data-wall=moon],[data-wall=ink],[data-wall=dusk]) :is(.pf-whisper-corner span,.db-home-bar kbd){border-color:#ffffff42}
+.pf-platform-root:is([data-wall=moon],[data-wall=ink],[data-wall=dusk]) :is(.db-home-bar button:hover,.db-home-bar kbd,.db-shortcuts button:hover){background:#ffffff1b}
+.pf-platform-root .pf-omni-stage{isolation:isolate;position:relative;overflow:auto;padding:0;min-height:0;align-items:center;justify-content:stretch;flex-direction:column}
+.pf-platform-root .pf-omni-center{position:relative;margin:auto;width:min(686px,84vw);padding:80px 0 calc(80px + 24vh);color:#133d45}
+.pf-omni-center h1{position:relative;margin:0 0 clamp(23px,3.8vh,40px);font-size:clamp(34px,3.55vw,52px);line-height:1.35;letter-spacing:.052em;font-weight:700;text-shadow:0 1px 2px #ffffffa6,0 4px 24px #efffff60}
+.pf-omni-center h1 span{display:inline-block;margin-right:-.45em;color:#117767}
+.db-glints{position:absolute;width:1em;top:-.12em;right:-1.66em;filter:drop-shadow(0 2px 3px #e5a84a26);overflow:visible;transform:rotate(12deg)}
+.pf-omni-center .pf-omni-form{
+ background:linear-gradient(130deg,#fffffffb,#fcfffdf5);min-height:70px;padding:10px 12px 10px 23px;gap:8px;
+ border:1px solid #fff;border-radius:25px;color:#4f716d;box-shadow:0 16px 38px -16px #14405648,0 3px 9px -3px #0c313627,0 0 0 4px #ffffff55,inset 0 0 0 1px #2c726a18;backdrop-filter:blur(15px)
+}
+.pf-omni-center .pf-omni-form:focus-within{box-shadow:0 16px 36px -14px #14405654,0 3px 9px -3px #0c313629,0 0 0 4px #ffffff70,inset 0 0 0 1px #15765f29}
+.pf-omni-center .pf-omni-form:has(input:not(:placeholder-shown):focus){border-color:#3fa692;box-shadow:0 0 0 4px #ccfff088,0 14px 42px -14px #17445055}
+.pf-omni-center .pf-omni-input{font:16px/1.5 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;caret-color:#0f806e;padding:7px 5px;color:#173734}
+.pf-omni-center .pf-omni-input::placeholder{color:#657e7d}
+.pf-omni-form .db-mode{display:flex;align-items:center;gap:6px;padding:0 12px;width:auto;height:34px;font-size:13px;color:#096d5e;background:#e7f6ef;border-radius:12px;font-weight:550;white-space:nowrap}
+.pf-omni-form .db-mode:hover{background:#d1f3e7}
+.pf-omni-form .db-mode[aria-pressed=true]{background:#0a7661;color:#fff}
+.pf-omni-center button.pf-omni-go{width:46px;height:46px;border-radius:16px;margin-left:1px;background:var(--db-emerald);box-shadow:var(--db-cast);color:white}
+.pf-omni-form button.pf-omni-go:hover{filter:brightness(1.09);transform:translateY(-1px)}
+.pf-omni-center .pf-omni-whisper{margin-top:clamp(26px,4.4vh,46px);width:min(600px,100%);gap:0;align-items:start;flex-wrap:nowrap}
+.pf-omni-center .pf-omni-whisper button{color:#173f40;text-shadow:0 1px 4px #fff,0 0 12px #fffee9;gap:11px;padding:3px 0;border-radius:17px;flex:1 1 20%;font-size:14px}
+.pf-omni-whisper strong{font-weight:600;letter-spacing:.02em}
+.pf-omni-whisper button i{width:60px;height:60px;border-radius:20px;box-shadow:0 10px 17px -7px #19486038,0 2px 4px #324f5817,inset 0 1px 3px #fff,inset 0 -2px 2px #0c2d4509;backdrop-filter:blur(15px);background:linear-gradient(155deg,#fffffff5 5%,#ffffff90 135%),var(--tint,#97f2cf);border:1px solid #ffffffeb;transition:transform .24s cubic-bezier(.28,.8,.26,1.3),box-shadow .24s}
+.db-launch-art{width:78%;height:78%;display:block;overflow:visible;filter:drop-shadow(0 3px 2px #22244c21)}
+.pf-omni-whisper button:hover i{transform:translateY(-5px) scale(1.06);box-shadow:0 12px 21px -7px #19486059,0 3px 6px #1628591f,inset 0 2px 3px white}
+.pf-omni-whisper button:active i{transform:translateY(-1px) scale(.96)}
+.pf-platform-root:is([data-wall=ink],[data-wall=dusk],[data-wall=moon],[data-wall=custom]) :is(.pf-omni-center,.pf-omni-whisper button,.pf-omni-center h1,.pf-omni-center h1 span){color:#fff;text-shadow:0 1px 3px #001a399e,0 3px 15px #021b44a6}
+.pf-platform-root:is([data-wall=ink],[data-wall=dusk],[data-wall=moon],[data-wall=custom]) .pf-omni-center h1 span{color:#94f5da}
+.pf-platform-root[data-wall=custom] .pf-omni-whisper strong{padding:3px 10px;border-radius:10px;background:#10283678;backdrop-filter:blur(14px);color:#fff}
+.pf-platform-root[data-wall=custom] .pf-omni-center h1{text-shadow:0 2px 3px #031b34b8,0 3px 17px #031b34c9,0 2px 48px #031c31cc}
+.db-shortcuts{position:absolute;left:clamp(22px,2.5vw,40px);bottom:clamp(21px,3vh,40px);gap:0;padding:5px;height:auto}
+.db-shortcuts button{gap:8px;position:relative;font-weight:550;letter-spacing:.02em;font-size:13px;padding:10px 15px;border-radius:13px}
+.db-shortcuts button:not(:first-child)::before{position:absolute;left:0;content:"";height:14px;width:1px;background:currentColor;opacity:.14}
+.db-shortcuts button:hover::before,.db-shortcuts button:hover+button::before{opacity:0}
+.db-shortcuts .db-mark{color:#14836c}
+.pf-platform-root:is([data-wall=ink],[data-wall=dusk],[data-wall=moon]) .db-shortcuts .db-mark{color:#87d9c7}
+.db-home-bar button,.db-shortcuts button,.pf-omni-form button,.db-wall-editor button{transition:background-color .16s ease,transform .16s ease,box-shadow .16s ease,color .16s ease}
+:is(.db-home-bar,.db-shortcuts,.pf-omni-form,.db-wall-editor) button:active{transform:scale(.96)}
+:is(.db-home-bar,.db-shortcuts,.pf-omni-center,.db-wall-editor,.db-catalog) button:focus-visible{outline:3px solid #00a080;outline-offset:3px;box-shadow:0 0 0 6px #fff9}
+
+/* Chinese titles, labels, paragraph text and numerals share one variable font. */
+:root{--db-font:"Segoe UI Variable Text","Segoe UI","Noto Sans SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif}
+.pf-platform-root,.db-portal,.db-catalog,.db-load,.db-portal [data-studio],.db-portal .desk36.surface37,
+:is(.pf-platform-root,.db-portal,.db-catalog) :where(button,input:not([type=range]),label,select,textarea,h1,h2,h3,h4,summary){font-family:var(--db-font);font-kerning:normal;font-variant-numeric:tabular-nums}
+.pf-platform-root :is(.pf-omni-input,.pf-omni-form .db-mode,.pf-omni-whisper strong,.db-wall-editor,.db-wall-editor button),
+.db-portal :is(.d36-modal,.d36-modal button,.d36-modal p,.d36-modal h2){font-family:var(--db-font)}
+.pf-platform-root .pf-omni-stage{background:radial-gradient(ellipse at 48% 30%,#fff 0%,transparent 56%),radial-gradient(ellipse at 90% 100%,#d9eee9 0%,transparent 56%),radial-gradient(ellipse at 4% 10%,#dcf4ea 0%,transparent 48%),#f7f9f6}
+.pf-platform-root[data-wall=none] .pf-omni-stage:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(#43816821 .65px,transparent .95px) 0 0/22px 22px;mask-image:radial-gradient(ellipse 49% 76% at 50% 47%,transparent 26%,black)}
+.db-searchbox{position:relative;width:100%;z-index:3}
+.db-suggest{position:absolute;top:calc(100% + 10px);left:0;right:0;display:grid;gap:4px;background:#fffffffa;box-shadow:0 10px 48px #143a3829,0 2px 5px #154a4221;border:1px solid #dae9e5;padding:8px;border-radius:19px}
+.db-suggest button,.db-reentry button{display:flex;align-items:center;gap:10px;cursor:pointer;min-width:0;border:0;padding:12px 14px;background:none;border-radius:12px;color:#184844;text-align:left;font:500 15px var(--db-font)}
+.db-suggest button[aria-selected=true],.db-suggest button:hover,.db-reentry button:hover{background:#e4f5ef;color:#006b53}
+.db-suggest b{white-space:nowrap}.db-suggest small{font-size:13px;color:#55716a;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.db-suggest button .db-mark:last-child{margin-left:auto}
+.db-reentry{display:flex;gap:12px;justify-content:center;margin-top:28px}
+.db-reentry button{font-size:14px;gap:7px;background:#ffffffd6;border-radius:16px;padding:10px 16px;box-shadow:var(--db-glass-edge);backdrop-filter:blur(15px)}
+.db-reentry button[aria-expanded=true] .db-mark{transform:rotate(180deg)}
+.pf-platform-root .db-wall-editor{font:14px/1.55 var(--db-font);background:#f8fbfafc;border-radius:26px;max-height:min(91vh,905px);box-shadow:0 26px 85px -12px #17383045,0 3px 17px #12363712}
+.db-wall-editor header b,.db-wall-editor footer button,.db-wall-editor .db-wall-source>button{display:flex;align-items:center;gap:9px}
+.db-wall-editor header b .db-mark,.db-wall-editor .db-wall-source>button .db-mark{color:#097662}
+.db-wall-editor .db-wall-grid{gap:10px}
+.db-wall-editor .db-wall-grid button{font-size:13px;font-weight:510;border:1px solid #e2eae6;border-radius:15px;background:white;padding:5px 5px 7px}
+.db-wall-editor .db-wall-grid button i{aspect-ratio:2.55;border-radius:10px}
+.db-wall-editor .db-wall-grid button:hover{border-color:#74bca9;transform:translateY(-1px)}
+.db-wall-editor .db-wall-grid button[aria-pressed=true]{box-shadow:0 0 0 1px #14836c}
+.db-wall-editor .db-wall-grid button[aria-pressed=true] i:after{content:"✓";position:absolute;right:5px;top:5px;color:white;font:600 13px/20px var(--db-font);width:20px;height:20px;background:#087e67;border:1px solid white;border-radius:50%}
+.db-wall-editor nav{position:sticky;top:-1px;z-index:2;background:#e6efed}
+.db-wall-editor nav button[aria-pressed=true]{box-shadow:0 2px 6px #17453d15,0 1px 2px #2059460f;font-weight:600}
+.db-wall-editor .db-wall-source small,.db-wall-editor .db-wall-add+small{font-size:13px;line-height:1.7}
+.db-wall-editor footer button:last-child{background:var(--db-emerald);box-shadow:var(--db-cast)}
+.db-wall-editor::backdrop{background:#122e3036}
+@keyframes dbArrive{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ .db-wall-editor[open],.db-suggest,.db-load,.pf-omni-whisper{animation:dbArrive .2s ease-out both}
+ .db-load svg{animation:dbDrift 1.6s ease-in-out infinite}
+}
+@keyframes dbDrift{50%{transform:translateY(-4px)}}
+@media(max-width:760px){
+ .db-home-bar .db-status,.db-home-bar kbd,.db-home-bar .pf-whisper-corner span{display:none}
+ .pf-platform-root .db-home-bar{padding:15px}
+ .db-home-bar .db-work{padding:0 13px}
+ .pf-platform-root .pf-omni-center{width:90vw;padding:92px 0 170px}
+ .pf-omni-center .pf-omni-form{min-height:56px;padding:8px 9px 8px 15px;gap:4px;border-radius:19px}
+ .pf-omni-center button.pf-omni-go{width:39px;height:39px;border-radius:13px}
+ .pf-omni-center .pf-omni-whisper{flex-wrap:wrap;row-gap:14px}
+ .pf-omni-center .pf-omni-whisper button{font-size:13px;flex:0 0 30%}
+ .pf-omni-whisper button i{width:48px;height:48px;border-radius:15px}
+ .pf-omni-center .pf-omni-input{font-size:14px}
+ .pf-omni-center h1{font-size:clamp(22px,5.7vw,33px)}
+ .db-glints{width:.88em;right:-1.4em}
+ .db-searchbox .db-mode{font-size:12px;padding-inline:8px;gap:3px}
+ .db-valley{width:155%;left:-25%}
+}
+@media(max-width:550px){
+ .pf-omni-form .db-clip,.db-suggest small{display:none}
+ .db-reentry button{font-size:13px;padding:9px 11px}
+ .db-home-bar .pf-whisper-corner b{font-size:17px}
+ .db-home-bar .db-wall-trigger{padding:0 7px}
+ .db-home-bar .pf-whisper-corner{gap:4px}
+ .pf-platform-root .pf-omni-center{padding-bottom:146px}
+}
+@media(max-height:570px){
+ .pf-platform-root .pf-omni-center{padding:88px 0 32px}
+ .pf-omni-center .pf-omni-whisper{margin-top:16px}
+ .pf-omni-whisper button i{width:40px;height:40px;border-radius:13px}
+ .pf-omni-center h1{font-size:27px;margin-bottom:20px}
+ .pf-omni-center .pf-omni-form{min-height:54px;padding-block:7px}
+}
+@media(prefers-reduced-motion:reduce){:is(.pf-platform-root,.db-catalog,.db-portal) *{scroll-behavior:auto!important;transition-duration:0s!important;animation-duration:.001ms!important;animation-iteration-count:1!important}}
+

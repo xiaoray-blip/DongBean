@@ -1,0 +1,34 @@
+{
+  "v": 1,
+  "version": 2,
+  "name": "实验耗时秒转毫秒",
+  "stateful": false,
+  "steps": [
+    {
+      "kind": "js",
+      "code": "function transform(input) {\n  const parts = input.split(',');\n  return parts.map(part => Number(part) * 1000).join(',');\n}\nreturn transform(input);"
+    }
+  ],
+  "tests": [
+    {
+      "input": "0.125",
+      "expected": "125"
+    },
+    {
+      "input": "0.75",
+      "expected": "750"
+    },
+    {
+      "input": "1.5",
+      "expected": "1500"
+    },
+    {
+      "input": "0.015,0.020",
+      "expected": "15,20"
+    },
+    {
+      "input": "1,2,3",
+      "expected": "1000,2000,3000"
+    }
+  ]
+}

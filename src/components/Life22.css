@@ -1,0 +1,39 @@
+.life22{
+  display:flex;flex-direction:column;gap:8px;min-width:0;max-width:100%;overflow-wrap:anywhere;text-align:left;
+  color-scheme:light;color:#1c4239;font:13px/1.5 "Segoe UI","Microsoft YaHei UI",sans-serif
+}
+.life22,.life22 *{box-sizing:border-box}
+.life22 .life22-line{display:flex;align-items:center;gap:5px;flex-wrap:wrap;min-width:0}
+.life22 .life22-line>*{min-width:0;max-width:100%}
+.life22 .life22-space{flex:1}
+.life22 strong{font-size:15px}
+.life22 small{font-size:12px;color:#547269}
+.life22 :is(button,input,textarea){
+  display:inline-block;min-width:0;max-width:100%;color:inherit;font:inherit;border:1px solid #dce5dc;
+  border-radius:8px;background:#fffefa;padding:6px 8px;box-shadow:none
+}
+.life22 button{cursor:pointer;font-size:12px;line-height:1.4;color:#266354;border-color:transparent;background:#eff5f1}
+.life22 button:enabled:hover{background:#deefe7;border-color:#b7d7c6}
+.life22 button[aria-pressed=true],.life22 button.life22-primary{background:#166a58;color:#fff}
+.life22 button[aria-pressed=true]:hover,.life22 button.life22-primary:enabled:hover{background:#124f44}
+.life22 :focus-visible{outline:2px solid #397966;outline-offset:1px}
+.life22 input[type=checkbox]{width:14px;height:14px;margin:0 4px 0 0;vertical-align:middle;accent-color:#166a58}
+.life22 input[type=search]{flex:1;min-width:75px}
+.life22 input[type=file][hidden]{display:none}
+.life22 .life22-month{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;min-width:0;text-align:center}
+.life22 .life22-month button{background:transparent;color:#254c45;position:relative;font-variant-numeric:tabular-nums;padding:6px 2px}
+.life22 .life22-month button[aria-current=date]{border-color:#93cdb4;font-weight:700}
+.life22 .life22-month button[aria-pressed=true]{background:#1a6a59;color:white}
+.life22 .life22-month button i{position:absolute;bottom:2px;left:50%;margin-left:-2px;display:block;width:4px;height:4px;border-radius:50%;background:#c38638}
+.life22 .life22-month button[aria-pressed=true] i{background:#fbd497}
+.life22 .life22-next{background:#edf5e9;text-align:left;white-space:normal;overflow-wrap:anywhere}
+.life22 .life22-list{max-height:325px;overflow:auto;overscroll-behavior:contain}
+.life22 .life22-list:empty{display:none}
+.life22 article{padding:6px 0;border-top:1px solid #e2ebe6}
+.life22 article p{margin:5px 0;white-space:pre-wrap}
+.life22 article button{padding:3px 6px}
+.life22 form{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:10px;border-radius:10px;background:#f3f6f2}
+.life22 form :is(input:not([type=checkbox]),textarea){display:block;width:100%;resize:vertical;user-select:text}
+.life22 [role=alert]{color:#983c2b}
+.life22 .life22-photo{flex:0 0 100%}
+.life22 .life22-photo img{display:block;object-fit:contain;max-width:100%;max-height:360px;margin:6px auto}

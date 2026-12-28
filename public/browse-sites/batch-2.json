@@ -1,0 +1,370 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "smithsonian-mag",
+      "title": "Smithsonian Magazine",
+      "href": "https://www.smithsonianmag.com/"
+    },
+    {
+      "id": "livescience",
+      "title": "Live Science",
+      "href": "https://www.livescience.com/"
+    },
+    {
+      "id": "space-com",
+      "title": "Space.com",
+      "href": "https://www.space.com/"
+    },
+    {
+      "id": "planetary",
+      "title": "The Planetary Society",
+      "href": "https://www.planetary.org/"
+    },
+    {
+      "id": "hubblesite",
+      "title": "HubbleSite",
+      "href": "https://hubblesite.org/"
+    },
+    {
+      "id": "jpl",
+      "title": "NASA JPL",
+      "href": "https://www.jpl.nasa.gov/"
+    },
+    {
+      "id": "esa-int",
+      "title": "ESA Science",
+      "href": "https://sci.esa.int/"
+    },
+    {
+      "id": "cnes",
+      "title": "CNES",
+      "href": "https://cnes.fr/en"
+    },
+    {
+      "id": "jaxa",
+      "title": "JAXA",
+      "href": "https://global.jaxa.jp/"
+    },
+    {
+      "id": "isro",
+      "title": "ISRO",
+      "href": "https://www.isro.gov.in/"
+    },
+    {
+      "id": "casc",
+      "title": "CNSA",
+      "href": "https://www.cnsa.gov.cn/english/"
+    },
+    {
+      "id": "opensource",
+      "title": "Open Source Initiative",
+      "href": "https://opensource.org/"
+    },
+    {
+      "id": "opensource-com",
+      "title": "Opensource.com",
+      "href": "https://opensource.com/"
+    },
+    {
+      "id": "gnu",
+      "title": "GNU",
+      "href": "https://www.gnu.org/"
+    },
+    {
+      "id": "gnome",
+      "title": "GNOME",
+      "href": "https://www.gnome.org/"
+    },
+    {
+      "id": "kde",
+      "title": "KDE",
+      "href": "https://kde.org/"
+    },
+    {
+      "id": "xfce",
+      "title": "Xfce",
+      "href": "https://xfce.org/"
+    },
+    {
+      "id": "freedesktop",
+      "title": "freedesktop.org",
+      "href": "https://www.freedesktop.org/wiki/"
+    },
+    {
+      "id": "wayland",
+      "title": "Wayland",
+      "href": "https://wayland.freedesktop.org/"
+    },
+    {
+      "id": "blender",
+      "title": "Blender",
+      "href": "https://www.blender.org/"
+    },
+    {
+      "id": "inkscape",
+      "title": "Inkscape",
+      "href": "https://inkscape.org/"
+    },
+    {
+      "id": "gimp",
+      "title": "GIMP",
+      "href": "https://www.gimp.org/"
+    },
+    {
+      "id": "krita",
+      "title": "Krita",
+      "href": "https://krita.org/"
+    },
+    {
+      "id": "godot",
+      "title": "Godot",
+      "href": "https://godotengine.org/"
+    },
+    {
+      "id": "unity",
+      "title": "Unity",
+      "href": "https://unity.com/"
+    },
+    {
+      "id": "unreal",
+      "title": "Unreal Engine",
+      "href": "https://www.unrealengine.com/"
+    },
+    {
+      "id": "itch",
+      "title": "itch.io",
+      "href": "https://itch.io/"
+    },
+    {
+      "id": "gamedev",
+      "title": "Game Developer",
+      "href": "https://www.gamedeveloper.com/"
+    },
+    {
+      "id": "pcgamer",
+      "title": "PC Gamer",
+      "href": "https://www.pcgamer.com/"
+    },
+    {
+      "id": "rockpapershotgun",
+      "title": "Rock Paper Shotgun",
+      "href": "https://www.rockpapershotgun.com/"
+    },
+    {
+      "id": "eurogamer",
+      "title": "Eurogamer",
+      "href": "https://www.eurogamer.net/"
+    },
+    {
+      "id": "polygon",
+      "title": "Polygon",
+      "href": "https://www.polygon.com/"
+    },
+    {
+      "id": "kotaku",
+      "title": "Kotaku",
+      "href": "https://kotaku.com/"
+    },
+    {
+      "id": "arstechnica",
+      "title": "IT之家",
+      "href": "https://www.ithome.com/"
+    },
+    {
+      "id": "techcrunch",
+      "title": "爱范儿",
+      "href": "https://www.ifanr.com/"
+    },
+    {
+      "id": "venturebeat",
+      "title": "VentureBeat",
+      "href": "https://venturebeat.com/"
+    },
+    {
+      "id": "zdnet",
+      "title": "ZDNET",
+      "href": "https://www.zdnet.com/"
+    },
+    {
+      "id": "cnet",
+      "title": "CNET",
+      "href": "https://www.cnet.com/"
+    },
+    {
+      "id": "tomshardware",
+      "title": "Tom's Hardware",
+      "href": "https://www.tomshardware.com/"
+    },
+    {
+      "id": "anandtech",
+      "title": "AnandTech",
+      "href": "https://www.anandtech.com/"
+    },
+    {
+      "id": "lwn",
+      "title": "LWN.net",
+      "href": "https://lwn.net/"
+    },
+    {
+      "id": "phoronix",
+      "title": "Phoronix",
+      "href": "https://www.phoronix.com/"
+    },
+    {
+      "id": "distrowatch",
+      "title": "DistroWatch",
+      "href": "https://distrowatch.com/"
+    },
+    {
+      "id": "protondb",
+      "title": "ProtonDB",
+      "href": "https://www.protondb.com/"
+    },
+    {
+      "id": "lutris",
+      "title": "Lutris",
+      "href": "https://lutris.net/"
+    },
+    {
+      "id": "winehq",
+      "title": "WineHQ",
+      "href": "https://www.winehq.org/"
+    },
+    {
+      "id": "steam",
+      "title": "Steam",
+      "href": "https://store.steampowered.com/"
+    },
+    {
+      "id": "gog",
+      "title": "GOG",
+      "href": "https://www.gog.com/"
+    },
+    {
+      "id": "moddb",
+      "title": "Mod DB",
+      "href": "https://www.moddb.com/"
+    },
+    {
+      "id": "nexusmods",
+      "title": "Nexus Mods",
+      "href": "https://www.nexusmods.com/"
+    },
+    {
+      "id": "speedrun",
+      "title": "Speedrun.com",
+      "href": "https://www.speedrun.com/"
+    },
+    {
+      "id": "chess",
+      "title": "Chess.com",
+      "href": "https://www.chess.com/"
+    },
+    {
+      "id": "lichess",
+      "title": "Lichess",
+      "href": "https://lichess.org/"
+    },
+    {
+      "id": "boardgamegeek",
+      "title": "BoardGameGeek",
+      "href": "https://boardgamegeek.com/"
+    },
+    {
+      "id": "mtg",
+      "title": "Magic: The Gathering",
+      "href": "https://magic.wizards.com/"
+    },
+    {
+      "id": "pokemon",
+      "title": "Pokémon",
+      "href": "https://www.pokemon.com/us"
+    },
+    {
+      "id": "nintendo",
+      "title": "Nintendo",
+      "href": "https://www.nintendo.com/"
+    },
+    {
+      "id": "playstation",
+      "title": "PlayStation",
+      "href": "https://www.playstation.com/"
+    },
+    {
+      "id": "xbox",
+      "title": "Xbox",
+      "href": "https://www.xbox.com/"
+    },
+    {
+      "id": "ign",
+      "title": "IGN",
+      "href": "https://www.ign.com/"
+    },
+    {
+      "id": "gamespot",
+      "title": "GameSpot",
+      "href": "https://www.gamespot.com/"
+    },
+    {
+      "id": "metacritic",
+      "title": "Metacritic",
+      "href": "https://www.metacritic.com/"
+    },
+    {
+      "id": "howlongtobeat",
+      "title": "HowLongToBeat",
+      "href": "https://howlongtobeat.com/"
+    },
+    {
+      "id": "isfdb",
+      "title": "ISFDB",
+      "href": "https://www.isfdb.org/"
+    },
+    {
+      "id": "goodreads",
+      "title": "Goodreads",
+      "href": "https://www.goodreads.com/"
+    },
+    {
+      "id": "librarything",
+      "title": "LibraryThing",
+      "href": "https://www.librarything.com/"
+    },
+    {
+      "id": "worldcat",
+      "title": "WorldCat",
+      "href": "https://www.worldcat.org/"
+    },
+    {
+      "id": "jstor",
+      "title": "JSTOR",
+      "href": "https://www.jstor.org/"
+    },
+    {
+      "id": "hathitrust",
+      "title": "HathiTrust",
+      "href": "https://www.hathitrust.org/"
+    },
+    {
+      "id": "bluk",
+      "title": "British Library",
+      "href": "https://www.bl.uk/"
+    },
+    {
+      "id": "gallica",
+      "title": "Gallica",
+      "href": "https://gallica.bnf.fr/"
+    },
+    {
+      "id": "dpla",
+      "title": "DPLA",
+      "href": "https://dp.la/"
+    },
+    {
+      "id": "digitalcommonwealth",
+      "title": "Digital Commonwealth",
+      "href": "https://www.digitalcommonwealth.org/"
+    }
+  ]
+}

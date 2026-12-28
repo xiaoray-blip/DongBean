@@ -1,0 +1,15 @@
+{
+  "name": "dongni-browse-pool-service",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "import": "node scripts/import-static.mjs",
+    "crawl": "node scripts/crawl-once.mjs",
+    "crawl:realtime": "node scripts/crawl-once.mjs --realtime"
+  },
+  "license": "GPL-2.0-only"
+}

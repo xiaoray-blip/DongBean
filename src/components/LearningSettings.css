@@ -1,0 +1,80 @@
+.learning-settings {
+  container-type: inline-size;
+  padding: 14px 16px;
+  color: var(--sm-text-2);
+  overflow-wrap: anywhere;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.learning-settings__header,
+.learning-settings__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.learning-settings__header {
+  justify-content: space-between;
+}
+.learning-settings__header strong {
+  flex: 1 1 145px;
+  color: var(--sm-text);
+  font-size: 0.88rem;
+}
+.learning-settings .settings-btn {
+  max-width: 100%;
+  height: auto;
+  min-height: 34px;
+  white-space: normal;
+  padding: 6px 12px;
+  line-height: 1.35;
+}
+.learning-settings__switch[aria-checked="true"] {
+  border-color: var(--db-accent, #14b8a6);
+  background: var(--db-accent-soft, rgba(20, 184, 166, .14));
+}
+.learning-settings p {
+  margin: 6px 0 0;
+  color: var(--sm-muted);
+  font-size: 0.78rem;
+}
+.learning-settings summary {
+  cursor: pointer;
+  padding-top: 10px;
+}
+.learning-settings details,
+.learning-settings form {
+  margin-top: 12px;
+  border-top: 1px solid var(--sm-row-div);
+}
+.learning-settings dl {
+  margin: 10px 0;
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 6px 20px;
+  font-size: 0.78rem;
+}
+.learning-settings dl > div { display: flex; justify-content: space-between; gap: 6px; }
+.learning-settings dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.learning-settings form { padding: 10px 0; }
+.learning-settings label { display: block; margin-bottom: 6px; }
+.learning-settings input { flex: 1 1 120px; min-width: 0; box-sizing: border-box; }
+.learning-settings__confirm {
+  margin-top: 10px;
+  padding: 12px;
+  border: 1px solid var(--sm-card-border);
+  background: var(--sm-hover);
+  border-radius: 10px;
+}
+.learning-settings__confirm p:first-child { margin-top: 0; }
+.learning-settings__confirm p,
+.learning-settings .learning-settings__notice { color: var(--sm-text-2); }
+.learning-settings__confirm .learning-settings__actions { margin-top: 10px; }
+.learning-settings .learning-settings__notice[role="alert"] {
+  padding-inline-start: 8px;
+  border-inline-start: 3px solid #dc2626;
+}
+@container (max-width: 320px) {
+  .learning-settings dl { grid-template-columns: 1fr; }
+  .learning-settings .settings-btn { padding: 6px 9px; }
+}

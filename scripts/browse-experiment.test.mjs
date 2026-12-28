@@ -1,0 +1,52 @@
+import {test,after} from "node:test";
+import assert from "node:assert/strict";
+import {createServer} from "vite";
+const vite=await createServer({configFile:false,server:{middlewareMode:true,ws:false,hmr:false},appType:"custom"});
+after(()=>vite.close());
+const {BrowseExperiment, measuredOutcome}=await vite.ssrLoadModule("/src/lib/browseExperiment.ts");
+const series=(...sequence)=>()=>{assert.ok(sequence.length);return sequence.shift()};
+const a="a.example", b="b.example", c="c.example";
+const describe=(host)=>({host,theme:"dev",score:65,band:"core",state:"flow",origin:"pool"});
+test("same swipe has one draw, no credit for a cancelled or superseded proposal",()=>{
+  const run=new BrowseExperiment(series(0,0.8,0.8));
+  const first=Symbol();
+  const draft=run.plan(first,[a,b,a],b);
+  assert.equal(draft.host,a);
+  assert.equal(run.plan(first,[a,b],b),draft);
+  const changed=run.plan(first,[a,b,c],b);
+  assert.equal(changed,undefined);
+  assert.equal(run.plan(first,[a,b],b),undefined);
+  const second=run.plan(Symbol(),[a,b],b);
+  assert.equal(second.arm,"B");
+  const event=run.present(describe(a),1,false,second);
+  assert.deepEqual(event.choices,[a,b]);
+  assert.deepEqual(event.probabilities,[.5,.5]);
+  assert.equal(event.pExpose,.5);
+  assert.equal(event.arm,"B");
+  assert.equal(event.policy,"draft-v1");
+  const third=run.plan(Symbol(),[a,b],b);
+  assert.equal(third.arm,"A");
+  assert.deepEqual(third.probabilities,[0,1]);
+});
+test("a survivor, an independent guest and a first page cannot inherit a vote or probability",()=>{
+  const run=new BrowseExperiment(series(.1,.9,.9));
+  const draft=run.plan(Symbol(),[a,b],b);
+  const rows=[run.present(describe(b),1,false,draft),run.present(describe(a),2,true,draft),run.present(describe(c),3,false)];
+  assert.deepEqual(rows.map(r=>r.policy),["fallback-v1","independent-v1","fallback-v1"]);
+  assert.equal(new Set(rows.map(r=>r.sid)).size,1);
+  assert.equal(new Set(rows.map(r=>r.eventId)).size,3);
+  assert.ok(rows.every(r=>r.pExpose===1 && r.arm==="base" && r.choices.length===1 && r.host===r.choices[0]));
+  assert.equal(run.plan(Symbol(),[a,b],b).arm,"B");
+});
+test("production log has zero support outside the production pick",()=>{
+  const run=new BrowseExperiment(series(.9));
+  const row=run.present(describe(c),1,false,run.plan(Symbol(),[a,b,c],c));
+  assert.deepEqual(row.probabilities,[0,0,1]);
+  assert.equal(row.experiment,false);
+  assert.equal(row.policy,"rank-v9");
+  assert.equal(row.pExpose,1);
+});
+test("do not turn preference-training multipliers into fake dwell time",()=>{
+  assert.deepEqual(measuredOutcome("strong_pos",1500,1400.6,.73),{label:"strong_pos",dwellMs:1500,activeMs:1401,scroll:.73});
+  assert.deepEqual(measuredOutcome("noise",-3,NaN,Infinity),{label:"noise",dwellMs:0,activeMs:0,scroll:0});
+});

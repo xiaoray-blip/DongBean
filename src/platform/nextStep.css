@@ -1,0 +1,28 @@
+.db-welcome .db-ready-guide .db-next-step {
+  display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px 16px;
+  width:100%; min-width:0; box-sizing:border-box; padding:11px 16px;
+  font:450 14px/1.65 var(--db-font,sans-serif); text-align:left; letter-spacing:.01em;
+  color:#254943; color-scheme:light; background:rgba(255,255,255,.94);
+  border:1px solid #174b4110; border-radius:16px; box-shadow:0 2px 12px #184c3e08;
+}
+.pf-platform-root:is([data-wall=moon],[data-wall=dusk],[data-wall=ink],[data-wall=custom]) .db-welcome .db-ready-guide .db-next-step {
+  background:#f8fcfa; box-shadow:0 4px 15px #102b2621;
+}
+.db-welcome .db-ready-guide .db-next-step>span {
+  flex:1 1 172px; min-width:0; color:#254943; font:inherit; overflow-wrap:anywhere; text-wrap:pretty;
+}
+.db-welcome .db-ready-guide .db-next-step :is(button,summary) {
+  width:auto; margin:0; padding:5px 3px; min-height:32px; height:auto; cursor:pointer; white-space:nowrap;
+  background:none; border:0; color:#08755e; box-shadow:none; text-shadow:none; border-radius:7px;
+  font:570 13.5px/1.5 var(--db-font,sans-serif);
+}
+.db-welcome .db-ready-guide .db-next-step :is(button:enabled,summary):hover {color:#005845; text-decoration:underline; text-underline-offset:4px}
+.db-welcome .db-ready-guide .db-next-step :is(button,select,summary):focus-visible {outline:3px solid #1a93784f; outline-offset:2px}
+.db-welcome .db-ready-guide .db-next-step :disabled {opacity:.5; cursor:default}
+.db-welcome .db-ready-guide .db-next-reply {margin:0; padding:0; border:0; background:none}
+.db-welcome .db-ready-guide .db-next-reply[open] {flex:1 1 100%; min-width:0}
+.db-welcome .db-ready-guide .db-next-reply>div {display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-top:4px}
+.db-welcome .db-ready-guide .db-next-reply select {
+  flex:1 1 160px; min-width:0; width:auto; padding:7px 9px; color:#254943; border-radius:9px;
+  font:inherit; background:white; border:1px solid #d9e8e4;
+}

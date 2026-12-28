@@ -1,0 +1,15 @@
+/* Keep visible desktop rows mounted while scrolling. */
+html.playmate-desktop .scroll-region-y {
+  contain: none;
+}
+
+html.playmate-desktop body {
+  background-image: none;
+  background-color: var(--bg);
+}
+
+html.playmate-desktop .desktop-feature-item,
+html.playmate-desktop .assist-search-item,
+html.playmate-desktop .playback-recommend-item {
+  content-visibility: visible;
+}

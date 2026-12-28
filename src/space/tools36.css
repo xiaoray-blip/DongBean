@@ -1,0 +1,60 @@
+.dbTools36 {
+  --t-rule: var(--line,#dde4da);
+  --t-accent: var(--accent,#137860);
+  --t-field: color-mix(in srgb,var(--paper,#fff) 95%,var(--ink,#243933));
+  --t-ink: var(--ink,#243933);
+  height:100%; min-height:min(360px,100%); width:100%; min-width:0; max-width:100%;
+  box-sizing:border-box; overflow:auto; overscroll-behavior:contain; scrollbar-width:thin;
+  font:13px/1.55 "Segoe UI","Microsoft YaHei UI",sans-serif; color:var(--t-ink);
+  container-type:inline-size; overflow-wrap:anywhere;
+}
+.dbTools36 * {box-sizing:border-box}
+.dbTools36 [hidden] {display:none!important}
+.dbTools36 :is(button,select,summary):not(:disabled) {cursor:pointer}
+.dbTools36 button:disabled {opacity:.5}
+.dbTools36 :focus-visible {outline-offset:2px; outline:2px solid var(--t-accent)}
+.dbTools36 :where(.d22, .r22, .life22, .pt-track, .lb-bench, .lp-game) {
+  background:#fcfcf8; border-radius:12px; border-color:#dfe7df;
+  color:#243933; color-scheme:light; padding:12px;
+}
+.dbTools36 .d22-row,.dbTools36 .lb-row,.dbTools36 .pt-line {flex-wrap:wrap}
+.dbTools36 :where(.lv-line, .t36-web) small,.dbTools36>small {
+  display:block; font-size:12px; color:var(--muted,#687c73);margin:5px 0;
+}
+.dbTools36 .lv-line{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:0 0 9px}
+.dbTools36 :is(.lv-line button,.lv-line input,.lv-line select,.t36-link,.t36-csv,.t36-grid input) {
+  background:var(--paper,#fff); color:var(--t-ink); margin:0;
+  font:inherit; line-height:1.4; padding:6px 10px; border-radius:8px;
+  border:1px solid var(--t-rule); min-width:0; max-width:100%; box-shadow:none;
+}
+.dbTools36 .lv-line button[aria-pressed=true] {
+  background:var(--t-accent);color:#fff;border-color:transparent
+}
+.dbTools36 .lv-line button:not(:disabled):hover,.dbTools36 .t36-link:hover {border-color:var(--t-accent)}
+.dbTools36 .lv-line input[type=color]{width:34px; height:30px; padding:2px}
+.dbTools36 .lv-line .lv-grow { flex:1 1 120px }
+.dbTools36 .t36-link {display:block; margin:10px auto; color:var(--t-accent)}
+.dbTools36 .lv-terminal pre,.dbTools36 .t36-csv{
+  display:block; width:100%; min-height:164px; padding:13px; border-radius:9px; white-space:pre-wrap;
+  font:13px/1.6 Consolas,"Microsoft YaHei",monospace; overflow-wrap:anywhere; text-align:left; resize:vertical;
+}
+.dbTools36 .lv-terminal .lv-line {margin-top:10px}
+.dbTools36 .lv-terminal pre {color:#d3f7de;background:#18362e}
+.dbTools36 .t36-web {display:flex; flex-direction:column; min-height:100%; min-width:0}
+.dbTools36 .t36-web webview {display:flex; width:100%; min-height:300px; flex:1; border:1px solid var(--t-rule); border-radius:8px; overflow:hidden;background:#fff}
+.dbTools36 .t36-web .lv-line {margin:0}
+.dbTools36 .t36-art {display:block;width:100%;max-width:890px;aspect-ratio:1.6;margin:auto;touch-action:none;border-radius:10px;cursor:crosshair}
+.dbTools36 .t36-grid {overflow:auto; max-height:260px; border:1px solid var(--t-rule); border-radius:9px; margin-bottom:10px}
+.dbTools36 .t36-grid table {table-layout:auto;width:100%;border-collapse:collapse; font-size:13px}
+.dbTools36 .t36-grid th {position:sticky; top:0; text-align:left; background:var(--t-field);padding:6px 10px; font-weight:600}
+.dbTools36 .t36-grid td {padding:0; min-width:94px; border:1px solid var(--t-rule)}
+.dbTools36 .t36-grid input {width:100%;border:0;border-radius:0}
+.dbTools36 .t36-grid input:focus {outline-offset:-2px}
+.dbTools36 .mp-root {height:auto; min-height:360px; border-radius:12px}
+.dbTools36 .mp-main {min-height:260px}
+.dbTools36 .mp-root .mp-stage {min-height:210px}
+@container (max-width:325px){
+  .dbTools36 :is(.pt-pair,.lb-stats) {grid-template-columns:minmax(0,1fr)}
+  .dbTools36 .mp-root .mp-bar {padding:9px}
+  .dbTools36 .mp-main {padding:0 10px}
+}

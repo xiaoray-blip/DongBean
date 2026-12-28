@@ -1,0 +1,148 @@
+.fl36 {
+  --fl-bg:var(--paper,#fffefa);
+  --fl-ink:var(--ink,#213d35);
+  --fl-primary:var(--accent,#146d59);
+  --fl-edge:var(--line,#dce5df);
+  --fl-muted:var(--muted,#61776d);
+  --fl-wash:color-mix(in srgb,var(--fl-primary) 7%,var(--fl-bg));
+  width:100%;
+  min-width:0;
+  min-height:0;
+  color:var(--fl-ink);
+  text-align:left;
+  container:look / inline-size;
+}
+.fl36 * {box-sizing:border-box}
+.fl36 .fl36-grid {
+  display:grid;
+  grid-template-columns:minmax(184px,.9fr) minmax(0,1.85fr);
+  align-items:start;
+  gap:clamp(14px,3cqi,34px);
+}
+.fl36 .fl36-left {position:sticky;top:0;min-width:0;display:grid;gap:12px}
+.fl36 .fl36-card {border-radius:24px;overflow:hidden;background:var(--fl-bg);border:1px solid var(--fl-edge);box-shadow:0 6px 24px #284e3f0b}
+.fl36 .fl36-scene {
+  position:relative;
+  aspect-ratio:1.19;
+  width:100%;
+  min-height:110px;
+  max-height:235px;
+  overflow:hidden;
+  background:linear-gradient(160deg,#98cacc,#f5f7de 72%);
+}
+.fl36 .fl36-scene .fl36-shore {position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.fl36 .fl36-scene button.fl36-live,
+.fl36 .fl36-scene button.fl36-live:hover {
+  position:absolute;
+  inset:0;
+  display:grid;
+  grid-template:minmax(0,1fr)/minmax(0,1fr);
+  place-items:end center;
+  background:none;
+  border:none;
+  width:100%;
+  height:100%;
+  border-radius:0;
+  padding:0;
+  outline-offset:-3px;
+}
+.fl36 .fl36-scene .fl36-live .cm-live {
+  height:102%;
+  width:auto;
+  max-width:90%;
+  filter:drop-shadow(0 4px 8px #27534d28);
+}
+.fl36 .fl36-pause {position:absolute;inset:0;display:grid;place-content:center;font-weight:600;color:#244b45}
+.fl36 p.fl36-example {
+  margin:0;
+  text-wrap:pretty;
+  text-align:center;
+  overflow-wrap:anywhere;
+  padding:14px 15px 9px;
+  color:var(--fl-ink);
+  font-size:14px;
+  line-height:1.55;
+  min-height:66px;
+}
+.fl36 .fl36-right {display:flex;flex-direction:column;gap:8px;min-width:0}
+.fl36 .fl36-poses,.fl36 .fl36-options {display:flex;align-items:center;gap:4px;flex-wrap:wrap;min-width:0}
+.fl36 .fl36-poses {padding:0 6px 13px;justify-content:center;gap:1px}
+.fl36 button,.fl36 input {
+  max-width:100%;
+  min-width:0;
+  min-height:32px;
+  height:auto;
+  margin:0;
+  font:inherit;
+  font-size:13px;
+  line-height:1.35;
+  color:var(--fl-ink);
+  border:1px solid transparent;
+  border-radius:10px;
+  box-shadow:none;
+}
+.fl36 button {
+  background:transparent;
+  padding:5px 9px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  cursor:pointer;
+  white-space:nowrap;
+  font-weight:500;
+}
+.fl36 .fl36-poses button {color:var(--fl-muted);font-size:12px;padding:4px clamp(3px,.7cqi,7px);min-height:27px}
+.fl36 button:disabled {opacity:.52;cursor:default}
+.fl36 button:enabled:hover {background:var(--fl-wash);color:var(--fl-primary)}
+.fl36 button[aria-pressed=true] {border-color:color-mix(in srgb,var(--fl-primary) 50%,var(--fl-edge));background:var(--fl-wash);color:var(--fl-primary);font-weight:600}
+.fl36 :is(button,input):focus-visible {outline:2px solid var(--fl-primary);outline-offset:1px}
+.fl36 input {
+  background:var(--fl-bg);
+  border-color:var(--fl-edge);
+  flex:1;
+  padding:8px 10px;
+  font-size:14px;
+  user-select:text;
+}
+.fl36 input::placeholder{color:var(--fl-muted)}
+.fl36 .fl36-alias {display:flex;align-items:center;gap:9px;flex-wrap:wrap;color:var(--fl-muted);font-weight:500;font-size:13px}
+.fl36 .fl36-alias input{min-width:92px}
+.fl36 .fl36-line {display:grid;grid-template-columns:3em minmax(0,1fr);gap:4px;align-items:baseline}
+.fl36 .fl36-line strong {font-size:13px;color:var(--fl-muted);font-weight:500}
+.fl36 .fl36-looks {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:4px 0}
+.fl36 .fl36-looks button {display:flex;flex-direction:column;gap:5px;padding:4px 4px 6px;border-color:var(--fl-edge);border-radius:14px}
+.fl36 .fl36-looks button[aria-pressed=true]{border-color:var(--fl-primary)}
+.fl36 .fl36-looks span {width:100%;height:clamp(48px,9.5cqi,82px);border-radius:10px;overflow:hidden;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:end center}
+.fl36 .fl36-looks .cm-live {height:100%;width:auto;max-width:100%}
+.fl36 .fl36-prompt {display:flex;gap:7px;margin-bottom:4px}
+.fl36 .fl36-prompt button {background:var(--fl-primary);color:var(--fl-bg);padding-inline:14px}
+.fl36 .fl36-prompt button:enabled:hover {filter:brightness(1.1);background:var(--fl-primary);color:var(--fl-bg)}
+.fl36 .fl36-chip {display:block;width:17px;height:17px;border:1px solid #223f3f26;border-radius:50%;flex-shrink:0;background-image:linear-gradient(150deg,#ffffff58 3%,transparent 55%,#0002)}
+.fl36 .fl36-eyes {background-image:radial-gradient(circle at 29% 25%,#fff 0 9%,transparent 12%),radial-gradient(circle at 50% 46%,#101321 25%,transparent 32%),linear-gradient(180deg,#1c2b4359 20%,transparent 60%,#ffffff96)}
+.fl36 .fl36-color {border-radius:5px}
+.fl36 .fl36-divider {border-top:1px solid var(--fl-edge);margin:4px 0}
+.fl36 small {color:var(--fl-muted);font-size:12px;line-height:1.6}
+@container look (max-width:680px) {
+  .fl36 .fl36-grid{gap:12px}
+  .fl36 button {padding-inline:6px;gap:4px}
+  .fl36 .fl36-looks{gap:4px}
+  .fl36 .fl36-line {grid-template-columns:2.5em minmax(0,1fr)}
+}
+@container look (max-width:560px) {
+  .fl36 .fl36-grid {grid-template-columns:minmax(0,1fr)}
+  .fl36 .fl36-left {position:static;gap:8px}
+  .fl36 .fl36-card {display:grid;grid-template-columns:40% minmax(0,1fr);align-items:center;border-radius:15px}
+  .fl36 .fl36-scene {grid-row:span 2;aspect-ratio:auto;height:100%;min-height:114px;max-height:150px}
+  .fl36 .fl36-scene .fl36-live .cm-live {max-width:100%;max-height:125px}
+  .fl36 p.fl36-example {min-height:0;font-size:13px;padding:10px 9px}
+  .fl36 .fl36-poses {padding-bottom:6px}
+  .fl36 .fl36-line{align-items:start}
+  .fl36 .fl36-line strong{padding-top:6px}
+}
+@media(max-height:490px){
+  .fl36 .fl36-scene {max-height:141px}
+  .fl36 .fl36-card{border-radius:15px}
+  .fl36 p.fl36-example {padding-block:7px;min-height:0}
+  .fl36 .fl36-poses {padding-bottom:7px}
+}

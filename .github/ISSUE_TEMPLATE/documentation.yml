@@ -1,0 +1,49 @@
+name: 文档纠错 / Documentation
+description: 指出说明、构建命令或图示与当前代码的差异。Report outdated instructions.
+title: "[Docs] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请只用虚构材料，移除姓名、邮箱、设备名、绝对路径、真实地址、密钥、截图中的正文和完整日志。涉及权限异常或敏感信息时，请先看仓库根目录的 SECURITY.md，勿在此披露。
+        Use synthetic data. Remove identifying information, credentials and full logs. Follow SECURITY.md for sensitive reports.
+  - type: input
+    id: revision
+    attributes:
+      label: 版本或短提交号 / Revision
+      description: 源码版可运行 git rev-parse --short HEAD。若无法确定，请填 unknown。
+      placeholder: "应用版本、短提交号或 unknown"
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 仓库内文件和小节 / File and heading
+      placeholder: "docs/TIME-LOGIC.md，前台任务"
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: 哪句话或哪一步会误导读者 / Current claim
+      description: 可填写小节、图中节点编号或命令。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 实际表现与依据 / Current behavior and evidence
+      description: 给出当前入口、可复现步骤或仓库内的代码符号，说明运行环境。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议改写 / Suggested wording
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 发布前检查 / Privacy
+      options:
+        - label: 我已移除个人信息、真实材料和凭据。I removed personal data and credentials.
+          required: true

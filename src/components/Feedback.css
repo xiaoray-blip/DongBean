@@ -1,0 +1,64 @@
+.db-feedback-actions {
+  display:grid;
+  gap:7px;
+  margin-top:8px;
+  min-width:0;
+  width:100%;
+  font:13px/1.55 "Segoe UI","Microsoft YaHei UI",sans-serif;
+  white-space:normal;
+  text-align:left;
+}
+.db-feedback-actions > div {
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  align-items:center;
+}
+.db-feedback-actions > div > button {
+  font:inherit;
+  color:inherit;
+  background:transparent;
+  border:1px solid color-mix(in srgb,currentColor 23%,transparent);
+  border-radius:10px;
+  padding:4px 10px;
+  cursor:pointer;
+  min-height:30px;
+  max-width:100%;
+}
+.db-feedback-actions > div > button:hover:enabled,
+.db-feedback-actions > div > button[aria-pressed="true"] {
+  color:#145a44;
+  background:#ddf5e9;
+  border-color:#73a990;
+}
+.db-feedback-actions > div > button:disabled {opacity:.6;cursor:default}
+.db-feedback-actions > textarea {
+  font:inherit;
+  height:auto;
+  width:100%;
+  min-width:0;
+  padding:8px;
+  color:inherit;
+  border-radius:8px;
+  border:1px solid color-mix(in srgb,currentColor 24%,transparent);
+  background:transparent;
+  box-sizing:border-box;
+  resize:vertical;
+  user-select:text;
+}
+.db-feedback-actions > small {font-size:12px;line-height:1.55}
+.db-feedback-actions > [role="alert"] {color:#a0452a}
+.db-feedback-actions :focus-visible {outline:2px solid currentColor;outline-offset:2px}
+.db-feedback-counts {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-around;
+  gap:8px;
+  border-radius:10px;
+  padding:10px;
+  font-size:13px;
+  font-variant-numeric:tabular-nums;
+  background:var(--r-soft);
+}
+.db-feedback-counts b {color:var(--r-accent);font-weight:650;font-size:16px}

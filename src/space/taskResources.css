@@ -1,0 +1,100 @@
+/* A resource strip occupies its own row. It never overlays the document,
+   transport controls, canvas or keyboard target. */
+[data-task-resources]{
+  --tr-ink:var(--sd-ink,#183f38);--tr-muted:var(--sd-soft,#41675c);
+  --tr-line:var(--sd-border,#cedfd5);--tr-brand:var(--sd-teal,#11634e);
+  display:block;min-width:0;flex:none;container-type:inline-size;
+  color:var(--tr-ink);font:14px/1.5 "Segoe UI Variable Text","Microsoft YaHei UI",system-ui,sans-serif;
+}
+.tr-strip,.tr-state,.tr-receipt,.tr-feedback,.tr-toolbar,.tr-library>header,.tr-modules header{
+  display:flex;align-items:center;gap:8px;min-width:0;
+}
+.tr-state,.tr-receipt,.tr-feedback,.tr-toolbar{flex-wrap:wrap}
+.tr-state{margin-top:4px;justify-content:space-between}
+.tr-receipt,.tr-state{font-size:13px;color:var(--tr-muted,#41675c)}
+.tr-receipt:empty{display:none}
+[data-task-resources] .tr-strip>strong{white-space:nowrap;color:var(--tr-brand);font-weight:600}
+[data-task-resources] .tr-strip>span{flex:1;color:var(--tr-muted);font-size:13px}
+[data-task-resources] .tr-strip>button,[data-task-resources] .tr-state button,
+.tr-window :is(.tr-library,.db-web-actions,.db-task-web>p) button,.tr-modules button{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;min-width:0;
+  font:inherit;font-weight:550;line-height:1.4;letter-spacing:normal;cursor:pointer;
+  box-shadow:none;padding:7px 11px;border-radius:12px;border:1px solid var(--tr-line,#cedfd5);
+  background:transparent;color:var(--tr-brand,#11634e);
+}
+[data-task-resources] button:is([data-resource-more],[data-module-overview]){white-space:nowrap;flex:none}
+[data-task-resources] button[data-resource-more]{margin-inline-start:auto}
+[data-task-resources] .tr-strip>button[data-resource-open],.tr-window .tr-library button[data-resource-open],.tr-modules div button{
+  padding:7px 12px;align-items:stretch;flex-direction:column;flex:1 1 0;gap:1px;
+  text-align:left;background:color-mix(in srgb,var(--tr-brand,#11634e) 5%,transparent);
+  border-color:transparent;color:var(--tr-ink,#183f38);
+}
+[data-task-resources] [data-resource-open] :is(small,b){
+  width:100%;text-align:left;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;display:block;
+}
+[data-task-resources] .tr-strip button[data-resource-open] small,.tr-window [data-resource-open] small,.tr-modules button small{
+  font-size:12px;line-height:1.5;color:var(--tr-muted,#41675c);font-weight:450;
+}
+[data-task-resources] button:disabled,.tr-window button:disabled{opacity:.55;cursor:default}
+[data-task-resources] .tr-strip>button:hover:enabled,.tr-window .tr-library button:hover:enabled,
+.tr-modules button:hover:enabled,.tr-modules button[aria-current=page]{border-color:var(--tr-brand,#11634e);background:#c7e4d53d}
+:is([data-task-resources],.tr-modules,.tr-window) :is(button,input):focus-visible{outline:3px solid #c17b22;outline-offset:2px}
+[data-task-resources][data-quiet=true] .tr-strip{justify-content:space-between}
+.db-focus-room [data-task-resources]{width:min(90%,480px);margin:0 auto}
+.db-task-split.db-task-cell{flex-direction:column}
+.db-task-cell [data-task-resources]{padding:5px 10px}
+.pf-platform-root>[data-task-resources]{padding:6px 12px;--tr-ink:var(--pf-text);--tr-muted:var(--pf-text-secondary);--tr-brand:var(--pf-accent);--tr-line:var(--pf-border)}
+@container(max-width:820px){
+  .tr-strip button[data-resource-open]:nth-of-type(4){display:none}
+}
+@container(max-width:600px){
+  .tr-strip button[data-resource-open]:nth-of-type(3){display:none}
+  [data-task-resources] .tr-strip>button{font-size:13px;gap:4px;padding:6px 8px}
+}
+@container(max-width:415px){
+  .tr-strip{flex-wrap:wrap;gap:4px}
+  [data-task-resources] .tr-strip>button[data-resource-open]{order:2;flex-basis:100%;padding:5px 9px}
+  [data-task-resources] .tr-strip>span{order:2;flex-basis:100%}
+}
+.tr-window,.tr-modules{
+  color-scheme:light;box-sizing:border-box;border:0;padding:0;margin:auto;
+  color:#183f38;background:#fafbf5;box-shadow:0 14px 80px #1438344d;border-radius:20px;
+  font:15px/1.6 "Segoe UI Variable Text","Microsoft YaHei UI",system-ui,sans-serif;
+}
+.tr-window{position:fixed;inset:0;overflow:hidden;width:min(96vw,1480px);height:94dvh;max-width:100vw;max-height:100dvh}
+.tr-window::backdrop,.tr-modules::backdrop{background:#112f2baa;backdrop-filter:blur(5px)}
+.tr-window .sd-shelf.desk36.surface37{
+  --ink:#183f38;--paper:#fffef9;--line:#dce5d9;--accent:#126350;--muted:#486662;
+  display:flex;position:relative;inset:auto;width:100%;height:100%;padding:0;min-height:0;min-width:0;background:#fafbf5;color:var(--ink);
+  font:inherit;overflow:hidden;
+}
+.tr-library{width:min(100%,1020px);margin:auto;height:100%;overflow:auto;overscroll-behavior:contain;padding:clamp(12px,3vw,32px);box-sizing:border-box}
+.tr-library header,.tr-modules header{justify-content:space-between;flex-wrap:wrap;margin-bottom:16px}
+.tr-library header h2,.tr-modules header h2{font-size:20px;margin:0}
+.tr-library .tr-toolbar{margin:12px 0}
+.tr-toolbar input{min-width:0;flex:1;padding:9px 12px;border:1px solid #bccfc3;border-radius:10px;font:inherit;background:#fff;color:inherit}
+.tr-results article{display:flex;gap:8px;align-items:center;border-top:1px solid #dce5d9;padding:10px 0;flex-wrap:wrap}
+.tr-results .tr-feedback{margin-left:auto}
+.tr-window .tr-library .tr-results button[data-resource-open]{flex:1 1 min(100%,340px);white-space:normal;overflow-wrap:anywhere;padding:12px}
+.tr-window .db-web-actions{flex-wrap:wrap;display:flex;align-items:center;gap:6px;max-height:35dvh;overflow:auto}
+.tr-window .db-web-actions small{flex:1 1 100px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;min-width:0}
+.tr-window .tr-feedback button,.tr-window .db-web-actions button,.tr-window .tr-receipt button{font-size:13px;padding:6px 9px;min-height:32px}
+.tr-window .db-task-web>p{display:grid;justify-items:center;gap:12px}
+.tr-window .db-task-web>p button{background:#e4f1ea}
+.tr-window [data-inside-tool]{position:relative;display:block;flex:1;height:100%;overflow:auto}
+.sd-shelf .sd-list-notes{display:grid;gap:12px;margin:5vw}
+.sd-shelf .sd-list-notes textarea{font:inherit;padding:18px;resize:vertical;border-radius:16px;border:1px solid #b6d8cc}
+.tr-window .sd-access{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:10px 0 16px;padding:14px 16px;background:#edf4eb;border:0;border-radius:16px;color:#1d4e44;min-inline-size:0}
+.tr-window .sd-access legend{font-size:13px;font-weight:600;padding:0 5px}
+.tr-window .sd-access label{display:inline-flex;gap:8px;align-items:center;cursor:pointer}
+.tr-window .sd-access input{margin:0;accent-color:#126350;width:17px;height:17px}
+.tr-window .sd-access small{flex-basis:100%;font-size:13px;line-height:1.65;color:#47625d}
+.tr-modules{width:min(96vw,520px);max-height:94dvh;padding:clamp(16px,4vw,30px);overflow:auto}
+.tr-modules>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:9px;margin-bottom:18px}
+.tr-modules div button{padding:14px}
+@media(max-width:600px),(max-height:460px){
+  .tr-window{width:100vw;height:100dvh;border-radius:0}
+  .tr-window .tr-feedback{gap:4px}
+}
+.hv-service[data-large=true] [data-task-resources],body:has(.hv-service[data-large=true]) .tr-window{font-size:16px}
+.hv-service[data-large=true] [data-task-resources] .tr-strip button[data-resource-open] small{font-size:14px}

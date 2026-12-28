@@ -1,0 +1,79 @@
+.lp-game {
+  box-sizing: border-box;
+  width: min(100%, 370px);
+  margin-inline: auto;
+  padding: 14px;
+  color: #18473d;
+  background: #faf7ed;
+  border: 1px solid #dddccc;
+  border-radius: 17px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.lp-heading, .lp-line, .lp-legend, .lp-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.lp-heading strong { font-size: 16px; letter-spacing: .04em; }
+.lp-heading span, .lp-note { font-size: 12px; color: #4b6459; }
+.lp-line { margin: 9px 0; }
+.lp-line [role="status"] { font-weight: 600; }
+.lp-legend i { width: 11px; height: 11px; border-radius: 100%; background: #166650; }
+.lp-legend i + i { margin-left: 8px; background: #d9763a; }
+.lp-board {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  padding: 4px;
+  background: #dce5d9;
+  border-radius: 12px;
+}
+.lp-board .lp-col {
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  gap: 4px;
+  padding: 1px 2px 5px;
+  color: #345a50;
+  font: inherit;
+  font-size: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  opacity: 1;
+  cursor: pointer;
+}
+.lp-board .lp-col:disabled { cursor: default; }
+.lp-board .lp-col:not(:disabled):hover { background: #bdd4c7; }
+.lp-board .lp-col.lp-tip { background: #ffdda1; font-weight: 700; }
+.lp-cell {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #faf7ed;
+  box-shadow: inset 0 2px 2px #143e3017;
+}
+.lp-cell.lp-v1 { background: #166650; }
+.lp-cell.lp-v2 { background: #d9763a; }
+.lp-cell.lp-last { outline: 2px solid #fef8df; outline-offset: -6px; }
+.lp-cell.lp-win { outline: 4px solid #ffdb70; outline-offset: -5px; }
+.lp-note { margin: 9px 0; }
+.lp-controls button {
+  flex: 1 0 auto;
+  padding: 7px 6px;
+  border-radius: 9px;
+  border: 1px solid #d5dacf;
+  background: #fffdf7;
+  font: inherit;
+  color: #18473d;
+  cursor: pointer;
+}
+.lp-controls button:last-child { color: white; border-color: #165641; background: #165641; }
+.lp-controls button:disabled { opacity: .5; cursor: default; }
+.lp-controls button:not(:disabled):hover { box-shadow: inset 0 0 0 1px #42785e; }
+.lp-game button:focus-visible { outline: 2px solid #4f6cbf; outline-offset: 1px; }

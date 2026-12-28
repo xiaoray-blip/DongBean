@@ -1,0 +1,57 @@
+dialog.wd-studio {
+  width:min(880px,96vw); max-width:96vw; max-height:94dvh; padding:0; margin:auto;
+  color:#244239; background:#fffefa; border:1px solid #deeadf; border-radius:22px;
+  box-shadow:0 22px 68px #102e2b44; font:15px/1.45 system-ui,sans-serif;
+}
+.wd-studio[open] { display:flex; flex-direction:column; overflow:hidden }
+.wd-studio::backdrop { background:#152c3290; backdrop-filter:blur(5px) }
+.wd-studio :where(header,footer,.wd-meta,.wd-group>div,.wd-file,.wd-group label,.wd-display>div:not(.wd-alt)) {
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px;
+}
+.wd-studio :is(header,footer) { padding:14px 20px; justify-content:space-between; background:#f5f8f1; flex:none }
+.wd-studio header>div,.wd-studio footer span { flex:1 1 140px }
+.wd-studio h2 { font-size:1.3em; margin:0 }
+.wd-studio :is(small,p,footer span,.wd-display span) { color:#456255; font-size:.9em }
+.wd-studio :is(button,select) {
+  padding:7px 12px; min-height:36px; border:1px solid #c7d9cd; background:white;
+  border-radius:12px; font:inherit; color:inherit; max-width:100%; cursor:pointer;
+}
+.wd-studio button:disabled { opacity:.52; cursor:default }
+.wd-studio button:is(:hover:enabled,[aria-pressed=true]) { background:#e1f1e7; border-color:#689583 }
+.wd-studio button[data-world-apply]:enabled { color:white; background:#17634f; border-color:#17634f }
+.wd-studio :focus-visible { outline:3px solid #558dc3; outline-offset:2px }
+.wd-studio main {
+  display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); overflow:auto;
+  align-items:start; gap:20px; padding:20px; overscroll-behavior:contain;
+}
+.wd-result { min-width:0; position:sticky; top:0 }
+.wd-display,.wd-empty { height:clamp(215px,42vh,390px); background:linear-gradient(#e4f0f3,#eef5dc); border-radius:18px }
+.wd-empty { display:grid; justify-items:center; align-content:center; gap:16px; text-align:center }
+.wd-display { display:flex; flex-direction:column; padding:10px }
+.wd-display canvas:not([hidden]) { display:block; width:100%; flex:1; min-height:0; cursor:grab; touch-action:none }
+.wd-display canvas:active { cursor:grabbing }
+.wd-display>div:not(.wd-alt),.wd-studio .wd-meta { justify-content:space-between }
+.wd-display span { margin-left:6px }
+.wd-alt { overflow:auto; padding:12px }
+.wd-alt i { display:inline-block; width:1em; height:1em; border-radius:25%; margin-right:.5em }
+.wd-meta,.wd-evidence { margin-top:12px }
+.wd-studio fieldset { border:none; min-width:0; padding:0; margin:0 }
+.wd-studio :is(summary,legend) { font-weight:600; padding:8px 0 }
+.wd-studio summary { cursor:pointer }
+.wd-studio .wd-choices { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin:0 0 15px }
+.wd-group,.wd-file { border-top:1px solid #dae4da; padding:6px 0 }
+.wd-group p { margin:4px 0 }
+.wd-group>div,.wd-file { padding-top:8px }
+.wd-group label { margin-top:8px }
+.wd-group input[type=range] { accent-color:#288069; flex:1; min-width:90px }
+.wd-group input[type=color] { width:40px; height:36px; background:none; border:0 }
+.wd-file button { flex:auto }
+@media(max-width:700px),(max-height:520px) {
+  .wd-studio main { grid-template-columns:minmax(0,1fr); gap:8px; padding:12px }
+  .wd-result { position:static }
+  .wd-display,.wd-empty { height:clamp(175px,32vh,250px) }
+  .wd-studio :is(header,footer) { padding:9px 12px }
+  .wd-studio :is(button,select) { padding:6px 9px }
+  .wd-studio footer span:not(:empty) { flex-basis:100% }
+  .wd-studio footer span:empty { display:none }
+}

@@ -1,0 +1,23 @@
+.ae-history summary{cursor:pointer;font-weight:600;line-height:1.7}
+.ae-history details{margin-top:10px;border-top:1px solid #8ca79e55;padding-top:8px}
+.ae-history .mm-line{margin-block:10px}
+.db-evidence{
+  margin:10px 0;max-width:min(100%,580px);padding:13px 16px;border-radius:14px;
+  background:color-mix(in srgb,currentColor 5%,transparent);font-size:14px;line-height:1.6;overflow-wrap:anywhere;
+}
+.db-evidence>header,.db-evidence .ae-step>div,.db-evidence .ae-stats{display:flex;align-items:center;gap:4px 14px;flex-wrap:wrap}
+.db-evidence>header,.db-evidence .ae-step>div:first-child{justify-content:space-between}
+.db-evidence .ae-stats{font-size:13px}
+.db-evidence p{margin:4px 0 8px}
+.db-evidence .ae-step{border-top:1px solid #859c9559;padding-top:9px;margin-top:9px}
+.db-evidence .ae-step [data-allocation-fallback]{margin:6px 0 0;padding-left:10px;border-left:3px solid #d9a647}
+.ae-history :is(button,summary):focus-visible{outline:2px solid currentColor;outline-offset:3px}
+
+.ae-receipt{margin-block:10px;min-width:0}
+.ae-receipt summary{cursor:pointer;font-size:14px;line-height:1.75;font-weight:600}
+.ae-receipt summary:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.ae-receipt>.db-evidence{box-sizing:border-box}
+.db-evidence .ae-rating{margin-top:10px;font-size:14px}
+.db-evidence .ae-rating button{min-height:34px;padding:4px 12px;border:1px solid currentColor;border-radius:10px;color:inherit;background:transparent;font:inherit;cursor:pointer}
+.db-evidence .ae-rating button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.db-evidence .ae-rating button:disabled{opacity:.6;cursor:wait}

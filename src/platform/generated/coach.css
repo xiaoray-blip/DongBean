@@ -1,0 +1,17 @@
+.gm-frame .gm-help { display:grid; gap:.45em; min-width:0 }
+.gm-frame .gm-coach { padding:.85em 1em; border-left:3px solid #619479; align-items:start }
+.gm-frame .gm-coach-content { flex:1 1 24em }
+.gm-frame .gm-coach-content strong { display:flex; align-items:center; gap:.48em; line-height:1.5 }
+.gm-frame .gm-coach-content svg { flex:none; color:var(--gm-leaf) }
+.gm-frame .gm-coach-content p { color:var(--gm-ink); margin-top:.25em }
+.gm-frame .gm-help button { white-space:normal; overflow-wrap:anywhere }
+.gm-frame .gm-coach-tools { gap:.15em .55em }
+.gm-frame .gm-coach-tools button:not([type=checkbox]) {
+  color:var(--gm-leaf); background:transparent; border-color:transparent; padding-inline:.45em; font-size:.93em;
+}
+.gm-frame .gm-coach-tools button:enabled:hover { background:#e5efdf; text-decoration:underline }
+.gm-frame [data-module-result]:focus { outline:3px solid #138977; outline-offset:2px }
+@media(prefers-reduced-motion:no-preference) {
+  .gm-frame [data-module-guide-title]:focus svg { animation:gm-guide-once .26s ease-out }
+}
+@keyframes gm-guide-once { from {transform:translateY(.15em);opacity:.5} to {transform:none;opacity:1} }

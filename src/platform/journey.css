@@ -1,0 +1,128 @@
+.pf-journey {
+  --hj-ink:#183e38; --hj-teal:#0c7265; --hj-muted:#5c716b; --hj-edge:#dce6dd;
+  position:fixed; inset:0; z-index:820; overflow:auto; overscroll-behavior:contain;
+  background:radial-gradient(ellipse 55% 40% at 82% 8%,#e1f2e8 0%,transparent 95%),#f7f7ef;
+  color:var(--hj-ink); text-align:left; font:14px/1.65 "Inter","Microsoft YaHei UI","PingFang SC",sans-serif;
+  -webkit-app-region:no-drag; color-scheme:light;
+}
+.pf-journey *, .pf-journey *::before, .pf-journey *::after {box-sizing:border-box}
+.pf-journey :is(.hj-page,.hj-bar) :is(button,textarea,input,select) {
+  font:inherit; min-width:0; max-width:100%; color:inherit; letter-spacing:normal; margin:0;
+  border:1px solid var(--hj-edge); box-shadow:none; background:#fffefa; border-radius:12px;
+}
+.pf-journey :is(.hj-page,.hj-bar) button,.pf-journey :is(.hj-page,.hj-bar) select {
+  cursor:pointer; min-height:36px; padding:7px 13px; line-height:1.4; font-size:13px;
+}
+.pf-journey :is(.hj-page,.hj-bar) button {
+  width:auto; display:inline-flex; align-items:center; justify-content:center; gap:7px;
+  font-weight:550; white-space:normal; transition:color .15s,background-color .15s,border-color .15s;
+}
+.pf-journey :is(.hj-page,.hj-bar) button:enabled:is(:hover,[aria-pressed=true]) {
+  background:#e0f4e9; color:#075d51; border-color:#99c9b8;
+}
+.pf-journey :is(.hj-page,.hj-bar) :is(button,select,input,textarea):disabled {opacity:.5; cursor:default}
+.pf-journey :is(.hj-page,.hj-bar) :focus-visible {outline:3px solid #4cae9f88; outline-offset:3px}
+.pf-journey :is(.hj-page,.hj-bar) .hj-link {
+  background:transparent; border-color:transparent; padding-inline:6px; color:#156d60;
+}
+.pf-journey .hj-page .hj-primary {
+  padding:11px 19px; color:white; font-weight:650; background:linear-gradient(135deg,#178372,#0b665b);
+  border-color:#106c60; box-shadow:0 3px 9px #0751441b,inset 0 1px #ffffff25;
+}
+.pf-journey .hj-page .hj-primary:enabled:hover {background:#095949; color:white; border-color:#095949}
+.pf-journey .hj-bar .hj-stop {color:#864b36; background:#fffaf3; border-color:#eadfd1}
+.pf-journey .hj-bar .hj-stop:enabled:hover {color:#873f2f; border-color:#dab8a6; background:#fff0e7}
+.pf-journey .hj-icon {width:17px; height:17px; flex:none; display:inline-block; vertical-align:middle}
+.pf-journey .hj-bar,.pf-journey .hj-between,.pf-journey .hj-tail,.pf-journey .hj-row,.pf-journey .hj-heading,
+.pf-journey .hj-options,.pf-journey .hj-note,.pf-journey .hj-foot,.pf-journey .hj-steps,.pf-journey .hj-steps span {
+  display:flex; align-items:center; gap:9px;
+}
+.pf-journey .hj-bar,.pf-journey .hj-between,.pf-journey .hj-tail {justify-content:space-between}
+.pf-journey .hj-row,.pf-journey .hj-options,.pf-journey .hj-steps,.pf-journey .hj-between,.pf-journey .hj-tail {flex-wrap:wrap}
+.pf-journey .hj-bar {
+  min-height:68px; padding:13px clamp(16px,4.5vw,78px); z-index:2; position:sticky; top:0;
+  background:#fffef8e8; backdrop-filter:blur(20px); border-bottom:1px solid #253d3011;
+}
+.pf-journey .hj-rule {width:1px; height:17px; background:#d5ded5; margin:0 7px}
+.pf-journey .hj-page {width:min(1110px,92%); margin:0 auto; padding:clamp(25px,5vh,60px) 0 75px; display:block}
+.pf-journey .hj-heading {gap:18px; margin-bottom:27px}
+.pf-journey .hj-symbol {
+  display:grid; place-items:center; width:62px; height:62px; border-radius:22px; flex:none;
+  background:linear-gradient(145deg,#d2f4d5,#a3dec8); color:#12634f; box-shadow:inset 0 2px 2px #fff9,0 7px 22px #40785919;
+}
+.pf-journey .hj-symbol .hj-icon {width:32px; height:32px; stroke-width:1.55}
+.pf-journey .hj-page :is(h1,h2,h3,p) {margin:0; color:var(--hj-ink); font-family:inherit; line-height:1.45}
+.pf-journey .hj-page h1 {font-size:clamp(23px,2.3vw,32px); font-weight:690; letter-spacing:-.035em}
+.pf-journey .hj-page :is(h2,h3) {display:flex; align-items:center; gap:9px; font-weight:650; font-size:18px}
+.pf-journey .hj-page h3 {font-size:16px; flex-wrap:wrap}
+.pf-journey .hj-page :is(h2,h3) .hj-icon {color:var(--hj-teal); height:20px; width:20px}
+.pf-journey .hj-page p {color:var(--hj-muted); font-size:14px; line-height:1.8; overflow-wrap:anywhere}
+.pf-journey .hj-page small {color:var(--hj-muted); font-weight:500; font-size:12px}
+.pf-journey .hj-heading p {margin-top:4px}
+.pf-journey .hj-columns {
+  border:0; padding:0; margin:0; min-width:0; display:grid; grid-template-columns:minmax(0,1fr) minmax(290px,31%); gap:22px; align-items:start;
+}
+.pf-journey .hj-card,.pf-journey .hj-side,.pf-journey .hj-method,.pf-journey .hj-feedback,.pf-journey .hj-block,.pf-journey .hj-schedule {
+  display:flex; flex-direction:column; align-items:flex-start; min-width:0; gap:15px;
+}
+.pf-journey .hj-card {
+  padding:clamp(21px,2.4vw,34px); gap:20px; background:#fffffcf5; border:1px solid #dee7dc; border-radius:25px;
+  box-shadow:inset 0 1px 0 white,0 2px 3px #24443a05,0 14px 38px -24px #354d4230; overflow-wrap:anywhere;
+}
+.pf-journey .hj-side {gap:18px; align-items:stretch}
+.pf-journey .hj-side .hj-card {padding:23px; gap:16px; border-radius:22px}
+.pf-journey .hj-side h2 {font-size:16px}
+.pf-journey .hj-side .hj-row {gap:4px}
+.pf-journey .hj-page .hj-tools {display:flex; justify-content:flex-start; background:#ebf4e9; padding:14px 20px; border-radius:17px; gap:11px}
+.pf-journey .hj-tools .hj-icon:last-child {margin-left:auto}
+.pf-journey .hj-picker {max-width:62%}
+.pf-journey .hj-page select {padding-right:12px; text-overflow:ellipsis; width:100%}
+.pf-journey .hj-page :is(input:not([type=checkbox]),textarea) {
+  width:100%; padding:11px 14px; line-height:1.65; background:#fafbf7; resize:vertical; user-select:text;
+}
+.pf-journey .hj-page input:is([type=number],[type=time]) {width:95px; padding:6px 10px}
+.pf-journey .hj-page input[type=time] {width:122px}
+.pf-journey .hj-page .hj-row>input:not([type=checkbox]) {flex:1 1 150px}
+.pf-journey .hj-page textarea.hj-goal {font-size:17px; padding:19px; border-radius:17px; min-height:132px; background:#fafbf6}
+.pf-journey .hj-page :is(textarea,input)::placeholder {color:#7a8c83}
+.pf-journey .hj-page label {display:inline-flex; align-items:center; gap:7px; font-size:13px; color:#475f57; cursor:pointer}
+.pf-journey .hj-page input[type=checkbox] {width:16px; height:16px; accent-color:var(--hj-teal); cursor:pointer}
+.pf-journey .hj-options {column-gap:24px; border-top:1px solid #edf1ea; padding-top:18px}
+.pf-journey :is(.hj-block,.hj-feedback,.hj-method,.hj-schedule,.hj-trace,.hj-guide,.hj-between,.hj-options,.hj-detail,.hj-tail,.hj-table,.hj-note) {width:100%; min-width:0}
+.pf-journey .hj-block,.pf-journey .hj-method {gap:13px}
+.pf-journey .hj-method+.hj-method,.pf-journey .hj-feedback,.pf-journey .hj-foot {padding-top:17px; border-top:1px solid #e7eee6}
+.pf-journey .hj-method {gap:7px}
+.pf-journey .hj-guide,.pf-journey .hj-note,.pf-journey .hj-schedule {border-radius:16px; padding:16px 19px; background:#eaf6ef; color:#226255}
+.pf-journey .hj-note {font-size:13px; padding:10px 15px; overflow-wrap:anywhere; background:#eff4e5}
+.pf-journey .hj-page>.hj-note {margin-bottom:15px; background:#e3f0e4}
+.pf-journey .hj-note button {margin-left:auto; flex:none}
+.pf-journey .hj-page .hj-guide p {color:#1d5e51}
+.pf-journey .hj-foot {font-size:12px; align-items:flex-start; color:var(--hj-muted)}
+.pf-journey .hj-steps {gap:3px 8px; margin-top:5px; font-weight:550; font-size:13px}
+.pf-journey .hj-steps .hj-icon {color:#84ab9b; width:13px}
+.pf-journey .hj-detail {font-size:13px; padding:11px 15px; background:#f5f7f1; border-radius:12px}
+.pf-journey .hj-detail summary {cursor:pointer; color:#11675b; font-weight:550}
+.pf-journey .hj-page .hj-detail[open]>*+* {margin-top:9px}
+.pf-journey .hj-grid,.pf-journey .hj-pair {display:grid; width:100%; gap:9px; grid-template-columns:repeat(auto-fit,minmax(125px,1fr))}
+.pf-journey .hj-page .hj-question {font-size:16px; color:var(--hj-ink)}
+.pf-journey .hj-table,.pf-journey .hj-output {max-height:300px; width:100%; overflow:auto; border:1px solid #e1e8dc; border-radius:14px; user-select:text}
+.pf-journey .hj-output {padding:15px; white-space:pre-wrap; overflow-wrap:anywhere}
+.pf-journey .hj-table table {width:100%; font-size:13px; border-collapse:collapse}
+.pf-journey .hj-table :is(td,th) {padding:9px 12px; text-align:left; border-bottom:1px solid #ebeee8; white-space:pre-wrap}
+.pf-journey .hj-table th {position:sticky; top:0; background:#e8f2ed}
+.pf-journey .hj-tail {margin-top:2px; padding-top:14px; border-top:1px solid #edf1ea}
+@media(max-width:850px) {
+  .pf-journey .hj-columns {grid-template-columns:minmax(0,1fr)}
+  .pf-journey .hj-side {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr))}
+}
+@media(max-width:560px) {
+  .pf-journey .hj-bar {padding:9px; min-height:54px}
+  .pf-journey .hj-bar :is(.hj-rule,b) {display:none}
+  .pf-journey .hj-page {width:94%; padding-top:20px}
+  .pf-journey .hj-heading {gap:12px; margin:0 6px 18px}
+  .pf-journey .hj-symbol {width:43px; height:43px; border-radius:15px}
+  .pf-journey .hj-symbol .hj-icon {width:25px; height:25px}
+  .pf-journey .hj-card,.pf-journey .hj-side .hj-card {padding:17px; gap:14px; border-radius:19px}
+  .pf-journey .hj-picker {max-width:100%}
+}
+@media(prefers-reduced-motion:reduce) {.pf-journey :is(.hj-page,.hj-bar) button {transition:none}}

@@ -1,0 +1,65 @@
+[data-sketch-room]{
+  color:#163f3c;font:15px/1.55 var(--font,system-ui,sans-serif);letter-spacing:.01em;
+  display:flex;flex-direction:column;gap:14px;overflow:auto;overscroll-behavior:contain;
+  width:100%;height:100%;min-height:0;min-width:0;position:relative;container-type:inline-size;
+  padding:16px clamp(10px,2vw,28px);user-select:none;
+  background:radial-gradient(ellipse at 80% 12%,#faedd4aa,transparent 52%),linear-gradient(165deg,#f8faf5,#e3efe9);
+}
+[data-sketch-room] *,[data-sketch-room]{box-sizing:border-box}
+[data-sketch-room] :is(header,header div,h1,button,.sk-bar,.sk-swatches,label,.sk-pages,.sk-label,dialog div){
+  display:flex;align-items:center;gap:8px
+}
+[data-sketch-room] header{justify-content:space-between}
+[data-sketch-room] h1{font-size:20px;letter-spacing:.12em;margin:0}
+[data-sketch-room] button{
+  border:1px solid #d4e1d9;border-radius:14px;background:#fffdf8cc;padding:7px 13px;
+  color:inherit;cursor:pointer;justify-content:center;font:inherit;font-size:14px;font-weight:600;
+  white-space:nowrap;transition:box-shadow .15s,background-color .15s
+}
+[data-sketch-room] button.sk-strong,[data-sketch-room] .sk-bar>button[aria-pressed=true]{background:#13625b;color:white;border-color:#13625b}
+[data-sketch-room] button:enabled:hover{box-shadow:0 3px 10px #1b61541c;border-color:#438c7d}
+[data-sketch-room] button:focus-visible{outline:3px solid #d78f3e;outline-offset:2px}
+[data-sketch-room] button:disabled{opacity:.35;cursor:default}
+[data-sketch-room] .sk-bar{
+  justify-content:center;align-self:center;flex-wrap:wrap;padding:6px;gap:4px;
+  background:#fffdf9;border-radius:18px;box-shadow:0 2px 12px #41635710
+}
+.sk-bar>button>svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.8}
+[data-sketch-room] .sk-bar button{padding:7px 10px;border:none;border-radius:12px}
+[data-sketch-room] .sk-swatches{gap:9px;margin:0 11px}
+[data-sketch-room] .sk-swatches button{padding:0;width:25px;height:25px;border-radius:50%;border:1px solid #0f49422b}
+.sk-swatches button[aria-pressed=true]{outline:2px solid #164942;outline-offset:2px}
+[data-sketch-room] label{font-size:13px;gap:4px}
+.sk-bar input{accent-color:#16685e;width:clamp(58px,10cqw,100px)}
+.sk-viewport{flex:1 0 200px;display:grid;place-items:center;container-type:size;position:relative;width:100%}
+.sk-viewport small{position:absolute;background:#fffefa;border-radius:20px;padding:8px 16px}
+.sk-stage{position:relative;background:white;box-shadow:0 3px 6px #1649420a,0 14px 48px #16494215}
+.sk-stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+[data-sketch-room][data-over=true]::after{
+  content:"松开放入画室";position:absolute;inset:12px;display:grid;place-items:center;
+  background:#f4fff2e6;border:2px dashed #438c7d;border-radius:24px;font-size:18px;pointer-events:none
+}
+[data-sketch-room] footer{display:flex;align-items:center;flex-direction:column;gap:6px;padding:0 min(12%,132px);text-align:center}
+[data-sketch-room] small{font-size:12px;color:#526f67}
+[data-sketch-room] .sk-label{max-width:100%;font-size:14px}
+.sk-label span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sk-label small{white-space:nowrap}
+[data-sketch-room] .sk-label button{padding:4px 10px;font-size:13px}
+.sk-pages{overflow:auto;max-width:100%;padding:4px;scrollbar-width:thin}
+[data-sketch-room] .sk-pages button{position:relative;width:86px;height:60px;flex:none;padding:3px;overflow:hidden;border-radius:11px}
+.sk-pages canvas{width:100%;height:100%;object-fit:contain;border-radius:7px}
+[data-sketch-room] .sk-pages small{position:absolute;bottom:2px;left:2px;padding:1px 5px;background:#164942dc;color:white;border-radius:8px}
+.sk-pages button[aria-pressed=true]{outline:2px solid #16786b;outline-offset:1px}
+[data-sketch-room] button.sk-alert{align-self:center;color:#944b27;background:#fff5e1;white-space:normal}
+[data-sketch-room] dialog{border:0;border-radius:24px;background:#fffdf7;color:inherit;padding:26px;max-width:min(380px,92vw)}
+[data-sketch-room] dialog::backdrop{background:#1e37374d;backdrop-filter:blur(4px)}
+[data-sketch-room] dialog strong{font-size:18px}
+[data-sketch-room] dialog div{justify-content:flex-end}
+@container (max-width:660px){
+  [data-sketch-room] h1,.sk-label small{display:none}
+  [data-sketch-room] button{font-size:13px;padding:7px 9px;gap:4px}
+  [data-sketch-room] .sk-swatches{gap:7px;margin:0 4px}
+  [data-sketch-room] footer{padding:0 60px 0 0}
+  [data-sketch-room] .sk-label{gap:4px}
+  [data-sketch-room] .sk-label button{padding:4px 6px}
+}

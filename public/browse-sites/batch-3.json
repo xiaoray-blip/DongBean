@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "skillshare",
+      "title": "Skillshare",
+      "href": "https://www.skillshare.com/"
+    },
+    {
+      "id": "udacity",
+      "title": "Udacity",
+      "href": "https://www.udacity.com/"
+    },
+    {
+      "id": "codecademy",
+      "title": "Codecademy",
+      "href": "https://www.codecademy.com/"
+    },
+    {
+      "id": "freecodecamp",
+      "title": "freeCodeCamp",
+      "href": "https://www.freecodecamp.org/"
+    },
+    {
+      "id": "theodinproject",
+      "title": "The Odin Project",
+      "href": "https://www.theodinproject.com/"
+    },
+    {
+      "id": "leetcode",
+      "title": "LeetCode",
+      "href": "https://leetcode.com/"
+    },
+    {
+      "id": "codewars",
+      "title": "Codewars",
+      "href": "https://www.codewars.com/"
+    },
+    {
+      "id": "projecteuler",
+      "title": "Project Euler",
+      "href": "https://projecteuler.net/"
+    },
+    {
+      "id": "adventofcode",
+      "title": "Advent of Code",
+      "href": "https://adventofcode.com/"
+    },
+    {
+      "id": "rosalind",
+      "title": "Rosalind",
+      "href": "https://rosalind.info/"
+    },
+    {
+      "id": "kaggle",
+      "title": "Kaggle",
+      "href": "https://www.kaggle.com/"
+    },
+    {
+      "id": "drivendata",
+      "title": "DrivenData",
+      "href": "https://www.drivendata.org/"
+    },
+    {
+      "id": "openml",
+      "title": "OpenML",
+      "href": "https://www.openml.org/"
+    },
+    {
+      "id": "uci-ml",
+      "title": "UCI ML Repository",
+      "href": "https://archive.ics.uci.edu/ml/index.php"
+    },
+    {
+      "id": "commoncrawl",
+      "title": "Common Crawl",
+      "href": "https://commoncrawl.org/"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata",
+      "href": "https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    },
+    {
+      "id": "commons",
+      "title": "Wikimedia Commons",
+      "href": "https://commons.wikimedia.org/wiki/Main_Page"
+    },
+    {
+      "id": "mediawiki",
+      "title": "MediaWiki",
+      "href": "https://www.mediawiki.org/wiki/MediaWiki"
+    },
+    {
+      "id": "openstreetmap-wiki",
+      "title": "OpenStreetMap Wiki",
+      "href": "https://wiki.openstreetmap.org/wiki/Main_Page"
+    },
+    {
+      "id": "openstreetmap-fr",
+      "title": "OpenStreetMap France",
+      "href": "https://openstreetmap.fr/"
+    },
+    {
+      "id": "geofabrik",
+      "title": "Geofabrik",
+      "href": "https://www.geofabrik.de/"
+    },
+    {
+      "id": "overpass-turbo",
+      "title": "Overpass Turbo",
+      "href": "https://overpass-turbo.eu/"
+    },
+    {
+      "id": "nominatim",
+      "title": "Nominatim",
+      "href": "https://nominatim.org/"
+    },
+    {
+      "id": "open-elevation",
+      "title": "Open-Elevation",
+      "href": "https://www.open-elevation.com/"
+    },
+    {
+      "id": "open-meteo",
+      "title": "Open-Meteo",
+      "href": "https://open-meteo.com/"
+    },
+    {
+      "id": "weatherapi",
+      "title": "OpenWeather",
+      "href": "https://openweathermap.org/"
+    },
+    {
+      "id": "timeanddate",
+      "title": "timeanddate.com",
+      "href": "https://www.timeanddate.com/"
+    },
+    {
+      "id": "worldclock",
+      "title": "Time.is",
+      "href": "https://time.is/"
+    },
+    {
+      "id": "unitconverters",
+      "title": "UnitConverters",
+      "href": "https://www.unitconverters.net/"
+    },
+    {
+      "id": "convertunits",
+      "title": "ConvertUnits",
+      "href": "https://www.convertunits.com/"
+    },
+    {
+      "id": "periodic-table",
+      "title": "Periodic Table",
+      "href": "https://ptable.com/"
+    },
+    {
+      "id": "pubchem",
+      "title": "PubChem",
+      "href": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "id": "chemspider",
+      "title": "ChemSpider",
+      "href": "https://www.chemspider.com/"
+    },
+    {
+      "id": "materialsproject",
+      "title": "Materials Project",
+      "href": "https://materialsproject.org/"
+    },
+    {
+      "id": "crystallography",
+      "title": "Crystallography Open Database",
+      "href": "https://www.crystallography.net/cod/"
+    },
+    {
+      "id": "nist",
+      "title": "NIST",
+      "href": "https://www.nist.gov/"
+    },
+    {
+      "id": "bipm",
+      "title": "BIPM",
+      "href": "https://www.bipm.org/en/"
+    },
+    {
+      "id": "iso",
+      "title": "ISO",
+      "href": "https://www.iso.org/home.html"
+    },
+    {
+      "id": "iec",
+      "title": "IEC",
+      "href": "https://www.iec.ch/"
+    },
+    {
+      "id": "itu",
+      "title": "ITU",
+      "href": "https://www.itu.int/"
+    },
+    {
+      "id": "ieee",
+      "title": "IEEE",
+      "href": "https://www.ieee.org/"
+    },
+    {
+      "id": "acm",
+      "title": "ACM",
+      "href": "https://www.acm.org/"
+    },
+    {
+      "id": "usenix",
+      "title": "USENIX",
+      "href": "https://www.usenix.org/"
+    },
+    {
+      "id": "linuxfoundation",
+      "title": "Linux Foundation",
+      "href": "https://www.linuxfoundation.org/"
+    },
+    {
+      "id": "cncf",
+      "title": "CNCF",
+      "href": "https://www.cncf.io/"
+    },
+    {
+      "id": "openssf",
+      "title": "OpenSSF",
+      "href": "https://openssf.org/"
+    },
+    {
+      "id": "spdx",
+      "title": "SPDX",
+      "href": "https://spdx.dev/"
+    },
+    {
+      "id": "choosealicense",
+      "title": "Choose a License",
+      "href": "https://choosealicense.com/"
+    },
+    {
+      "id": "creativecommons",
+      "title": "Creative Commons",
+      "href": "https://creativecommons.org/"
+    },
+    {
+      "id": "publicdomainreview",
+      "title": "Public Domain Review",
+      "href": "https://publicdomainreview.org/"
+    },
+    {
+      "id": "wellcomecollection",
+      "title": "Wellcome Collection",
+      "href": "https://wellcomecollection.org/"
+    },
+    {
+      "id": "britishmuseum",
+      "title": "British Museum",
+      "href": "https://www.britishmuseum.org/"
+    },
+    {
+      "id": "louvre",
+      "title": "Louvre",
+      "href": "https://www.louvre.fr/en"
+    },
+    {
+      "id": "moma",
+      "title": "MoMA",
+      "href": "https://www.moma.org/"
+    },
+    {
+      "id": "guggenheim",
+      "title": "Guggenheim",
+      "href": "https://www.guggenheim.org/"
+    },
+    {
+      "id": "tate",
+      "title": "Tate",
+      "href": "https://www.tate.org.uk/"
+    },
+    {
+      "id": "rijksmuseum",
+      "title": "Rijksmuseum",
+      "href": "https://www.rijksmuseum.nl/en"
+    },
+    {
+      "id": "getty",
+      "title": "Getty",
+      "href": "https://www.getty.edu/"
+    },
+    {
+      "id": "artic",
+      "title": "Art Institute of Chicago",
+      "href": "https://www.artic.edu/"
+    },
+    {
+      "id": "nga-open",
+      "title": "NGA Open Access",
+      "href": "https://www.nga.gov/open-access-images.html"
+    },
+    {
+      "id": "cooperhewitt",
+      "title": "Cooper Hewitt",
+      "href": "https://www.cooperhewitt.org/"
+    },
+    {
+      "id": "designmuseum",
+      "title": "Design Museum",
+      "href": "https://designmuseum.org/"
+    },
+    {
+      "id": "dezeen",
+      "title": "Dezeen",
+      "href": "https://www.dezeen.com/"
+    },
+    {
+      "id": "archdaily",
+      "title": "ArchDaily",
+      "href": "https://www.archdaily.com/"
+    },
+    {
+      "id": "architecturaldigest",
+      "title": "Architectural Digest",
+      "href": "https://www.architecturaldigest.com/"
+    },
+    {
+      "id": "dwell",
+      "title": "Dwell",
+      "href": "https://www.dwell.com/"
+    },
+    {
+      "id": "apartmenttherapy",
+      "title": "Apartment Therapy",
+      "href": "https://www.apartmenttherapy.com/"
+    },
+    {
+      "id": "bonappetit",
+      "title": "Bon Appétit",
+      "href": "https://www.bonappetit.com/"
+    },
+    {
+      "id": "epicurious",
+      "title": "Epicurious",
+      "href": "https://www.epicurious.com/"
+    },
+    {
+      "id": "simplyrecipes",
+      "title": "Simply Recipes",
+      "href": "https://www.simplyrecipes.com/"
+    },
+    {
+      "id": "budgetbytes",
+      "title": "Budget Bytes",
+      "href": "https://www.budgetbytes.com/"
+    },
+    {
+      "id": "minimalistbaker",
+      "title": "Minimalist Baker",
+      "href": "https://minimalistbaker.com/"
+    },
+    {
+      "id": "kingarthurbaking",
+      "title": "King Arthur Baking",
+      "href": "https://www.kingarthurbaking.com/"
+    },
+    {
+      "id": "rtings",
+      "title": "RTINGS",
+      "href": "https://www.rtings.com/"
+    },
+    {
+      "id": "ifixit",
+      "title": "iFixit",
+      "href": "https://www.ifixit.com/"
+    },
+    {
+      "id": "repairwiki",
+      "title": "Repair Wiki",
+      "href": "https://repair.wiki/"
+    }
+  ]
+}
